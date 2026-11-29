@@ -1,12 +1,12 @@
 {
  "meta": {
-  "generated_at": "2026-11-28T20:45:59+02:00",
-  "open_tenders_scanned": 2137,
+  "generated_at": "2026-11-29T21:06:00+02:00",
+  "open_tenders_scanned": 2143,
   "sources": {
    "etenders_portal": {
     "ok": true,
-    "count": 2142,
-    "seconds": 11.9
+    "count": 2148,
+    "seconds": 7.8
    }
   },
   "company": "Damtech",
@@ -16,104 +16,6 @@
   ]
  },
  "tenders": [
-  {
-   "uid": "etenders:180176",
-   "source": "etenders_portal",
-   "source_id": "180176",
-   "tender_no": "RFQNo3 27-11-2026",
-   "title": "Appointment of a Panel of 5 service providers to provide General Building Maintenance and Minor Repair Services to the National Arts Council on an As-and-When-required basis for a period of 2 years.",
-   "entity": "National Arts Council of South Africa",
-   "province": "Gauteng",
-   "category": "Services: Building",
-   "tender_type": "Request for Quotation",
-   "conditions": "h.Disclaimer: The NAC reserves the right not to make an appointment. i.The NAC reserves the right not to accept the lowest quote received. j.The NAC reserves the right to appoint more than one (1) service provider.",
-   "delivery_location": "66 Margaret Mcingana Cnr Gwigwi Mrwebi-Newtown-johannesburg-2113",
-   "published_at": "2026-11-27T00:00:00+02:00",
-   "closing_at": "2026-12-01T12:00:00+02:00",
-   "briefing_session": false,
-   "briefing_compulsory": false,
-   "briefing_at": null,
-   "briefing_venue": null,
-   "contact_person": "Esona Zandile",
-   "contact_email": "supplychain@nac.org.za",
-   "contact_phone": "011-010-8850",
-   "e_submission": false,
-   "documents": [
-    {
-     "name": "RFQ No3 27-11-2026 APPOINTMENT OF A PANEL OF 5 SERVICE PROVIDERS TO PROVIDE GENERAL BUILDING MAINTENANCE AND MINOR REPAIR SERVICES TO THE NATIONAL ARTS COUNCIL ON AN AS-AND-WHEN-RE.pdf",
-     "url": "https://www.etenders.gov.za/home/Download?blobName=c70a36d2-a49f-48f4-93e3-65004a72c9c2.pdf&downloadedFileName=RFQ%20No3%2027-11-2026%20APPOINTMENT%20OF%20A%20PANEL%20OF%205%20SERVICE%20PROVIDERS%20TO%20PROVIDE%20GENERAL%20BUILDING%20MAINTENANCE%20AND%20MINOR%20REPAIR%20SERVICES%20TO%20THE%20NATIONAL%20ARTS%20COUNCIL%20ON%20AN%20AS-AND-WHEN-RE.pdf"
-    }
-   ],
-   "url": "https://www.etenders.gov.za/Home/opportunities?id=1",
-   "cidb_required": [],
-   "score": 70,
-   "band": "Strong",
-   "services_matched": [
-    "building maintenance / repairs"
-   ],
-   "reasons": [
-    "Related work: building maintenance / repairs",
-    "Category: Services: Building",
-    "Preferred province: Gauteng",
-    "No CIDB grading mentioned in the advert",
-    "Request for Quotation (+5)"
-   ],
-   "flags": [],
-   "excluded": false,
-   "first_seen_at": "2026-11-27T16:08:44+02:00",
-   "notified_at": null
-  },
-  {
-   "uid": "etenders:178596",
-   "source": "etenders_portal",
-   "source_id": "178596",
-   "tender_no": "SGR/AS-AND-WHEN-GEN-BUILDING-MAINT/01/11/2026)",
-   "title": "APPOINT A CONTRACTOR FOR AS AND WHN GENERAL BUILDING MAINTENANCE OF SOUTH GAUTENG REGION FOR A PERIOD OF 24 MONTHS(RE-ADVERT)",
-   "entity": "Passenger Rail Agency of South Africa",
-   "province": "Gauteng",
-   "category": "Services: Building",
-   "tender_type": "Request for Quotation",
-   "conditions": "-HAND DELIVERY ONLY -VALIDITY IS 60 WORKING DAYS EXCLUDING WEEKENDS",
-   "delivery_location": "30 Wolmarans street,Umjantshi house-Braamfontein-Johannesburg-2000",
-   "published_at": "2026-11-17T00:00:00+02:00",
-   "closing_at": "2026-12-01T12:00:00+02:00",
-   "briefing_session": false,
-   "briefing_compulsory": false,
-   "briefing_at": null,
-   "briefing_venue": null,
-   "contact_person": "Thope Maphiri",
-   "contact_email": "Tmaphiri@prasa.com",
-   "contact_phone": "011-013-1687",
-   "e_submission": false,
-   "documents": [
-    {
-     "name": "Specification_As and When General Building SGR -  2026 Updated doc.pdf",
-     "url": "https://www.etenders.gov.za/home/Download?blobName=c2d0ac55-acbf-4582-a199-45c795ef7f10.pdf&downloadedFileName=Specification_As%20and%20When%20General%20Building%20SGR%20-%20%202026%20Updated%20doc.pdf"
-    },
-    {
-     "name": "36.2. Master RFQ AS AND WHEN GEN BUILDING.pdf",
-     "url": "https://www.etenders.gov.za/home/Download?blobName=0fe250d1-b294-4060-9e88-ab6e4ec32583.pdf&downloadedFileName=36.2.%20Master%20RFQ%20AS%20AND%20WHEN%20GEN%20BUILDING.pdf"
-    }
-   ],
-   "url": "https://www.etenders.gov.za/Home/opportunities?id=1",
-   "cidb_required": [],
-   "score": 70,
-   "band": "Strong",
-   "services_matched": [
-    "building maintenance / repairs"
-   ],
-   "reasons": [
-    "Related work: building maintenance / repairs",
-    "Category: Services: Building",
-    "Preferred province: Gauteng",
-    "No CIDB grading mentioned in the advert",
-    "Request for Quotation (+5)"
-   ],
-   "flags": [],
-   "excluded": false,
-   "first_seen_at": "2026-11-25T09:56:53+02:00",
-   "notified_at": null
-  },
   {
    "uid": "etenders:179677",
    "source": "etenders_portal",
@@ -266,6 +168,110 @@
    ],
    "flags": [
     "briefing_compulsory"
+   ],
+   "excluded": false,
+   "first_seen_at": "2026-11-25T09:56:53+02:00",
+   "notified_at": null
+  },
+  {
+   "uid": "etenders:180176",
+   "source": "etenders_portal",
+   "source_id": "180176",
+   "tender_no": "RFQNo3 27-11-2026",
+   "title": "Appointment of a Panel of 5 service providers to provide General Building Maintenance and Minor Repair Services to the National Arts Council on an As-and-When-required basis for a period of 2 years.",
+   "entity": "National Arts Council of South Africa",
+   "province": "Gauteng",
+   "category": "Services: Building",
+   "tender_type": "Request for Quotation",
+   "conditions": "h.Disclaimer: The NAC reserves the right not to make an appointment. i.The NAC reserves the right not to accept the lowest quote received. j.The NAC reserves the right to appoint more than one (1) service provider.",
+   "delivery_location": "66 Margaret Mcingana Cnr Gwigwi Mrwebi-Newtown-johannesburg-2113",
+   "published_at": "2026-11-27T00:00:00+02:00",
+   "closing_at": "2026-12-01T12:00:00+02:00",
+   "briefing_session": false,
+   "briefing_compulsory": false,
+   "briefing_at": null,
+   "briefing_venue": null,
+   "contact_person": "Esona Zandile",
+   "contact_email": "supplychain@nac.org.za",
+   "contact_phone": "011-010-8850",
+   "e_submission": false,
+   "documents": [
+    {
+     "name": "RFQ No3 27-11-2026 APPOINTMENT OF A PANEL OF 5 SERVICE PROVIDERS TO PROVIDE GENERAL BUILDING MAINTENANCE AND MINOR REPAIR SERVICES TO THE NATIONAL ARTS COUNCIL ON AN AS-AND-WHEN-RE.pdf",
+     "url": "https://www.etenders.gov.za/home/Download?blobName=c70a36d2-a49f-48f4-93e3-65004a72c9c2.pdf&downloadedFileName=RFQ%20No3%2027-11-2026%20APPOINTMENT%20OF%20A%20PANEL%20OF%205%20SERVICE%20PROVIDERS%20TO%20PROVIDE%20GENERAL%20BUILDING%20MAINTENANCE%20AND%20MINOR%20REPAIR%20SERVICES%20TO%20THE%20NATIONAL%20ARTS%20COUNCIL%20ON%20AN%20AS-AND-WHEN-RE.pdf"
+    }
+   ],
+   "url": "https://www.etenders.gov.za/Home/opportunities?id=1",
+   "cidb_required": [],
+   "score": 60,
+   "band": "Strong",
+   "services_matched": [
+    "building maintenance / repairs"
+   ],
+   "reasons": [
+    "Related work: building maintenance / repairs",
+    "Category: Services: Building",
+    "Preferred province: Gauteng",
+    "No CIDB grading mentioned in the advert",
+    "Request for Quotation (+5)",
+    "Closes 01 Dec 12:00"
+   ],
+   "flags": [
+    "closing_soon"
+   ],
+   "excluded": false,
+   "first_seen_at": "2026-11-27T16:08:44+02:00",
+   "notified_at": null
+  },
+  {
+   "uid": "etenders:178596",
+   "source": "etenders_portal",
+   "source_id": "178596",
+   "tender_no": "SGR/AS-AND-WHEN-GEN-BUILDING-MAINT/01/11/2026)",
+   "title": "APPOINT A CONTRACTOR FOR AS AND WHN GENERAL BUILDING MAINTENANCE OF SOUTH GAUTENG REGION FOR A PERIOD OF 24 MONTHS(RE-ADVERT)",
+   "entity": "Passenger Rail Agency of South Africa",
+   "province": "Gauteng",
+   "category": "Services: Building",
+   "tender_type": "Request for Quotation",
+   "conditions": "-HAND DELIVERY ONLY -VALIDITY IS 60 WORKING DAYS EXCLUDING WEEKENDS",
+   "delivery_location": "30 Wolmarans street,Umjantshi house-Braamfontein-Johannesburg-2000",
+   "published_at": "2026-11-17T00:00:00+02:00",
+   "closing_at": "2026-12-01T12:00:00+02:00",
+   "briefing_session": false,
+   "briefing_compulsory": false,
+   "briefing_at": null,
+   "briefing_venue": null,
+   "contact_person": "Thope Maphiri",
+   "contact_email": "Tmaphiri@prasa.com",
+   "contact_phone": "011-013-1687",
+   "e_submission": false,
+   "documents": [
+    {
+     "name": "Specification_As and When General Building SGR -  2026 Updated doc.pdf",
+     "url": "https://www.etenders.gov.za/home/Download?blobName=c2d0ac55-acbf-4582-a199-45c795ef7f10.pdf&downloadedFileName=Specification_As%20and%20When%20General%20Building%20SGR%20-%20%202026%20Updated%20doc.pdf"
+    },
+    {
+     "name": "36.2. Master RFQ AS AND WHEN GEN BUILDING.pdf",
+     "url": "https://www.etenders.gov.za/home/Download?blobName=0fe250d1-b294-4060-9e88-ab6e4ec32583.pdf&downloadedFileName=36.2.%20Master%20RFQ%20AS%20AND%20WHEN%20GEN%20BUILDING.pdf"
+    }
+   ],
+   "url": "https://www.etenders.gov.za/Home/opportunities?id=1",
+   "cidb_required": [],
+   "score": 60,
+   "band": "Strong",
+   "services_matched": [
+    "building maintenance / repairs"
+   ],
+   "reasons": [
+    "Related work: building maintenance / repairs",
+    "Category: Services: Building",
+    "Preferred province: Gauteng",
+    "No CIDB grading mentioned in the advert",
+    "Request for Quotation (+5)",
+    "Closes 01 Dec 12:00"
+   ],
+   "flags": [
+    "closing_soon"
    ],
    "excluded": false,
    "first_seen_at": "2026-11-25T09:56:53+02:00",
