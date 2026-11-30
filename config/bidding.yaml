@@ -1,0 +1,30 @@
+# Bid desk settings: read by `python -m tender_scout shortlist` and by the daily bid-desk session
+# (see bidding/PLAYBOOK.md).
+
+# Company details, compliance status (CSD, tax PIN, CIDB...), OneDrive folder IDs and who to email
+# are NOT kept in this repository. They live in OneDrive (06 Tenders/Bid Desk/Company Status.md) and in
+# the scheduled bid-desk task's own instructions.
+
+shortlist:
+  bands: [Hot, Strong]
+  full_packs_per_day: 3
+  # Tenders closing sooner than this get a one-line brief instead of a full pack.
+  min_days_to_closing: 4
+  # Skip tenders that need a CIDB grade Damtech doesn't hold (they stay on the dashboard as JV leads).
+  skip_cidb_required: true
+
+pricing:
+  markup_percent: 20
+  vat_percent: 15
+  # Where indicative prices come from. Every price is marked "ESTIMATE: confirm with supplier"
+  # and carries its source URL, date and a confidence level.
+  # Tested 2026-11-30 from the tender-scraper environment:
+  supplier_sites:
+    # Reachable. Prices are rendered with JavaScript: use the headless browser (Playwright), not a plain fetch.
+    browse: [www.builders.co.za, www.cashbuild.co.za, www.jojo.co.za, www.chamberlains.co.za, www.takealot.com]
+    # Cloudflare bot protection: never try to get around it. Use web-search result snippets only.
+    search_only: [www.buco.co.za, www.brights.co.za, www.agrimark.co.za, www.timbercity.co.za, leroymerlin.co.za]
+  delivery:
+    # Indicative delivery cost from the nearest base (Pretoria yard or Cape Town branch).
+    base_rate_rand: 1500
+    per_km_rand: 18

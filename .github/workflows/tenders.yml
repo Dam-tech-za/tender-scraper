@@ -36,7 +36,7 @@ jobs:
           cache: pip
 
       - name: Install
-        run: pip install -e ".[dev]"
+        run: pip install -e ".[dev,bid]"
 
       - name: Tests
         run: pytest

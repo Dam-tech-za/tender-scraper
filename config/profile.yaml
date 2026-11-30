@@ -128,7 +128,8 @@ exclude_patterns:
   - '\binsurance\b|\baudit(?:ing)?\s+services\b|\bvaluation\s+roll'
   - '\basbestos\b'
   - '\bcorporate\s+(?:wear|clothing)\b|\bschool\s+uniforms?\b|\bpromotional\b|\bbranding\b|\bsports?\s+(?:clothing|kit|equipment)\b'
-  - '\bfire\s+(?:gear|fighting|department)\b|\bammunition\b|\bpepper\s+spray\b|\btactical\b'
+  - '\bsafes?\b|\bvaults?\b|\bstrong\s?rooms?\b'
+  - '\bfirefight\w*|\bfire\s+(?:gear|fighting|department)\b|\bammunition\b|\bpepper\s+spray\b|\btactical\b'
   # Engineered industrial / electrical parts (power stations, rail, HV), not off-the-shelf supply
   - '\bturbine\b|\breheat\b|\bash\s+plant\b|\bboiler\b|\bline\s+hardware\b|\bx-arms?\b|\bmonopoles?\b|\bhv\b|\blv\b|\bcircuit\s+breakers?\b|\bcables?\b'
   - '\blaborator\w*|\blaptops?\b|\bcomputers?\b|\bservers?\b|\bsoftware\b|\bcctv\b|\baccess\s+control\b|\bnetwork\b|\blibrary\s+(?:books?|materials?|prescripts|management|system)\b|\bbooks?\b|\bcalendars?\b'

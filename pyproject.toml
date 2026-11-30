@@ -19,6 +19,8 @@ dependencies = [
 
 [project.optional-dependencies]
 dev = ["pytest>=8.2"]
+# Bid desk: read tender PDFs, write pricing workbooks and Word briefs.
+bid = ["pypdf>=5.0", "openpyxl>=3.1", "python-docx>=1.1"]
 
 [project.scripts]
 tender-scout = "tender_scout.__main__:main"
