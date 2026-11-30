@@ -1,12 +1,12 @@
 {
  "meta": {
-  "generated_at": "2026-11-29T21:06:00+02:00",
-  "open_tenders_scanned": 2143,
+  "generated_at": "2026-11-30T17:57:25+02:00",
+  "open_tenders_scanned": 2056,
   "sources": {
    "etenders_portal": {
     "ok": true,
-    "count": 2148,
-    "seconds": 7.8
+    "count": 2059,
+    "seconds": 8.1
    }
   },
   "company": "Damtech",
@@ -94,6 +94,10 @@
      "url": "https://www.etenders.gov.za/home/Download?blobName=c21c0ffc-5603-4fa9-9d8c-7d905f26a2cf.pdf&downloadedFileName=ANNEXURE_B%20BOQ%20BRR%20ROOF_ACCESS%20PIT%208_and_9.pdf"
     },
     {
+     "name": "RFQ-27.2026.GAU-ROL.pdf",
+     "url": "https://www.etenders.gov.za/home/Download?blobName=7d510c50-4842-4bce-b78d-bf78c72df67e.pdf&downloadedFileName=RFQ-27.2026.GAU-ROL.pdf"
+    },
+    {
      "name": "Roof Access Design Drawings.zip",
      "url": "https://www.etenders.gov.za/home/Download?blobName=96e076f9-dca6-4bba-a6de-e41aa21a4cf4.zip&downloadedFileName=Roof%20Access%20Design%20Drawings.zip"
     }
@@ -174,56 +178,6 @@
    "notified_at": null
   },
   {
-   "uid": "etenders:180176",
-   "source": "etenders_portal",
-   "source_id": "180176",
-   "tender_no": "RFQNo3 27-11-2026",
-   "title": "Appointment of a Panel of 5 service providers to provide General Building Maintenance and Minor Repair Services to the National Arts Council on an As-and-When-required basis for a period of 2 years.",
-   "entity": "National Arts Council of South Africa",
-   "province": "Gauteng",
-   "category": "Services: Building",
-   "tender_type": "Request for Quotation",
-   "conditions": "h.Disclaimer: The NAC reserves the right not to make an appointment. i.The NAC reserves the right not to accept the lowest quote received. j.The NAC reserves the right to appoint more than one (1) service provider.",
-   "delivery_location": "66 Margaret Mcingana Cnr Gwigwi Mrwebi-Newtown-johannesburg-2113",
-   "published_at": "2026-11-27T00:00:00+02:00",
-   "closing_at": "2026-12-01T12:00:00+02:00",
-   "briefing_session": false,
-   "briefing_compulsory": false,
-   "briefing_at": null,
-   "briefing_venue": null,
-   "contact_person": "Esona Zandile",
-   "contact_email": "supplychain@nac.org.za",
-   "contact_phone": "011-010-8850",
-   "e_submission": false,
-   "documents": [
-    {
-     "name": "RFQ No3 27-11-2026 APPOINTMENT OF A PANEL OF 5 SERVICE PROVIDERS TO PROVIDE GENERAL BUILDING MAINTENANCE AND MINOR REPAIR SERVICES TO THE NATIONAL ARTS COUNCIL ON AN AS-AND-WHEN-RE.pdf",
-     "url": "https://www.etenders.gov.za/home/Download?blobName=c70a36d2-a49f-48f4-93e3-65004a72c9c2.pdf&downloadedFileName=RFQ%20No3%2027-11-2026%20APPOINTMENT%20OF%20A%20PANEL%20OF%205%20SERVICE%20PROVIDERS%20TO%20PROVIDE%20GENERAL%20BUILDING%20MAINTENANCE%20AND%20MINOR%20REPAIR%20SERVICES%20TO%20THE%20NATIONAL%20ARTS%20COUNCIL%20ON%20AN%20AS-AND-WHEN-RE.pdf"
-    }
-   ],
-   "url": "https://www.etenders.gov.za/Home/opportunities?id=1",
-   "cidb_required": [],
-   "score": 60,
-   "band": "Strong",
-   "services_matched": [
-    "building maintenance / repairs"
-   ],
-   "reasons": [
-    "Related work: building maintenance / repairs",
-    "Category: Services: Building",
-    "Preferred province: Gauteng",
-    "No CIDB grading mentioned in the advert",
-    "Request for Quotation (+5)",
-    "Closes 01 Dec 12:00"
-   ],
-   "flags": [
-    "closing_soon"
-   ],
-   "excluded": false,
-   "first_seen_at": "2026-11-27T16:08:44+02:00",
-   "notified_at": null
-  },
-  {
    "uid": "etenders:178596",
    "source": "etenders_portal",
    "source_id": "178596",
@@ -275,6 +229,53 @@
    ],
    "excluded": false,
    "first_seen_at": "2026-11-25T09:56:53+02:00",
+   "notified_at": null
+  },
+  {
+   "uid": "etenders:180521",
+   "source": "etenders_portal",
+   "source_id": "180521",
+   "tender_no": "MPGXC005996R1",
+   "title": "Sewage Maturation Pond Lining Replacement",
+   "entity": "ESKOM",
+   "province": "Free State",
+   "category": "Services: General",
+   "tender_type": "Request for Bid(Open-Tender)",
+   "conditions": null,
+   "delivery_location": "Eskom Holdings SOC Limited-Viljoensdrift, Deneysville-Vereeniging-1930",
+   "published_at": "2026-11-30T00:00:00+02:00",
+   "closing_at": "2026-12-01T10:00:00+02:00",
+   "briefing_session": false,
+   "briefing_compulsory": false,
+   "briefing_at": null,
+   "briefing_venue": null,
+   "contact_person": "Inathi Mayekiso",
+   "contact_email": "MayekiI@eskom.co.za",
+   "contact_phone": "016-457-5819",
+   "e_submission": false,
+   "documents": [
+    {
+     "name": "20210216 Invitation to tender Amended version 1 (002).pdf",
+     "url": "https://www.etenders.gov.za/home/Download?blobName=0fd39657-4681-4c5c-9570-2e2754a313aa.pdf&downloadedFileName=20210216%20Invitation%20to%20tender%20Amended%20version%201%20%28002%29.pdf"
+    }
+   ],
+   "url": "https://www.etenders.gov.za/Home/opportunities?id=1",
+   "cidb_required": [],
+   "score": 55,
+   "band": "Possible",
+   "services_matched": [
+    "dam / pond repair or construction"
+   ],
+   "reasons": [
+    "Core service: dam / pond repair or construction",
+    "No CIDB grading mentioned in the advert",
+    "Closes 01 Dec 10:00"
+   ],
+   "flags": [
+    "closing_soon"
+   ],
+   "excluded": false,
+   "first_seen_at": "2026-11-30T17:57:25+02:00",
    "notified_at": null
   },
   {
@@ -571,56 +572,115 @@
    "notified_at": null
   },
   {
-   "uid": "etenders:175483",
+   "uid": "etenders:180549",
    "source": "etenders_portal",
-   "source_id": "175483",
-   "tender_no": "ATNS/RFP02/08/2026/27/FM-FAPE-BUILDING MAINTENANCE",
-   "title": "Appointment of a service provider for the Provision of Building Maintenance services at ATNS FAPE and remote sites for a period of five (5) years rate base contract on an as-and when required basis",
-   "entity": "Air Traffic and Navigation Services Company Limited",
-   "province": "National",
-   "category": "Services: Building",
+   "source_id": "180549",
+   "tender_no": "DOE08KZNR816",
+   "title": "TURNKEY PROJECT : THE REPAIR AND RENOVATION OF THUSANE PRIMARY SCHOOL IN ZULULAND DISTRICT- KWAZULU-NATAL DEPARTMENT OF EDUCATION STORM DAMAGE PROGRAMME",
+   "entity": "Independent Development Trust",
+   "province": "KwaZulu-Natal",
+   "category": "Construction",
    "tender_type": "Request for Bid(Open-Tender)",
    "conditions": null,
-   "delivery_location": "Allister Miller Drive-Walmer-Gqeberha (Port Elizabeth)-6070",
-   "published_at": "2026-10-23T00:00:00+02:00",
-   "closing_at": "2026-11-30T14:00:00+02:00",
+   "delivery_location": "Thusane Primary School-Nongoma-Zululand-3950",
+   "published_at": "2026-11-30T00:00:00+02:00",
+   "closing_at": "2027-01-18T12:00:00+02:00",
    "briefing_session": true,
-   "briefing_compulsory": false,
-   "briefing_at": "2026-10-29T11:00:00+02:00",
-   "briefing_venue": "Meeting ID: 360 467 242 451 633 Passcode: FW2eC9Ti",
-   "contact_person": "Zanele Mbiza",
-   "contact_email": "Zanelemb@atns.co.za",
-   "contact_phone": "011-607-1000",
-   "e_submission": true,
+   "briefing_compulsory": true,
+   "briefing_at": "2026-12-08T12:00:00+02:00",
+   "briefing_venue": "Thusane Primary School Mbonjeni Area,Nongoma,3950, Zululand District",
+   "contact_person": "Nondumiso Khumalo",
+   "contact_email": "NondumisoK@idt.org.za",
+   "contact_phone": "031-369-7400",
+   "e_submission": false,
    "documents": [
     {
-     "name": "Volume 1A - FAPE Building Maintenance 21_10_26.pdf",
-     "url": "https://www.etenders.gov.za/home/Download?blobName=77ef00e0-a92d-41e7-ac40-a5a16482390d.pdf&downloadedFileName=Volume%201A%20-%20FAPE%20Building%20Maintenance%2021_10_26.pdf"
-    },
-    {
-     "name": "ADDENDUM NO 1-FAPE MAINTENANCE.pdf",
-     "url": "https://www.etenders.gov.za/home/Download?blobName=5b82ced5-cf72-4278-8fc6-c8367e6fc71c.pdf&downloadedFileName=ADDENDUM%20NO%201-FAPE%20MAINTENANCE.pdf"
+     "name": "DOE08KZNR816 THUSANE PRIMARY SCHOOL CIDB ADVERT.pdf",
+     "url": "https://www.etenders.gov.za/home/Download?blobName=c2830b51-0bc4-4790-9a5c-558719837633.pdf&downloadedFileName=DOE08KZNR816%20THUSANE%20PRIMARY%20SCHOOL%20CIDB%20ADVERT.pdf"
     }
    ],
    "url": "https://www.etenders.gov.za/Home/opportunities?id=1",
    "cidb_required": [],
-   "score": 48,
+   "score": 50,
    "band": "Possible",
    "services_matched": [
     "building maintenance / repairs"
    ],
    "reasons": [
     "Related work: building maintenance / repairs",
-    "Category: Services: Building",
-    "National tender (site may be anywhere)",
+    "Category: Construction",
     "No CIDB grading mentioned in the advert",
-    "Closes 30 Nov 14:00"
+    "Compulsory briefing on 08 Dec 12:00"
    ],
    "flags": [
-    "closing_soon"
+    "briefing_compulsory"
    ],
    "excluded": false,
-   "first_seen_at": "2026-11-25T09:56:53+02:00",
+   "first_seen_at": "2026-11-30T17:57:25+02:00",
+   "notified_at": null
+  },
+  {
+   "uid": "etenders:180537",
+   "source": "etenders_portal",
+   "source_id": "180537",
+   "tender_no": "TE/2026/07/2917/8789 RFP",
+   "title": "FOR THE DESIGN, CONSTRUCT, SUPPLY, INSTALLATION, TESTING AND COMMISSIONING OF VARIOUS CIVIL WORKS UPGRADES, ON A ONCE OFF BASIS FOR A PERIOD NOT EXCEEDING SIX (06) MONTHS.",
+   "entity": "Transnet SOC Ltd",
+   "province": "KwaZulu-Natal",
+   "category": "Construction",
+   "tender_type": "Request for Bid(Open-Tender)",
+   "conditions": "Please take note of the special requirements as listed in the RFP document",
+   "delivery_location": "311 Solomon Mahlangu Drive, Rossburgh-Rossburgh-Durban-4000",
+   "published_at": "2026-11-30T00:00:00+02:00",
+   "closing_at": "2027-01-22T16:00:00+02:00",
+   "briefing_session": true,
+   "briefing_compulsory": true,
+   "briefing_at": "2026-12-10T10:00:00+02:00",
+   "briefing_venue": "311 Solomon Mahlangu Drive, Rossburgh",
+   "contact_person": "Sagie Naiker",
+   "contact_email": "Sagie.naiker@transnet.net",
+   "contact_phone": "011-012-2709",
+   "e_submission": false,
+   "documents": [
+    {
+     "name": "Event_8_2_Various_Civil_Scope Updated_28 Oct 2026.pdf",
+     "url": "https://www.etenders.gov.za/home/Download?blobName=76280e4f-af3f-4d5e-bf2f-200cc5f7da02.pdf&downloadedFileName=Event_8_2_Various_Civil_Scope%20Updated_28%20Oct%202026.pdf"
+    },
+    {
+     "name": "RFP CIVIL RESTORATIONS _NEC _26 Nov 2026.pdf",
+     "url": "https://www.etenders.gov.za/home/Download?blobName=6ac359a4-4946-4119-b9cc-51998c1d26d9.pdf&downloadedFileName=RFP%20CIVIL%20RESTORATIONS%20_NEC%20_26%20Nov%202026.pdf"
+    },
+    {
+     "name": "Event_8_2_Civil_BOQ_Rev05__finalised_11 Nov 2026.pdf",
+     "url": "https://www.etenders.gov.za/home/Download?blobName=0b4868c4-c38f-464d-8c37-c22557a5cf08.pdf&downloadedFileName=Event_8_2_Civil_BOQ_Rev05__finalised_11%20Nov%202026.pdf"
+    },
+    {
+     "name": "Technical_Evaluation_Various_Civil_Updated_RkJ4vfg_26 Nov 2026.pdf",
+     "url": "https://www.etenders.gov.za/home/Download?blobName=3164fc7f-823c-4b8f-8000-c8629861eae2.pdf&downloadedFileName=Technical_Evaluation_Various_Civil_Updated_RkJ4vfg_26%20Nov%202026.pdf"
+    },
+    {
+     "name": "PEMM_DBN_SOW_056_Event_8.2_BOQ (1)_23 Nov 2026.xlsx",
+     "url": "https://www.etenders.gov.za/home/Download?blobName=6bf7116c-db5e-44fb-a541-df50c3220c7e.xlsx&downloadedFileName=PEMM_DBN_SOW_056_Event_8.2_BOQ%20%281%29_23%20Nov%202026.xlsx"
+    }
+   ],
+   "url": "https://www.etenders.gov.za/Home/opportunities?id=1",
+   "cidb_required": [],
+   "score": 50,
+   "band": "Possible",
+   "services_matched": [
+    "civil works"
+   ],
+   "reasons": [
+    "Related work: civil works",
+    "Category: Construction",
+    "No CIDB grading mentioned in the advert",
+    "Compulsory briefing on 10 Dec 10:00"
+   ],
+   "flags": [
+    "briefing_compulsory"
+   ],
+   "excluded": false,
+   "first_seen_at": "2026-11-30T17:57:25+02:00",
    "notified_at": null
   },
   {
@@ -810,56 +870,6 @@
     "No CIDB grading mentioned in the advert"
    ],
    "flags": [],
-   "excluded": false,
-   "first_seen_at": "2026-11-25T09:56:53+02:00",
-   "notified_at": null
-  },
-  {
-   "uid": "etenders:179521",
-   "source": "etenders_portal",
-   "source_id": "179521",
-   "tender_no": "ATNS/RFP04/11/2026/27-ATA-BUILDING MAINTENANCE",
-   "title": "Appointment of a suitably qualified and experienced service provider to provide plumbing and general building maintenance services at the Aviation Training Academy (ATA) for a period of five (5) years on an as and-when required basis",
-   "entity": "Air Traffic and Navigation Services Company Limited",
-   "province": "National",
-   "category": "Services: Building",
-   "tender_type": "Request for Proposal",
-   "conditions": null,
-   "delivery_location": "Bonaero Drive-Bonaero Park - ATA-Kempton Park-1627",
-   "published_at": "2026-11-23T00:00:00+02:00",
-   "closing_at": "2027-01-27T14:00:00+02:00",
-   "briefing_session": true,
-   "briefing_compulsory": true,
-   "briefing_at": "2026-11-30T11:00:00+02:00",
-   "briefing_venue": "ATNS Aviation Training Academy (ATA) 14 Bonaero Drive Bonaero Park Kempton Park Gauteng",
-   "contact_person": "Bright Blessie",
-   "contact_email": "BrightB@atns.co.za",
-   "contact_phone": "011-607-1000",
-   "e_submission": true,
-   "documents": [
-    {
-     "name": "Volume 1A - Building Maintenance ATA.pdf",
-     "url": "https://www.etenders.gov.za/home/Download?blobName=9a52157c-0e53-4bc7-936b-0487529adaa5.pdf&downloadedFileName=Volume%201A%20-%20Building%20Maintenance%20ATA.pdf"
-    }
-   ],
-   "url": "https://www.etenders.gov.za/Home/opportunities?id=1",
-   "cidb_required": [],
-   "score": 33,
-   "band": "Low",
-   "services_matched": [
-    "building maintenance / repairs"
-   ],
-   "reasons": [
-    "Related work: building maintenance / repairs",
-    "Mainly another trade (electrical / plumbing / mechanical...)",
-    "Category: Services: Building",
-    "National tender (site may be anywhere)",
-    "No CIDB grading mentioned in the advert",
-    "Compulsory briefing on 30 Nov 11:00"
-   ],
-   "flags": [
-    "briefing_compulsory"
-   ],
    "excluded": false,
    "first_seen_at": "2026-11-25T09:56:53+02:00",
    "notified_at": null
@@ -2211,6 +2221,56 @@
    ],
    "flags": [
     "cidb_required",
+    "briefing_missed"
+   ],
+   "excluded": false,
+   "first_seen_at": "2026-11-25T09:56:53+02:00",
+   "notified_at": null
+  },
+  {
+   "uid": "etenders:179521",
+   "source": "etenders_portal",
+   "source_id": "179521",
+   "tender_no": "ATNS/RFP04/11/2026/27-ATA-BUILDING MAINTENANCE",
+   "title": "Appointment of a suitably qualified and experienced service provider to provide plumbing and general building maintenance services at the Aviation Training Academy (ATA) for a period of five (5) years on an as and-when required basis",
+   "entity": "Air Traffic and Navigation Services Company Limited",
+   "province": "National",
+   "category": "Services: Building",
+   "tender_type": "Request for Proposal",
+   "conditions": null,
+   "delivery_location": "Bonaero Drive-Bonaero Park - ATA-Kempton Park-1627",
+   "published_at": "2026-11-23T00:00:00+02:00",
+   "closing_at": "2027-01-27T14:00:00+02:00",
+   "briefing_session": true,
+   "briefing_compulsory": true,
+   "briefing_at": "2026-11-30T11:00:00+02:00",
+   "briefing_venue": "ATNS Aviation Training Academy (ATA) 14 Bonaero Drive Bonaero Park Kempton Park Gauteng",
+   "contact_person": "Bright Blessie",
+   "contact_email": "BrightB@atns.co.za",
+   "contact_phone": "011-607-1000",
+   "e_submission": true,
+   "documents": [
+    {
+     "name": "Volume 1A - Building Maintenance ATA.pdf",
+     "url": "https://www.etenders.gov.za/home/Download?blobName=9a52157c-0e53-4bc7-936b-0487529adaa5.pdf&downloadedFileName=Volume%201A%20-%20Building%20Maintenance%20ATA.pdf"
+    }
+   ],
+   "url": "https://www.etenders.gov.za/Home/opportunities?id=1",
+   "cidb_required": [],
+   "score": 0,
+   "band": "Low",
+   "services_matched": [
+    "building maintenance / repairs"
+   ],
+   "reasons": [
+    "Related work: building maintenance / repairs",
+    "Mainly another trade (electrical / plumbing / mechanical...)",
+    "Category: Services: Building",
+    "National tender (site may be anywhere)",
+    "No CIDB grading mentioned in the advert",
+    "Compulsory briefing was on 30 Nov 11:00: missed"
+   ],
+   "flags": [
     "briefing_missed"
    ],
    "excluded": false,
