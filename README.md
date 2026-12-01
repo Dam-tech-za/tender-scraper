@@ -6,8 +6,9 @@ plus **supply & delivery** tenders for building materials and other goods Damtec
 
 Every weekday morning it scans **every open tender on the National Treasury eTenders portal** (about 2,200
 at any time, from all national and provincial departments, municipalities and SOEs such as Eskom,
-Transnet, SANRAL, Rand Water and Johannesburg Water). It scores each one for fit with Damtech, and emails the new
-matches with a filterable dashboard attached.
+Transnet, SANRAL, Rand Water and Johannesburg Water). It scores each one for fit with Damtech and builds a filterable dashboard.
+A daily **bid desk** session then turns the best ones into draft bid packs in OneDrive (see
+`bidding/PLAYBOOK.md`). Nothing is emailed by default.
 
 It runs on GitHub Actions. No server, no database and no paid services are needed, and your computer can stay off.
 
@@ -54,8 +55,8 @@ eTenders portal ──► dedupe ──► score 0–100 with reasons ──► 
    | Compulsory briefing already missed | −40, capped at 20 (you can't bid) |
    | Closes within 2 days | −10 |
 
-4. **Email (weekdays 06:30):** new Possible-and-up tenders, plus reminders for compulsory briefings and
-   closing dates in the next 3 days. Each tender is emailed once.
+4. **Email (optional, off by default):** an email digest of new Possible-and-up tenders. It is sent only
+   when the workflow is started by hand with *Send the email digest* ticked and email secrets are set.
 5. **Dashboard:** a single HTML file attached to the email (and optionally on GitHub Pages). It has search,
    province / band / **work type** / closing-date filters, "No CIDB needed", "Hide missed briefings", and per-browser
    *Seen* and *Interested* markers.
@@ -86,7 +87,7 @@ shown as *"CIDB (grade in documents)"*.
 1. Push this repo to GitHub (private is fine).
 2. **Settings → Actions → General → Workflow permissions:** *Read and write* (the workflow commits
    `data/` back so it remembers what it already emailed).
-3. **Settings → Secrets and variables → Actions → Secrets.** Set up one email transport:
+3. Optional, only if you ever want the email digest. **Settings → Secrets and variables → Actions → Secrets.** Set up one email transport:
    - **Resend** (free tier, simplest): `RESEND_API_KEY`, `EMAIL_FROM` (an address on a domain verified in
      Resend, e.g. `tenders@dam-tech.co.za`), `EMAIL_TO` (comma-separated).
    - **SMTP** (e.g. Microsoft 365): `SMTP_HOST=smtp.office365.com`, `SMTP_PORT=587`, `SMTP_USER`,
@@ -105,7 +106,8 @@ shown as *"CIDB (grade in documents)"*.
 
 | When | What |
 | --- | --- |
-| Weekdays 06:30 | scrape + email digest |
+| Weekdays 06:30 | scrape (no email) |
+| Weekdays 07:15 | bid desk session prepares packs in OneDrive (scheduled task in Claude) |
 | Daily 13:00 | scrape (refreshes data and dashboard) |
 
 ## Local use
