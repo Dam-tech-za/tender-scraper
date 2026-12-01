@@ -1,12 +1,12 @@
 {
  "meta": {
-  "generated_at": "2026-11-30T17:57:25+02:00",
-  "open_tenders_scanned": 2056,
+  "generated_at": "2026-12-01T01:59:52+02:00",
+  "open_tenders_scanned": 2067,
   "sources": {
    "etenders_portal": {
     "ok": true,
-    "count": 2059,
-    "seconds": 8.1
+    "count": 2070,
+    "seconds": 8.9
    }
   },
   "company": "Damtech",
@@ -276,6 +276,51 @@
    ],
    "excluded": false,
    "first_seen_at": "2026-11-30T17:57:25+02:00",
+   "notified_at": null
+  },
+  {
+   "uid": "etenders:180607",
+   "source": "etenders_portal",
+   "source_id": "180607",
+   "tender_no": "ORTIA8300/2026/RFP",
+   "title": "REQUEST FOR PROPOSALS FOR THE PROVISION OF PROVISION OF SUPPLY, DELIVERY AND OFFLOADING OF GENERAL BUILDING MAINTENANCE SPARES AND MATERIALS AS AND WHEN NEEDED/REQUIRED",
+   "entity": "Airports Company of South Africa",
+   "province": "Gauteng",
+   "category": "Other service activities",
+   "tender_type": "Request for Proposal",
+   "conditions": null,
+   "delivery_location": "1 Jones Road-Kempton Park-Gauteng-1632",
+   "published_at": "2026-11-30T00:00:00+02:00",
+   "closing_at": "2027-01-13T11:00:00+02:00",
+   "briefing_session": true,
+   "briefing_compulsory": false,
+   "briefing_at": "2026-12-09T10:00:00+02:00",
+   "briefing_venue": "https://teams.microsoft.com/meet/3162384692576711?p=KXJiNqO07J7TWrvw11",
+   "contact_person": "Portia Motsieloa",
+   "contact_email": "Portia.Motsieloa@airports.co.za",
+   "contact_phone": "011-723-1400",
+   "e_submission": false,
+   "documents": [
+    {
+     "name": "RFP - Supply Delivery and Offloading of Spares and Materials (Final).pdf",
+     "url": "https://www.etenders.gov.za/home/Download?blobName=52bfd8b7-e0c3-47c2-b975-0b6b38d10829.pdf&downloadedFileName=RFP%20-%20Supply%20Delivery%20and%20Offloading%20of%20Spares%20and%20Materials%20%28Final%29.pdf"
+    }
+   ],
+   "url": "https://www.etenders.gov.za/Home/opportunities?id=1",
+   "cidb_required": [],
+   "score": 55,
+   "band": "Possible",
+   "services_matched": [
+    "building maintenance / repairs"
+   ],
+   "reasons": [
+    "Related work: building maintenance / repairs",
+    "Preferred province: Gauteng",
+    "No CIDB grading mentioned in the advert"
+   ],
+   "flags": [],
+   "excluded": false,
+   "first_seen_at": "2026-12-01T01:59:52+02:00",
    "notified_at": null
   },
   {
