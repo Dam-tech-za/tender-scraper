@@ -1,12 +1,12 @@
 {
  "meta": {
-  "generated_at": "2026-12-01T01:59:52+02:00",
-  "open_tenders_scanned": 2067,
+  "generated_at": "2026-12-02T00:58:22+02:00",
+  "open_tenders_scanned": 2072,
   "sources": {
    "etenders_portal": {
     "ok": true,
-    "count": 2070,
-    "seconds": 8.9
+    "count": 2074,
+    "seconds": 8.2
    }
   },
   "company": "Damtech",
@@ -16,6 +16,61 @@
   ]
  },
  "tenders": [
+  {
+   "uid": "etenders:180809",
+   "source": "etenders_portal",
+   "source_id": "180809",
+   "tender_no": "T70-12-26",
+   "title": "APPOINTMENT OF A SPECIALIST WATERPROOFING CONTRACTOR FOR FLAT CONCRETE ROOF REPAIRS AND THE INSTALLATION OF STYRENE-BUTADIENE-STYRENE (SBS) TORCH-ON WATERPROOFING MEMBRANE SYSTEMS AT IDC HEAD OFFICE",
+   "entity": "Industrial Development Corporation of South Africa Limited",
+   "province": "Gauteng",
+   "category": "Services: Building",
+   "tender_type": "Request for Proposal",
+   "conditions": null,
+   "delivery_location": "19 Fredman Drive -Sandton-Johannesburg-2196",
+   "published_at": "2026-12-01T00:00:00+02:00",
+   "closing_at": "2026-12-15T11:00:00+02:00",
+   "briefing_session": true,
+   "briefing_compulsory": true,
+   "briefing_at": "2026-12-08T11:00:00+02:00",
+   "briefing_venue": "IDC Head office,19 Fredman Drive, Sandown, Sandton",
+   "contact_person": "Hlongwane Hleketa",
+   "contact_email": "hleketah@idc.co.za",
+   "contact_phone": "011-269-3032",
+   "e_submission": false,
+   "documents": [
+    {
+     "name": "T70-12-26 Roof Waterproofing.pdf",
+     "url": "https://www.etenders.gov.za/home/Download?blobName=08e1eca4-75c0-46d9-bf3f-11f79870cd57.pdf&downloadedFileName=T70-12-26%20Roof%20Waterproofing.pdf"
+    },
+    {
+     "name": "Annex 9 - BOQ_Waterproofing_Roof_Repairs v3.xlsx",
+     "url": "https://www.etenders.gov.za/home/Download?blobName=c9ef9bc3-699c-4388-96f0-8a70827c5b51.xlsx&downloadedFileName=Annex%209%20-%20BOQ_Waterproofing_Roof_Repairs%20v3.xlsx"
+    }
+   ],
+   "url": "https://www.etenders.gov.za/Home/opportunities?id=1",
+   "cidb_required": [],
+   "score": 100,
+   "band": "Hot",
+   "services_matched": [
+    "waterproofing",
+    "torch-on / bitumen membrane",
+    "roof repair / maintenance"
+   ],
+   "reasons": [
+    "Core service: waterproofing, torch-on / bitumen membrane",
+    "Category: Services: Building",
+    "Preferred province: Gauteng",
+    "No CIDB grading mentioned in the advert",
+    "Compulsory briefing on 08 Dec 11:00"
+   ],
+   "flags": [
+    "briefing_compulsory"
+   ],
+   "excluded": false,
+   "first_seen_at": "2026-12-02T00:58:22+02:00",
+   "notified_at": null
+  },
   {
    "uid": "etenders:179677",
    "source": "etenders_portal",
@@ -125,6 +180,53 @@
    "notified_at": null
   },
   {
+   "uid": "etenders:180765",
+   "source": "etenders_portal",
+   "source_id": "180765",
+   "tender_no": "RFP068/2026",
+   "title": "APPOINTMENT OF A SERVICE PROVIDER FOR THE SUPPLY, INSTALLATION AND REFURBISHMENT OF MECHANICAL AND ELECTRICAL WORKS FOR THE CONSTRUCTION OF THE TZANEEN DAM.",
+   "entity": "Development Bank of Southern Africa",
+   "province": "Limpopo",
+   "category": "Services: Electrical",
+   "tender_type": "Request for Proposal",
+   "conditions": "Tender documents can be downloaded on DBSA website from 2 December 2026- https://www.dbsa.org/procurement. The closing time for receipt of Tenders is 23h55 on Tuesday, January 26, 2027. No. 1 Voortrekker Road, Tzaneen Dam, Construction North office - Tzaneen. Please use Deer Park Road to access the briefing venue",
+   "delivery_location": "Deer Park Road-Tzaneen Dam (Doornhoek)-Tzaneen-0850",
+   "published_at": "2026-12-01T00:00:00+02:00",
+   "closing_at": "2027-01-26T23:30:00+02:00",
+   "briefing_session": true,
+   "briefing_compulsory": true,
+   "briefing_at": "2026-12-09T11:00:00+02:00",
+   "briefing_venue": "Voortrekker Road, Tzaneen Dam, Construction North office - Tzaneen.",
+   "contact_person": "Nokuthula Sangweni",
+   "contact_email": "NokuthulaSCM@dbsa.org",
+   "contact_phone": "011-313-3101",
+   "e_submission": false,
+   "documents": [
+    {
+     "name": "RFP068.2026 Tender Pack.zip",
+     "url": "https://www.etenders.gov.za/home/Download?blobName=b5128af2-5db8-4b47-972b-1ade5f9f5a28.zip&downloadedFileName=RFP068.2026%20Tender%20Pack.zip"
+    }
+   ],
+   "url": "https://www.etenders.gov.za/Home/opportunities?id=1",
+   "cidb_required": [],
+   "score": 65,
+   "band": "Strong",
+   "services_matched": [
+    "dam / pond repair or construction"
+   ],
+   "reasons": [
+    "Core service: dam / pond repair or construction",
+    "No CIDB grading mentioned in the advert",
+    "Compulsory briefing on 09 Dec 11:00"
+   ],
+   "flags": [
+    "briefing_compulsory"
+   ],
+   "excluded": false,
+   "first_seen_at": "2026-12-02T00:58:22+02:00",
+   "notified_at": null
+  },
+  {
    "uid": "etenders:179190",
    "source": "etenders_portal",
    "source_id": "179190",
@@ -178,35 +280,31 @@
    "notified_at": null
   },
   {
-   "uid": "etenders:178596",
+   "uid": "etenders:180614",
    "source": "etenders_portal",
-   "source_id": "178596",
-   "tender_no": "SGR/AS-AND-WHEN-GEN-BUILDING-MAINT/01/11/2026)",
-   "title": "APPOINT A CONTRACTOR FOR AS AND WHN GENERAL BUILDING MAINTENANCE OF SOUTH GAUTENG REGION FOR A PERIOD OF 24 MONTHS(RE-ADVERT)",
-   "entity": "Passenger Rail Agency of South Africa",
+   "source_id": "180614",
+   "tender_no": "RFQ 202182",
+   "title": "APPOINTMENT OF A SERVICE PROVIDER FOR GAS SYSTEMS REPAIRS AND MAINTENANCE FOR SABS SITES FOR A PERIOD OF 36 MONTHS.",
+   "entity": "The South African Bureau of Standards (SABS)",
    "province": "Gauteng",
-   "category": "Services: Building",
+   "category": "Other service activities",
    "tender_type": "Request for Quotation",
-   "conditions": "-HAND DELIVERY ONLY -VALIDITY IS 60 WORKING DAYS EXCLUDING WEEKENDS",
-   "delivery_location": "30 Wolmarans street,Umjantshi house-Braamfontein-Johannesburg-2000",
-   "published_at": "2026-11-17T00:00:00+02:00",
-   "closing_at": "2026-12-01T12:00:00+02:00",
-   "briefing_session": false,
+   "conditions": null,
+   "delivery_location": "1 Dr Lategan Road-Groenkloof -Pretoria -0001",
+   "published_at": "2026-12-01T00:00:00+02:00",
+   "closing_at": "2026-12-09T11:00:00+02:00",
+   "briefing_session": true,
    "briefing_compulsory": false,
-   "briefing_at": null,
-   "briefing_venue": null,
-   "contact_person": "Thope Maphiri",
-   "contact_email": "Tmaphiri@prasa.com",
-   "contact_phone": "011-013-1687",
+   "briefing_at": "2026-12-03T12:00:00+02:00",
+   "briefing_venue": "Microsoft Teams",
+   "contact_person": "Ntobeko Mweli",
+   "contact_email": "Ntobeko.Mweli@sabs.co.za",
+   "contact_phone": "012-428-6691",
    "e_submission": false,
    "documents": [
     {
-     "name": "Specification_As and When General Building SGR -  2026 Updated doc.pdf",
-     "url": "https://www.etenders.gov.za/home/Download?blobName=c2d0ac55-acbf-4582-a199-45c795ef7f10.pdf&downloadedFileName=Specification_As%20and%20When%20General%20Building%20SGR%20-%20%202026%20Updated%20doc.pdf"
-    },
-    {
-     "name": "36.2. Master RFQ AS AND WHEN GEN BUILDING.pdf",
-     "url": "https://www.etenders.gov.za/home/Download?blobName=0fe250d1-b294-4060-9e88-ab6e4ec32583.pdf&downloadedFileName=36.2.%20Master%20RFQ%20AS%20AND%20WHEN%20GEN%20BUILDING.pdf"
+     "name": "RFQ 202182 - Gas Repairs 36 months.pdf",
+     "url": "https://www.etenders.gov.za/home/Download?blobName=ee88d7ce-4b57-457e-bb07-7064fc702880.pdf&downloadedFileName=RFQ%20202182%20-%20Gas%20Repairs%2036%20months.pdf"
     }
    ],
    "url": "https://www.etenders.gov.za/Home/opportunities?id=1",
@@ -218,45 +316,41 @@
    ],
    "reasons": [
     "Related work: building maintenance / repairs",
-    "Category: Services: Building",
     "Preferred province: Gauteng",
     "No CIDB grading mentioned in the advert",
-    "Request for Quotation (+5)",
-    "Closes 01 Dec 12:00"
+    "Request for Quotation (+5)"
    ],
-   "flags": [
-    "closing_soon"
-   ],
+   "flags": [],
    "excluded": false,
-   "first_seen_at": "2026-11-25T09:56:53+02:00",
+   "first_seen_at": "2026-12-02T00:58:22+02:00",
    "notified_at": null
   },
   {
-   "uid": "etenders:180521",
+   "uid": "etenders:180727",
    "source": "etenders_portal",
-   "source_id": "180521",
-   "tender_no": "MPGXC005996R1",
-   "title": "Sewage Maturation Pond Lining Replacement",
-   "entity": "ESKOM",
-   "province": "Free State",
-   "category": "Services: General",
-   "tender_type": "Request for Bid(Open-Tender)",
+   "source_id": "180727",
+   "tender_no": "RFQ/FAC/BLUFFJTROSS/11/2026",
+   "title": "Provision of General and Building Maintenance Services for the PPECB-Durban Bluff and JT Ross Office",
+   "entity": "Perishable Products Export Control Board",
+   "province": "KwaZulu-Natal",
+   "category": "Services to buildings and landscape activities",
+   "tender_type": "Request for Quotation",
    "conditions": null,
-   "delivery_location": "Eskom Holdings SOC Limited-Viljoensdrift, Deneysville-Vereeniging-1930",
-   "published_at": "2026-11-30T00:00:00+02:00",
-   "closing_at": "2026-12-01T10:00:00+02:00",
-   "briefing_session": false,
-   "briefing_compulsory": false,
-   "briefing_at": null,
-   "briefing_venue": null,
-   "contact_person": "Inathi Mayekiso",
-   "contact_email": "MayekiI@eskom.co.za",
-   "contact_phone": "016-457-5819",
+   "delivery_location": "2 Old Mission Road-Bluff-Durban-1052",
+   "published_at": "2026-12-01T00:00:00+02:00",
+   "closing_at": "2026-12-15T16:00:00+02:00",
+   "briefing_session": true,
+   "briefing_compulsory": true,
+   "briefing_at": "2026-12-03T13:00:00+02:00",
+   "briefing_venue": "2 Old Mission Road/Bluff/Durban",
+   "contact_person": "Simphiwe Yende",
+   "contact_email": "SimphiweY@ppecb.com",
+   "contact_phone": "021-930-1134",
    "e_submission": false,
    "documents": [
     {
-     "name": "20210216 Invitation to tender Amended version 1 (002).pdf",
-     "url": "https://www.etenders.gov.za/home/Download?blobName=0fd39657-4681-4c5c-9570-2e2754a313aa.pdf&downloadedFileName=20210216%20Invitation%20to%20tender%20Amended%20version%201%20%28002%29.pdf"
+     "name": "RFQ Provision of General Building Maintanance service.pdf",
+     "url": "https://www.etenders.gov.za/home/Download?blobName=162a2f76-e531-4a3e-8696-eb2bfafae6a9.pdf&downloadedFileName=RFQ%20Provision%20of%20General%20Building%20Maintanance%20service.pdf"
     }
    ],
    "url": "https://www.etenders.gov.za/Home/opportunities?id=1",
@@ -264,18 +358,20 @@
    "score": 55,
    "band": "Possible",
    "services_matched": [
-    "dam / pond repair or construction"
+    "building maintenance / repairs"
    ],
    "reasons": [
-    "Core service: dam / pond repair or construction",
+    "Related work: building maintenance / repairs",
+    "Category: Services to buildings and landscape activities",
     "No CIDB grading mentioned in the advert",
-    "Closes 01 Dec 10:00"
+    "Request for Quotation (+5)",
+    "Compulsory briefing on 03 Dec 13:00"
    ],
    "flags": [
-    "closing_soon"
+    "briefing_compulsory"
    ],
    "excluded": false,
-   "first_seen_at": "2026-11-30T17:57:25+02:00",
+   "first_seen_at": "2026-12-02T00:58:22+02:00",
    "notified_at": null
   },
   {
@@ -321,6 +417,52 @@
    "flags": [],
    "excluded": false,
    "first_seen_at": "2026-12-01T01:59:52+02:00",
+   "notified_at": null
+  },
+  {
+   "uid": "etenders:180703",
+   "source": "etenders_portal",
+   "source_id": "180703",
+   "tender_no": "E3905GXMPDUV",
+   "title": "MAINTENANCE OF THE ASH DAM FACILITY AND OTHER ASSOCIATED DAMS AND SYSTEMS AT DUVHA POWER STATION FOR A PERIOD OF 60 MONTHS.",
+   "entity": "ESKOM",
+   "province": "Mpumalanga",
+   "category": "Civil engineering",
+   "tender_type": "Request for Quotation",
+   "conditions": null,
+   "delivery_location": "Duvha Power Station-Emalahleni-Witbank-1035",
+   "published_at": "2026-12-01T00:00:00+02:00",
+   "closing_at": "2027-01-22T10:00:00+02:00",
+   "briefing_session": true,
+   "briefing_compulsory": false,
+   "briefing_at": "2026-12-09T11:00:00+02:00",
+   "briefing_venue": "MS Teams",
+   "contact_person": "Tebogo Seyama",
+   "contact_email": "molotstm@eskom.co.za",
+   "contact_phone": "013-690-0193",
+   "e_submission": false,
+   "documents": [
+    {
+     "name": "Tender Documents.zip",
+     "url": "https://www.etenders.gov.za/home/Download?blobName=6b9d58c3-37bb-4dc7-8796-3c8bd0cb78bc.zip&downloadedFileName=Tender%20Documents.zip"
+    }
+   ],
+   "url": "https://www.etenders.gov.za/Home/opportunities?id=1",
+   "cidb_required": [],
+   "score": 55,
+   "band": "Possible",
+   "services_matched": [
+    "polluted / ash dams (related)"
+   ],
+   "reasons": [
+    "Related work: polluted / ash dams (related)",
+    "Category: Civil engineering",
+    "No CIDB grading mentioned in the advert",
+    "Request for Quotation (+5)"
+   ],
+   "flags": [],
+   "excluded": false,
+   "first_seen_at": "2026-12-02T00:58:22+02:00",
    "notified_at": null
   },
   {
@@ -1178,6 +1320,52 @@
    "notified_at": null
   },
   {
+   "uid": "etenders:180684",
+   "source": "etenders_portal",
+   "source_id": "180684",
+   "tender_no": "NST26/022RFQ",
+   "title": "EMALAHLENI (WITBANK) LABOUR BUILDING PROVINCIAL OFFICE: INSTALLATION OF 2X5000LT WATER TANKS WITH PUMP ON GROUND FLOOR AND SUPPLY OF FRESH AIR HANDLER IN MAIN BOARDROOM (C41)",
+   "entity": "Public Works",
+   "province": "Mpumalanga",
+   "category": "Services: Professional",
+   "tender_type": "Request for Quotation",
+   "conditions": null,
+   "delivery_location": "30 BROWN STREET-NELSPRUIT-NELSPRUIT-1200",
+   "published_at": "2026-12-01T00:00:00+02:00",
+   "closing_at": "2026-12-14T11:00:00+02:00",
+   "briefing_session": false,
+   "briefing_compulsory": false,
+   "briefing_at": null,
+   "briefing_venue": null,
+   "contact_person": "AYANDA MKHONZA",
+   "contact_email": "ayanda.mkonza@dpw.gov.za",
+   "contact_phone": "013-753-6318",
+   "e_submission": false,
+   "documents": [
+    {
+     "name": "NST26-022RFQ PDF.pdf",
+     "url": "https://www.etenders.gov.za/home/Download?blobName=f9387c18-923d-40e5-b88c-baa79bbebf06.pdf&downloadedFileName=NST26-022RFQ%20PDF.pdf"
+    }
+   ],
+   "url": "https://www.etenders.gov.za/Home/opportunities?id=1",
+   "cidb_required": [],
+   "score": 20,
+   "band": "Low",
+   "services_matched": [
+    "water storage tanks"
+   ],
+   "reasons": [
+    "Related work: water storage tanks",
+    "Mainly another trade (electrical / plumbing / mechanical...)",
+    "No CIDB grading mentioned in the advert",
+    "Request for Quotation (+5)"
+   ],
+   "flags": [],
+   "excluded": false,
+   "first_seen_at": "2026-12-02T00:58:22+02:00",
+   "notified_at": null
+  },
+  {
    "uid": "etenders:171561",
    "source": "etenders_portal",
    "source_id": "171561",
@@ -1733,6 +1921,51 @@
    ],
    "excluded": false,
    "first_seen_at": "2026-11-25T09:56:53+02:00",
+   "notified_at": null
+  },
+  {
+   "uid": "etenders:180794",
+   "source": "etenders_portal",
+   "source_id": "180794",
+   "tender_no": "SLM/SCM/41/2026/2027",
+   "title": "REPAIRS AND MAINTENANCE OF AIR-CONDITIONERS IN CALA MUNICIPAL OFFICES",
+   "entity": "Sakhisizwe Local Municipality",
+   "province": "Eastern Cape",
+   "category": "Services: Electrical",
+   "tender_type": "Request for Bid(Open-Tender)",
+   "conditions": "80/20",
+   "delivery_location": "15 MACLEAR ROAD -ELLIOT-ELLIOT-5460",
+   "published_at": "2026-12-01T00:00:00+02:00",
+   "closing_at": "2026-12-18T12:00:00+02:00",
+   "briefing_session": false,
+   "briefing_compulsory": false,
+   "briefing_at": null,
+   "briefing_venue": null,
+   "contact_person": "MR S.SHAZI",
+   "contact_email": "sshazi@sakhisizwe.gov.za",
+   "contact_phone": "047-877-5200",
+   "e_submission": false,
+   "documents": [
+    {
+     "name": "TENDER DOCUMENT REPAIRS AND MAINTAINANCE OF AIRCON.pdf",
+     "url": "https://www.etenders.gov.za/home/Download?blobName=94816b76-7af4-43ee-832b-94bb02f031dd.pdf&downloadedFileName=TENDER%20DOCUMENT%20REPAIRS%20AND%20MAINTAINANCE%20OF%20AIRCON.pdf"
+    }
+   ],
+   "url": "https://www.etenders.gov.za/Home/opportunities?id=1",
+   "cidb_required": [],
+   "score": 15,
+   "band": "Low",
+   "services_matched": [
+    "building maintenance / repairs"
+   ],
+   "reasons": [
+    "Related work: building maintenance / repairs",
+    "Mainly another trade (electrical / plumbing / mechanical...)",
+    "No CIDB grading mentioned in the advert"
+   ],
+   "flags": [],
+   "excluded": false,
+   "first_seen_at": "2026-12-02T00:58:22+02:00",
    "notified_at": null
   },
   {
