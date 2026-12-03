@@ -70,6 +70,52 @@ def cmd_digest(args: argparse.Namespace) -> int:
     return 0
 
 
+def cmd_shortlist(args: argparse.Namespace) -> int:
+    from tender_scout import bidding
+    from tender_scout.store import JsonStore
+
+    tenders, meta = JsonStore(get_settings().data_dir).load_tenders()
+    done = bidding.register_uids(Path(args.register).read_text(encoding="utf-8")) if args.register else set()
+    picks = bidding.shortlist(tenders, done=done, cfg=bidding.load_bidding())
+    out = [
+        {
+            "action": p.action,
+            "why": p.why,
+            "uid": p.tender.uid,
+            "tender_no": p.tender.tender_no,
+            "title": p.tender.title,
+            "entity": p.tender.entity,
+            "province": p.tender.province,
+            "work_type": p.tender.work_type,
+            "band": p.tender.band,
+            "score": p.tender.score,
+            "closing_at": p.tender.closing_at.isoformat() if p.tender.closing_at else None,
+            "briefing_compulsory": p.tender.briefing_compulsory,
+            "briefing_at": p.tender.briefing_at.isoformat() if p.tender.briefing_at else None,
+            "briefing_venue": p.tender.briefing_venue,
+            "reasons": p.tender.reasons,
+            "documents": [d.model_dump() for d in p.tender.documents],
+        }
+        for p in picks
+    ]
+    print(json.dumps({"generated_at": meta.get("generated_at"), "picks": out}, indent=1, ensure_ascii=False))
+    return 0
+
+
+def cmd_docs(args: argparse.Namespace) -> int:
+    from tender_scout import bidding
+    from tender_scout.store import JsonStore
+
+    tenders, _ = JsonStore(get_settings().data_dir).load_tenders()
+    match = [t for t in tenders if t.uid == args.uid or t.source_id == args.uid]
+    if not match:
+        print(f"Tender {args.uid} is not in data/tenders.json (run scrape first).", file=sys.stderr)
+        return 1
+    results = bidding.fetch_documents(match[0], Path(args.out))
+    print(json.dumps(results, indent=1, ensure_ascii=False))
+    return 0 if all("error" not in r for r in results) else 2
+
+
 def main(argv: list[str] | None = None) -> int:
     parser = argparse.ArgumentParser(prog="tender-scout", description="South African tender monitor for Damtech")
     sub = parser.add_subparsers(dest="command", required=True)
@@ -82,6 +128,13 @@ def main(argv: list[str] | None = None) -> int:
     g.add_argument("--always", action="store_true", help="Send even when there is nothing new")
     g.add_argument("--print-html", action="store_true")
     g.set_defaults(fn=cmd_digest)
+    s = sub.add_parser("shortlist", help="Pick today's tenders for the bid desk (JSON)")
+    s.add_argument("--register", help="Local copy of the OneDrive Bid Register.csv; listed uids are skipped")
+    s.set_defaults(fn=cmd_shortlist)
+    dc = sub.add_parser("docs", help="Download a tender's documents and extract PDF text")
+    dc.add_argument("uid", help="Tender uid (etenders:123456) or eTenders id")
+    dc.add_argument("--out", required=True)
+    dc.set_defaults(fn=cmd_docs)
     args = parser.parse_args(argv)
     _logging()
     try:
