@@ -1,12 +1,12 @@
 {
  "meta": {
-  "generated_at": "2026-12-03T06:07:39+02:00",
-  "open_tenders_scanned": 2044,
+  "generated_at": "2026-12-03T15:13:55+02:00",
+  "open_tenders_scanned": 2041,
   "sources": {
    "etenders_portal": {
     "ok": true,
-    "count": 2048,
-    "seconds": 8.7
+    "count": 2045,
+    "seconds": 8.1
    }
   },
   "company": "Damtech",
@@ -313,6 +313,14 @@
     {
      "name": "RFP068.2026 Tender Pack.zip",
      "url": "https://www.etenders.gov.za/home/Download?blobName=b5128af2-5db8-4b47-972b-1ade5f9f5a28.zip&downloadedFileName=RFP068.2026%20Tender%20Pack.zip"
+    },
+    {
+     "name": "RFP068.2026 Addendum 01.docx (2).pdf",
+     "url": "https://www.etenders.gov.za/home/Download?blobName=d38bc0dd-004b-4e3a-bb77-9d9db0f7f26f.pdf&downloadedFileName=RFP068.2026%20Addendum%2001.docx%20%282%29.pdf"
+    },
+    {
+     "name": "RFP068.2025 Mechanical Drawings.zip",
+     "url": "https://www.etenders.gov.za/home/Download?blobName=671750ea-c3f0-4fb3-8b02-d305ac0dc3a6.zip&downloadedFileName=RFP068.2025%20Mechanical%20Drawings.zip"
     }
    ],
    "url": "https://www.etenders.gov.za/Home/opportunities?id=1",
@@ -397,7 +405,7 @@
    "province": "Gauteng",
    "category": "Services: Building",
    "tender_type": "Request for Quotation",
-   "conditions": "h. Disclaimer: The NAC reserves the right not to make an appointment. i. The NAC reserves the right not to accept the lowest quote received. j. The NAC reserves the right to appoint more than one (1) service provider.",
+   "conditions": "Pricing Schedule addendum attached.",
    "delivery_location": "66 Margaret Mcingana Cnr Gwigwi Mrwebi-Newtown-johannesburg-2113",
    "published_at": "2026-12-02T00:00:00+02:00",
    "closing_at": "2026-12-04T11:00:00+02:00",
@@ -413,6 +421,10 @@
     {
      "name": "RFQ No2 02-12-2026 APPOINTMENT OF A PANEL OF 5 SERVICE PROVIDERS TO PROVIDE GENERAL BUILDING MAINTENANCE AND MINOR REPAIR SERVICES TO THE NATIONAL ARTS COUNCIL ON .pdf",
      "url": "https://www.etenders.gov.za/home/Download?blobName=ad56e15c-94b8-4e86-8261-d32df59fdba3.pdf&downloadedFileName=RFQ%20No2%2002-12-2026%20APPOINTMENT%20OF%20A%20PANEL%20OF%205%20SERVICE%20PROVIDERS%20TO%20PROVIDE%20GENERAL%20BUILDING%20MAINTENANCE%20AND%20MINOR%20REPAIR%20SERVICES%20TO%20THE%20NATIONAL%20ARTS%20COUNCIL%20ON%20.pdf"
+    },
+    {
+     "name": "Notice of Addendum for RFQ No2 02-12-2026.pdf",
+     "url": "https://www.etenders.gov.za/home/Download?blobName=0f2ca86f-a3de-4153-8139-e3db0de81a00.pdf&downloadedFileName=Notice%20of%20Addendum%20for%20RFQ%20No2%2002-12-2026.pdf"
     }
    ],
    "url": "https://www.etenders.gov.za/Home/opportunities?id=1",
@@ -527,55 +539,6 @@
    "flags": [],
    "excluded": false,
    "first_seen_at": "2026-12-03T06:07:39+02:00",
-   "notified_at": null
-  },
-  {
-   "uid": "etenders:180727",
-   "source": "etenders_portal",
-   "source_id": "180727",
-   "tender_no": "RFQ/FAC/BLUFFJTROSS/11/2026",
-   "title": "Provision of General and Building Maintenance Services for the PPECB-Durban Bluff and JT Ross Office",
-   "entity": "Perishable Products Export Control Board",
-   "province": "KwaZulu-Natal",
-   "category": "Services to buildings and landscape activities",
-   "tender_type": "Request for Quotation",
-   "conditions": null,
-   "delivery_location": "2 Old Mission Road-Bluff-Durban-1052",
-   "published_at": "2026-12-01T00:00:00+02:00",
-   "closing_at": "2026-12-15T16:00:00+02:00",
-   "briefing_session": true,
-   "briefing_compulsory": true,
-   "briefing_at": "2026-12-03T13:00:00+02:00",
-   "briefing_venue": "2 Old Mission Road/Bluff/Durban",
-   "contact_person": "Simphiwe Yende",
-   "contact_email": "SimphiweY@ppecb.com",
-   "contact_phone": "021-930-1134",
-   "e_submission": false,
-   "documents": [
-    {
-     "name": "RFQ Provision of General Building Maintanance service.pdf",
-     "url": "https://www.etenders.gov.za/home/Download?blobName=162a2f76-e531-4a3e-8696-eb2bfafae6a9.pdf&downloadedFileName=RFQ%20Provision%20of%20General%20Building%20Maintanance%20service.pdf"
-    }
-   ],
-   "url": "https://www.etenders.gov.za/Home/opportunities?id=1",
-   "cidb_required": [],
-   "score": 55,
-   "band": "Possible",
-   "services_matched": [
-    "building maintenance / repairs"
-   ],
-   "reasons": [
-    "Related work: building maintenance / repairs",
-    "Category: Services to buildings and landscape activities",
-    "No CIDB grading mentioned in the advert",
-    "Request for Quotation (+5)",
-    "Compulsory briefing on 03 Dec 13:00"
-   ],
-   "flags": [
-    "briefing_compulsory"
-   ],
-   "excluded": false,
-   "first_seen_at": "2026-12-02T00:58:22+02:00",
    "notified_at": null
   },
   {
@@ -709,54 +672,6 @@
     "Category: Construction",
     "No CIDB grading mentioned in the advert",
     "Compulsory briefing on 04 Dec 10:00"
-   ],
-   "flags": [
-    "briefing_compulsory"
-   ],
-   "excluded": false,
-   "first_seen_at": "2026-11-27T16:08:44+02:00",
-   "notified_at": null
-  },
-  {
-   "uid": "etenders:180322",
-   "source": "etenders_portal",
-   "source_id": "180322",
-   "tender_no": "MLM/2026-27/LED/001",
-   "title": "APPOINTMENT OF A SERVICE PROVIDER FOR SUPPLY FOR THE RENOVATIONS OF THE BAB BUILDING AND PROVISION OF A STANDBY WATER TANK IN MAKHANDA FOR MAKANA LOCAL MUNICIPALITY",
-   "entity": "Makana Local Municipality",
-   "province": "Eastern Cape",
-   "category": "Services: Building",
-   "tender_type": "Request for Bid(Open-Tender)",
-   "conditions": "An electronic copy of the completed tender document with returnable documents MUST be submitted with tender submission saved in a flash drive. Failure to submit AN ORIGINAL HARD COPY AND A COPY ON USB will deem the bid non-responsive",
-   "delivery_location": "92 HIGH STREET-MAKHANDA-MAKHANDA-6139",
-   "published_at": "2026-11-27T00:00:00+02:00",
-   "closing_at": "2026-12-11T12:00:00+02:00",
-   "briefing_session": true,
-   "briefing_compulsory": true,
-   "briefing_at": "2026-12-03T11:00:00+02:00",
-   "briefing_venue": "CITY HALL",
-   "contact_person": "MR. X. KLAAS",
-   "contact_email": "xklaas@makana.gov.za",
-   "contact_phone": "046-603-6222",
-   "e_submission": false,
-   "documents": [
-    {
-     "name": "TEAR SHEET - 27 NOV 2026.pdf",
-     "url": "https://www.etenders.gov.za/home/Download?blobName=928f2689-5c4c-4859-ba82-40ed038503b4.pdf&downloadedFileName=TEAR%20SHEET%20-%2027%20NOV%202026.pdf"
-    }
-   ],
-   "url": "https://www.etenders.gov.za/Home/opportunities?id=1",
-   "cidb_required": [],
-   "score": 50,
-   "band": "Possible",
-   "services_matched": [
-    "water storage tanks"
-   ],
-   "reasons": [
-    "Related work: water storage tanks",
-    "Category: Services: Building",
-    "No CIDB grading mentioned in the advert",
-    "Compulsory briefing on 03 Dec 11:00"
    ],
    "flags": [
     "briefing_compulsory"
@@ -1168,6 +1083,94 @@
    "flags": [],
    "excluded": false,
    "first_seen_at": "2026-11-25T09:56:53+02:00",
+   "notified_at": null
+  },
+  {
+   "uid": "etenders:180997",
+   "source": "etenders_portal",
+   "source_id": "180997",
+   "tender_no": "FTM/T11/26/27",
+   "title": "Re-advertisement: Panel of service providers for the provision of repairs and maintenance of Yellow Machinery, Trucks and Equipment (Back-Up Generators & Bail Machines) for a period of 36 months.",
+   "entity": "Fetakgomo Tubatse Local Municipality",
+   "province": "Limpopo",
+   "category": "Other service activities",
+   "tender_type": "Request for Bid(Open-Tender)",
+   "conditions": "The 80/20 preference point system in terms of the Preferential Procurement regulation 2022 will be applicable as follows; Price (80) and (20) Specific goal.",
+   "delivery_location": "1 Kastania Street-Burgersfort-Burgersfort-1150",
+   "published_at": "2026-12-03T00:00:00+02:00",
+   "closing_at": "2027-01-28T12:00:00+02:00",
+   "briefing_session": false,
+   "briefing_compulsory": false,
+   "briefing_at": null,
+   "briefing_venue": null,
+   "contact_person": "Mr SS Lekubu",
+   "contact_email": "sslekubu@ftlm.gov.za",
+   "contact_phone": "013-231-1000",
+   "e_submission": false,
+   "documents": [
+    {
+     "name": "Advert 03 December 2026.pdf",
+     "url": "https://www.etenders.gov.za/home/Download?blobName=b92e444e-fa33-41a8-975a-6b22a51072aa.pdf&downloadedFileName=Advert%2003%20December%202026.pdf"
+    }
+   ],
+   "url": "https://www.etenders.gov.za/Home/opportunities?id=1",
+   "cidb_required": [],
+   "score": 40,
+   "band": "Low",
+   "services_matched": [
+    "building maintenance / repairs"
+   ],
+   "reasons": [
+    "Related work: building maintenance / repairs",
+    "No CIDB grading mentioned in the advert"
+   ],
+   "flags": [],
+   "excluded": false,
+   "first_seen_at": "2026-12-03T15:13:55+02:00",
+   "notified_at": null
+  },
+  {
+   "uid": "etenders:181017",
+   "source": "etenders_portal",
+   "source_id": "181017",
+   "tender_no": "FTM/T23/26/27",
+   "title": "Appointment of a panel of service providers for repairs and maintenance of municipal facilities on a quotational basis for a period of 36 months, as and when required.",
+   "entity": "Fetakgomo Tubatse Local Municipality",
+   "province": "Limpopo",
+   "category": "Other service activities",
+   "tender_type": "Request for Bid(Open-Tender)",
+   "conditions": "The 80/20 preference point system in terms of the Preferential Procurement regulation 2022 will be applicable as follows; Price (80) and (20) Specific goal.",
+   "delivery_location": "1 Kastania Street-Burgersfort-Burgersfort-1150",
+   "published_at": "2026-12-03T00:00:00+02:00",
+   "closing_at": "2027-02-18T12:00:00+02:00",
+   "briefing_session": false,
+   "briefing_compulsory": false,
+   "briefing_at": null,
+   "briefing_venue": null,
+   "contact_person": "Mr Mashigo MM",
+   "contact_email": "mmmashigo@ftlm.gov.za",
+   "contact_phone": "013-231-1000",
+   "e_submission": false,
+   "documents": [
+    {
+     "name": "Advert 03 December 2026.pdf",
+     "url": "https://www.etenders.gov.za/home/Download?blobName=5ffd9dc7-92c2-406b-8d1f-3c8e4bac06f4.pdf&downloadedFileName=Advert%2003%20December%202026.pdf"
+    }
+   ],
+   "url": "https://www.etenders.gov.za/Home/opportunities?id=1",
+   "cidb_required": [],
+   "score": 40,
+   "band": "Low",
+   "services_matched": [
+    "building maintenance / repairs"
+   ],
+   "reasons": [
+    "Related work: building maintenance / repairs",
+    "No CIDB grading mentioned in the advert"
+   ],
+   "flags": [],
+   "excluded": false,
+   "first_seen_at": "2026-12-03T15:13:55+02:00",
    "notified_at": null
   },
   {
@@ -1617,6 +1620,56 @@
    "flags": [],
    "excluded": false,
    "first_seen_at": "2026-12-02T00:58:22+02:00",
+   "notified_at": null
+  },
+  {
+   "uid": "etenders:181035",
+   "source": "etenders_portal",
+   "source_id": "181035",
+   "tender_no": "SARAO/SEEN/VS82/PRF-4782/2026-27",
+   "title": "APPOINTMENT OF COMPETENT ELECTRICAL CONTRACTOR FOR REPAIRS AND MAINTENANCE OF THREE SHUNT REACTORS AT KAROO SITE IN THE NORTHERN CAPE FOR A PERIOD OF TWO YEARS",
+   "entity": "National Research Foundation",
+   "province": "Northern Cape",
+   "category": "Services: Electrical",
+   "tender_type": "Request for Quotation",
+   "conditions": "Submissions received after the deadline will not be accepted.",
+   "delivery_location": "SARAO MEERKAT SITE-LOSBERG-CARNAVON-8925",
+   "published_at": "2026-12-03T00:00:00+02:00",
+   "closing_at": "2027-01-12T11:00:00+02:00",
+   "briefing_session": false,
+   "briefing_compulsory": false,
+   "briefing_at": null,
+   "briefing_venue": null,
+   "contact_person": "Vutivi Sithole",
+   "contact_email": "vsithole@sarao.ac.za",
+   "contact_phone": "011-268-3405",
+   "e_submission": false,
+   "documents": [
+    {
+     "name": "BID DOCUMENTS - SARAO VS82 PRF-4782 2026-27.zip",
+     "url": "https://www.etenders.gov.za/home/Download?blobName=5419395c-25fa-449a-b22c-69237ea0b432.zip&downloadedFileName=BID%20DOCUMENTS%20-%20SARAO%20VS82%20PRF-4782%202026-27.zip"
+    },
+    {
+     "name": "SARAO VS82 PRF-4782 2026-27 - SHUNT REACTORS MAINTENANCE.pdf",
+     "url": "https://www.etenders.gov.za/home/Download?blobName=64e1f875-0f0d-4ab4-86fa-83ed80013bee.pdf&downloadedFileName=SARAO%20VS82%20PRF-4782%202026-27%20-%20SHUNT%20REACTORS%20MAINTENANCE.pdf"
+    }
+   ],
+   "url": "https://www.etenders.gov.za/Home/opportunities?id=1",
+   "cidb_required": [],
+   "score": 20,
+   "band": "Low",
+   "services_matched": [
+    "building maintenance / repairs"
+   ],
+   "reasons": [
+    "Related work: building maintenance / repairs",
+    "Mainly another trade (electrical / plumbing / mechanical...)",
+    "No CIDB grading mentioned in the advert",
+    "Request for Quotation (+5)"
+   ],
+   "flags": [],
+   "excluded": false,
+   "first_seen_at": "2026-12-03T15:13:55+02:00",
    "notified_at": null
   },
   {
@@ -2178,6 +2231,55 @@
    "notified_at": null
   },
   {
+   "uid": "etenders:180727",
+   "source": "etenders_portal",
+   "source_id": "180727",
+   "tender_no": "RFQ/FAC/BLUFFJTROSS/11/2026",
+   "title": "Provision of General and Building Maintenance Services for the PPECB-Durban Bluff and JT Ross Office",
+   "entity": "Perishable Products Export Control Board",
+   "province": "KwaZulu-Natal",
+   "category": "Services to buildings and landscape activities",
+   "tender_type": "Request for Quotation",
+   "conditions": null,
+   "delivery_location": "2 Old Mission Road-Bluff-Durban-1052",
+   "published_at": "2026-12-01T00:00:00+02:00",
+   "closing_at": "2026-12-15T16:00:00+02:00",
+   "briefing_session": true,
+   "briefing_compulsory": true,
+   "briefing_at": "2026-12-03T13:00:00+02:00",
+   "briefing_venue": "2 Old Mission Road/Bluff/Durban",
+   "contact_person": "Simphiwe Yende",
+   "contact_email": "SimphiweY@ppecb.com",
+   "contact_phone": "021-930-1134",
+   "e_submission": false,
+   "documents": [
+    {
+     "name": "RFQ Provision of General Building Maintanance service.pdf",
+     "url": "https://www.etenders.gov.za/home/Download?blobName=162a2f76-e531-4a3e-8696-eb2bfafae6a9.pdf&downloadedFileName=RFQ%20Provision%20of%20General%20Building%20Maintanance%20service.pdf"
+    }
+   ],
+   "url": "https://www.etenders.gov.za/Home/opportunities?id=1",
+   "cidb_required": [],
+   "score": 15,
+   "band": "Low",
+   "services_matched": [
+    "building maintenance / repairs"
+   ],
+   "reasons": [
+    "Related work: building maintenance / repairs",
+    "Category: Services to buildings and landscape activities",
+    "No CIDB grading mentioned in the advert",
+    "Request for Quotation (+5)",
+    "Compulsory briefing was on 03 Dec 13:00: missed"
+   ],
+   "flags": [
+    "briefing_missed"
+   ],
+   "excluded": false,
+   "first_seen_at": "2026-12-02T00:58:22+02:00",
+   "notified_at": null
+  },
+  {
    "uid": "etenders:180794",
    "source": "etenders_portal",
    "source_id": "180794",
@@ -2275,56 +2377,51 @@
    "notified_at": null
   },
   {
-   "uid": "etenders:179885",
+   "uid": "etenders:180322",
    "source": "etenders_portal",
-   "source_id": "179885",
-   "tender_no": "SSC WC 13 (2026/2027) DLRRD",
-   "title": "THE APPOINTMENT OF CONTRACTOR FOR TESTING, DRILLING AND EQUIPPING (ENHANCING) OF NEW BOREHOLES AND REPAIRING OF EXISTING BOREHOLES AND THE PROVISION OF WATER STORAGE TANKS AT THE LAINGSBURG AND MATJIESFONTEIN MUNICIPAL COMMONAGES IN THE LAINGSBURG LOCAL MUNICIPALITY, CENTRAL KAROO DISTRICT IN THE WESTERN CAPE PROVINCE.",
-   "entity": "Department of Agriculture, Land Reform & Rural Development",
-   "province": "Western Cape",
-   "category": "Civil engineering",
+   "source_id": "180322",
+   "tender_no": "MLM/2026-27/LED/001",
+   "title": "APPOINTMENT OF A SERVICE PROVIDER FOR SUPPLY FOR THE RENOVATIONS OF THE BAB BUILDING AND PROVISION OF A STANDBY WATER TANK IN MAKHANDA FOR MAKANA LOCAL MUNICIPALITY",
+   "entity": "Makana Local Municipality",
+   "province": "Eastern Cape",
+   "category": "Services: Building",
    "tender_type": "Request for Bid(Open-Tender)",
-   "conditions": "Tender for Category 3CE or higher CIDB Registered Contractors for this bid.",
-   "delivery_location": "Grood Floor, Two Foreshore Place 2 Riebeek Street -Cape Town-Cape Town-8000",
-   "published_at": "2026-11-25T00:00:00+02:00",
-   "closing_at": "2026-12-15T11:00:00+02:00",
+   "conditions": "An electronic copy of the completed tender document with returnable documents MUST be submitted with tender submission saved in a flash drive. Failure to submit AN ORIGINAL HARD COPY AND A COPY ON USB will deem the bid non-responsive",
+   "delivery_location": "92 HIGH STREET-MAKHANDA-MAKHANDA-6139",
+   "published_at": "2026-11-27T00:00:00+02:00",
+   "closing_at": "2026-12-11T12:00:00+02:00",
    "briefing_session": true,
    "briefing_compulsory": true,
    "briefing_at": "2026-12-03T11:00:00+02:00",
-   "briefing_venue": "Laingsburg EE Centre, Meiring Street Laingsburg",
-   "contact_person": "Mpho Mudau",
-   "contact_email": "mpho.mudau@dlrrd.gov.za",
-   "contact_phone": "072-460-4190",
+   "briefing_venue": "CITY HALL",
+   "contact_person": "MR. X. KLAAS",
+   "contact_email": "xklaas@makana.gov.za",
+   "contact_phone": "046-603-6222",
    "e_submission": false,
    "documents": [
     {
-     "name": "SSC WC 13 (2026-2027) TENDER DOCUMENT- BOREHOLES AT MATJIESFONTEIN AND LAINGSBURG.pdf",
-     "url": "https://www.etenders.gov.za/home/Download?blobName=f04a6423-ea02-4e7a-b29d-7363864c3d23.pdf&downloadedFileName=SSC%20WC%2013%20%282026-2027%29%20TENDER%20DOCUMENT-%20BOREHOLES%20AT%20MATJIESFONTEIN%20AND%20LAINGSBURG.pdf"
+     "name": "TEAR SHEET - 27 NOV 2026.pdf",
+     "url": "https://www.etenders.gov.za/home/Download?blobName=928f2689-5c4c-4859-ba82-40ed038503b4.pdf&downloadedFileName=TEAR%20SHEET%20-%2027%20NOV%202026.pdf"
     }
    ],
    "url": "https://www.etenders.gov.za/Home/opportunities?id=1",
-   "cidb_required": [
-    "3CE"
-   ],
-   "score": 5,
+   "cidb_required": [],
+   "score": 10,
    "band": "Low",
    "services_matched": [
     "water storage tanks"
    ],
    "reasons": [
     "Related work: water storage tanks",
-    "Mainly another trade (electrical / plumbing / mechanical...)",
-    "Category: Civil engineering",
-    "Preferred province: Western Cape",
-    "Needs CIDB 3CE: possible subcontract / JV lead",
-    "Compulsory briefing on 03 Dec 11:00"
+    "Category: Services: Building",
+    "No CIDB grading mentioned in the advert",
+    "Compulsory briefing was on 03 Dec 11:00: missed"
    ],
    "flags": [
-    "cidb_required",
-    "briefing_compulsory"
+    "briefing_missed"
    ],
    "excluded": false,
-   "first_seen_at": "2026-11-25T22:26:02+02:00",
+   "first_seen_at": "2026-11-27T16:08:44+02:00",
    "notified_at": null
   },
   {
@@ -2487,6 +2584,59 @@
    ],
    "excluded": false,
    "first_seen_at": "2026-11-25T09:56:53+02:00",
+   "notified_at": null
+  },
+  {
+   "uid": "etenders:179885",
+   "source": "etenders_portal",
+   "source_id": "179885",
+   "tender_no": "SSC WC 13 (2026/2027) DLRRD",
+   "title": "THE APPOINTMENT OF CONTRACTOR FOR TESTING, DRILLING AND EQUIPPING (ENHANCING) OF NEW BOREHOLES AND REPAIRING OF EXISTING BOREHOLES AND THE PROVISION OF WATER STORAGE TANKS AT THE LAINGSBURG AND MATJIESFONTEIN MUNICIPAL COMMONAGES IN THE LAINGSBURG LOCAL MUNICIPALITY, CENTRAL KAROO DISTRICT IN THE WESTERN CAPE PROVINCE.",
+   "entity": "Department of Agriculture, Land Reform & Rural Development",
+   "province": "Western Cape",
+   "category": "Civil engineering",
+   "tender_type": "Request for Bid(Open-Tender)",
+   "conditions": "Tender for Category 3CE or higher CIDB Registered Contractors for this bid.",
+   "delivery_location": "Grood Floor, Two Foreshore Place 2 Riebeek Street -Cape Town-Cape Town-8000",
+   "published_at": "2026-11-25T00:00:00+02:00",
+   "closing_at": "2026-12-15T11:00:00+02:00",
+   "briefing_session": true,
+   "briefing_compulsory": true,
+   "briefing_at": "2026-12-03T11:00:00+02:00",
+   "briefing_venue": "Laingsburg EE Centre, Meiring Street Laingsburg",
+   "contact_person": "Mpho Mudau",
+   "contact_email": "mpho.mudau@dlrrd.gov.za",
+   "contact_phone": "072-460-4190",
+   "e_submission": false,
+   "documents": [
+    {
+     "name": "SSC WC 13 (2026-2027) TENDER DOCUMENT- BOREHOLES AT MATJIESFONTEIN AND LAINGSBURG.pdf",
+     "url": "https://www.etenders.gov.za/home/Download?blobName=f04a6423-ea02-4e7a-b29d-7363864c3d23.pdf&downloadedFileName=SSC%20WC%2013%20%282026-2027%29%20TENDER%20DOCUMENT-%20BOREHOLES%20AT%20MATJIESFONTEIN%20AND%20LAINGSBURG.pdf"
+    }
+   ],
+   "url": "https://www.etenders.gov.za/Home/opportunities?id=1",
+   "cidb_required": [
+    "3CE"
+   ],
+   "score": 0,
+   "band": "Low",
+   "services_matched": [
+    "water storage tanks"
+   ],
+   "reasons": [
+    "Related work: water storage tanks",
+    "Mainly another trade (electrical / plumbing / mechanical...)",
+    "Category: Civil engineering",
+    "Preferred province: Western Cape",
+    "Needs CIDB 3CE: possible subcontract / JV lead",
+    "Compulsory briefing was on 03 Dec 11:00: missed"
+   ],
+   "flags": [
+    "cidb_required",
+    "briefing_missed"
+   ],
+   "excluded": false,
+   "first_seen_at": "2026-11-25T22:26:02+02:00",
    "notified_at": null
   },
   {
