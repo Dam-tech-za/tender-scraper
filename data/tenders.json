@@ -1,12 +1,12 @@
 {
  "meta": {
-  "generated_at": "2026-12-02T10:40:36+02:00",
-  "open_tenders_scanned": 2078,
+  "generated_at": "2026-12-03T06:07:39+02:00",
+  "open_tenders_scanned": 2044,
   "sources": {
    "etenders_portal": {
     "ok": true,
-    "count": 2081,
-    "seconds": 7.7
+    "count": 2048,
+    "seconds": 8.7
    }
   },
   "company": "Damtech",
@@ -69,53 +69,6 @@
    ],
    "excluded": false,
    "first_seen_at": "2026-12-02T00:58:22+02:00",
-   "notified_at": null
-  },
-  {
-   "uid": "etenders:180818",
-   "source": "etenders_portal",
-   "source_id": "180818",
-   "tender_no": "RFQNo2 02-12-2026",
-   "title": "Appointment of a Panel of 5 service providers to provide General Building Maintenance and Minor Repair Services to the National Arts Council on an As-and-When-required basis for a period of 2 years.",
-   "entity": "National Arts Council of South Africa",
-   "province": "Gauteng",
-   "category": "Services: Building",
-   "tender_type": "Request for Quotation",
-   "conditions": "h. Disclaimer: The NAC reserves the right not to make an appointment. i. The NAC reserves the right not to accept the lowest quote received. j. The NAC reserves the right to appoint more than one (1) service provider.",
-   "delivery_location": "66 Margaret Mcingana Cnr Gwigwi Mrwebi-Newtown-johannesburg-2113",
-   "published_at": "2026-12-02T00:00:00+02:00",
-   "closing_at": "2026-12-04T11:00:00+02:00",
-   "briefing_session": false,
-   "briefing_compulsory": false,
-   "briefing_at": null,
-   "briefing_venue": null,
-   "contact_person": "Esona Zandile",
-   "contact_email": "supplychain@nac.org.za",
-   "contact_phone": "011-010-8850",
-   "e_submission": false,
-   "documents": [
-    {
-     "name": "RFQ No2 02-12-2026 APPOINTMENT OF A PANEL OF 5 SERVICE PROVIDERS TO PROVIDE GENERAL BUILDING MAINTENANCE AND MINOR REPAIR SERVICES TO THE NATIONAL ARTS COUNCIL ON .pdf",
-     "url": "https://www.etenders.gov.za/home/Download?blobName=ad56e15c-94b8-4e86-8261-d32df59fdba3.pdf&downloadedFileName=RFQ%20No2%2002-12-2026%20APPOINTMENT%20OF%20A%20PANEL%20OF%205%20SERVICE%20PROVIDERS%20TO%20PROVIDE%20GENERAL%20BUILDING%20MAINTENANCE%20AND%20MINOR%20REPAIR%20SERVICES%20TO%20THE%20NATIONAL%20ARTS%20COUNCIL%20ON%20.pdf"
-    }
-   ],
-   "url": "https://www.etenders.gov.za/Home/opportunities?id=1",
-   "cidb_required": [],
-   "score": 70,
-   "band": "Strong",
-   "services_matched": [
-    "building maintenance / repairs"
-   ],
-   "reasons": [
-    "Related work: building maintenance / repairs",
-    "Category: Services: Building",
-    "Preferred province: Gauteng",
-    "No CIDB grading mentioned in the advert",
-    "Request for Quotation (+5)"
-   ],
-   "flags": [],
-   "excluded": false,
-   "first_seen_at": "2026-12-02T10:40:36+02:00",
    "notified_at": null
   },
   {
@@ -435,6 +388,56 @@
    "notified_at": null
   },
   {
+   "uid": "etenders:180818",
+   "source": "etenders_portal",
+   "source_id": "180818",
+   "tender_no": "RFQNo2 02-12-2026",
+   "title": "Appointment of a Panel of 5 service providers to provide General Building Maintenance and Minor Repair Services to the National Arts Council on an As-and-When-required basis for a period of 2 years.",
+   "entity": "National Arts Council of South Africa",
+   "province": "Gauteng",
+   "category": "Services: Building",
+   "tender_type": "Request for Quotation",
+   "conditions": "h. Disclaimer: The NAC reserves the right not to make an appointment. i. The NAC reserves the right not to accept the lowest quote received. j. The NAC reserves the right to appoint more than one (1) service provider.",
+   "delivery_location": "66 Margaret Mcingana Cnr Gwigwi Mrwebi-Newtown-johannesburg-2113",
+   "published_at": "2026-12-02T00:00:00+02:00",
+   "closing_at": "2026-12-04T11:00:00+02:00",
+   "briefing_session": false,
+   "briefing_compulsory": false,
+   "briefing_at": null,
+   "briefing_venue": null,
+   "contact_person": "Esona Zandile",
+   "contact_email": "supplychain@nac.org.za",
+   "contact_phone": "011-010-8850",
+   "e_submission": false,
+   "documents": [
+    {
+     "name": "RFQ No2 02-12-2026 APPOINTMENT OF A PANEL OF 5 SERVICE PROVIDERS TO PROVIDE GENERAL BUILDING MAINTENANCE AND MINOR REPAIR SERVICES TO THE NATIONAL ARTS COUNCIL ON .pdf",
+     "url": "https://www.etenders.gov.za/home/Download?blobName=ad56e15c-94b8-4e86-8261-d32df59fdba3.pdf&downloadedFileName=RFQ%20No2%2002-12-2026%20APPOINTMENT%20OF%20A%20PANEL%20OF%205%20SERVICE%20PROVIDERS%20TO%20PROVIDE%20GENERAL%20BUILDING%20MAINTENANCE%20AND%20MINOR%20REPAIR%20SERVICES%20TO%20THE%20NATIONAL%20ARTS%20COUNCIL%20ON%20.pdf"
+    }
+   ],
+   "url": "https://www.etenders.gov.za/Home/opportunities?id=1",
+   "cidb_required": [],
+   "score": 60,
+   "band": "Strong",
+   "services_matched": [
+    "building maintenance / repairs"
+   ],
+   "reasons": [
+    "Related work: building maintenance / repairs",
+    "Category: Services: Building",
+    "Preferred province: Gauteng",
+    "No CIDB grading mentioned in the advert",
+    "Request for Quotation (+5)",
+    "Closes 04 Dec 11:00"
+   ],
+   "flags": [
+    "closing_soon"
+   ],
+   "excluded": false,
+   "first_seen_at": "2026-12-02T10:40:36+02:00",
+   "notified_at": null
+  },
+  {
    "uid": "etenders:180614",
    "source": "etenders_portal",
    "source_id": "180614",
@@ -478,6 +481,52 @@
    "flags": [],
    "excluded": false,
    "first_seen_at": "2026-12-02T00:58:22+02:00",
+   "notified_at": null
+  },
+  {
+   "uid": "etenders:180879",
+   "source": "etenders_portal",
+   "source_id": "180879",
+   "tender_no": "JDADPF/RM-SALISBURY/12/2026",
+   "title": "RFQ – EXTERIOR REPAIRS AND MAINTENANCE WORKS AT SALISBURY HOUSE FOR A PERIOD OF 3 MONTHS",
+   "entity": "Johannesburg Development Agency",
+   "province": "Gauteng",
+   "category": "Services: Professional",
+   "tender_type": "Request for Quotation",
+   "conditions": null,
+   "delivery_location": "No.3 Helen Joseph-Newtown-Johannesburg-2190",
+   "published_at": "2026-12-02T00:00:00+02:00",
+   "closing_at": "2026-12-09T12:00:00+02:00",
+   "briefing_session": true,
+   "briefing_compulsory": false,
+   "briefing_at": "2026-12-04T10:00:00+02:00",
+   "briefing_venue": "https://teams.microsoft.com/meet/3263084549717666?p=WxbS2MYZEnrypiV14V",
+   "contact_person": "Ms. Mmatsie Nene",
+   "contact_email": "MNene@jda.org.za",
+   "contact_phone": "011-688-7851",
+   "e_submission": false,
+   "documents": [
+    {
+     "name": "RFQ  EXTERIOR REPAIRS AND MAINTENANCE WORKS AT SALISBURY HOUSE FOR A PERIOD OF 3 MONTHS FV.pdf",
+     "url": "https://www.etenders.gov.za/home/Download?blobName=a1f81e19-a3fb-413e-9355-e1d1f961bad1.pdf&downloadedFileName=RFQ%20%20EXTERIOR%20REPAIRS%20AND%20MAINTENANCE%20WORKS%20AT%20SALISBURY%20HOUSE%20FOR%20A%20PERIOD%20OF%203%20MONTHS%20FV.pdf"
+    }
+   ],
+   "url": "https://www.etenders.gov.za/Home/opportunities?id=1",
+   "cidb_required": [],
+   "score": 60,
+   "band": "Strong",
+   "services_matched": [
+    "building maintenance / repairs"
+   ],
+   "reasons": [
+    "Related work: building maintenance / repairs",
+    "Preferred province: Gauteng",
+    "No CIDB grading mentioned in the advert",
+    "Request for Quotation (+5)"
+   ],
+   "flags": [],
+   "excluded": false,
+   "first_seen_at": "2026-12-03T06:07:39+02:00",
    "notified_at": null
   },
   {
@@ -2373,11 +2422,13 @@
    "reasons": [
     "Related work: roof repair / maintenance",
     "Needs CIDB 6SN: possible subcontract / JV lead",
-    "Compulsory briefing was on 24 Nov 10:00: missed"
+    "Compulsory briefing was on 24 Nov 10:00: missed",
+    "Closes 04 Dec 12:00"
    ],
    "flags": [
     "cidb_required",
-    "briefing_missed"
+    "briefing_missed",
+    "closing_soon"
    ],
    "excluded": false,
    "first_seen_at": "2026-11-25T09:56:53+02:00",
