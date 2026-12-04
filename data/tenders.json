@@ -1,12 +1,12 @@
 {
  "meta": {
-  "generated_at": "2026-12-04T07:27:28+02:00",
-  "open_tenders_scanned": 2093,
+  "generated_at": "2026-12-04T21:39:58+02:00",
+  "open_tenders_scanned": 2032,
   "sources": {
    "etenders_portal": {
     "ok": true,
-    "count": 2097,
-    "seconds": 7.9
+    "count": 2036,
+    "seconds": 8.2
    }
   },
   "company": "Damtech",
@@ -396,60 +396,6 @@
    "notified_at": null
   },
   {
-   "uid": "etenders:180818",
-   "source": "etenders_portal",
-   "source_id": "180818",
-   "tender_no": "RFQNo2 02-12-2026",
-   "title": "Appointment of a Panel of 5 service providers to provide General Building Maintenance and Minor Repair Services to the National Arts Council on an As-and-When-required basis for a period of 2 years.",
-   "entity": "National Arts Council of South Africa",
-   "province": "Gauteng",
-   "category": "Services: Building",
-   "tender_type": "Request for Quotation",
-   "conditions": "Pricing Schedule addendum attached.",
-   "delivery_location": "66 Margaret Mcingana Cnr Gwigwi Mrwebi-Newtown-johannesburg-2113",
-   "published_at": "2026-12-02T00:00:00+02:00",
-   "closing_at": "2026-12-04T11:00:00+02:00",
-   "briefing_session": false,
-   "briefing_compulsory": false,
-   "briefing_at": null,
-   "briefing_venue": null,
-   "contact_person": "Esona Zandile",
-   "contact_email": "supplychain@nac.org.za",
-   "contact_phone": "011-010-8850",
-   "e_submission": false,
-   "documents": [
-    {
-     "name": "RFQ No2 02-12-2026 APPOINTMENT OF A PANEL OF 5 SERVICE PROVIDERS TO PROVIDE GENERAL BUILDING MAINTENANCE AND MINOR REPAIR SERVICES TO THE NATIONAL ARTS COUNCIL ON .pdf",
-     "url": "https://www.etenders.gov.za/home/Download?blobName=ad56e15c-94b8-4e86-8261-d32df59fdba3.pdf&downloadedFileName=RFQ%20No2%2002-12-2026%20APPOINTMENT%20OF%20A%20PANEL%20OF%205%20SERVICE%20PROVIDERS%20TO%20PROVIDE%20GENERAL%20BUILDING%20MAINTENANCE%20AND%20MINOR%20REPAIR%20SERVICES%20TO%20THE%20NATIONAL%20ARTS%20COUNCIL%20ON%20.pdf"
-    },
-    {
-     "name": "Notice of Addendum for RFQ No2 02-12-2026.pdf",
-     "url": "https://www.etenders.gov.za/home/Download?blobName=0f2ca86f-a3de-4153-8139-e3db0de81a00.pdf&downloadedFileName=Notice%20of%20Addendum%20for%20RFQ%20No2%2002-12-2026.pdf"
-    }
-   ],
-   "url": "https://www.etenders.gov.za/Home/opportunities?id=1",
-   "cidb_required": [],
-   "score": 60,
-   "band": "Strong",
-   "services_matched": [
-    "building maintenance / repairs"
-   ],
-   "reasons": [
-    "Related work: building maintenance / repairs",
-    "Category: Services: Building",
-    "Preferred province: Gauteng",
-    "No CIDB grading mentioned in the advert",
-    "Request for Quotation (+5)",
-    "Closes 04 Dec 11:00"
-   ],
-   "flags": [
-    "closing_soon"
-   ],
-   "excluded": false,
-   "first_seen_at": "2026-12-02T10:40:36+02:00",
-   "notified_at": null
-  },
-  {
    "uid": "etenders:180614",
    "source": "etenders_portal",
    "source_id": "180614",
@@ -520,7 +466,7 @@
    "documents": [
     {
      "name": "RFQ  EXTERIOR REPAIRS AND MAINTENANCE WORKS AT SALISBURY HOUSE FOR A PERIOD OF 3 MONTHS FV.pdf",
-     "url": "https://www.etenders.gov.za/home/Download?blobName=a1f81e19-a3fb-413e-9355-e1d1f961bad1.pdf&downloadedFileName=RFQ%20%20EXTERIOR%20REPAIRS%20AND%20MAINTENANCE%20WORKS%20AT%20SALISBURY%20HOUSE%20FOR%20A%20PERIOD%20OF%203%20MONTHS%20FV.pdf"
+     "url": "https://www.etenders.gov.za/home/Download?blobName=f5bbc39f-4648-4914-a7e4-a541db0911aa.pdf&downloadedFileName=RFQ%20%20EXTERIOR%20REPAIRS%20AND%20MAINTENANCE%20WORKS%20AT%20SALISBURY%20HOUSE%20FOR%20A%20PERIOD%20OF%203%20MONTHS%20FV.pdf"
     }
    ],
    "url": "https://www.etenders.gov.za/Home/opportunities?id=1",
@@ -630,54 +576,6 @@
    "flags": [],
    "excluded": false,
    "first_seen_at": "2026-12-02T00:58:22+02:00",
-   "notified_at": null
-  },
-  {
-   "uid": "etenders:180215",
-   "source": "etenders_portal",
-   "source_id": "180215",
-   "tender_no": "NC/DALC/2094",
-   "title": "Completion of Outstanding Concrete Overnight Reservoir Construction Work at Majeng farm",
-   "entity": "Northern Cape - Agriculture and Land Reform",
-   "province": "Northern Cape",
-   "category": "Construction",
-   "tender_type": "Request for Bid(Open-Tender)",
-   "conditions": null,
-   "delivery_location": "Vaalharts Research station-Vaalharts Research station-Jan Kempdrop-8550",
-   "published_at": "2026-11-27T00:00:00+02:00",
-   "closing_at": "2026-12-11T11:00:00+02:00",
-   "briefing_session": true,
-   "briefing_compulsory": true,
-   "briefing_at": "2026-12-04T10:00:00+02:00",
-   "briefing_venue": "Vaalharts Research station",
-   "contact_person": "Mr Xola robiyana",
-   "contact_email": "xolarobiyana@gmail.com",
-   "contact_phone": "082-560-8779",
-   "e_submission": false,
-   "documents": [
-    {
-     "name": "NC-DALC-2094.pdf",
-     "url": "https://www.etenders.gov.za/home/Download?blobName=1bd1cb57-ea92-4a92-ba99-7281f8f51769.pdf&downloadedFileName=NC-DALC-2094.pdf"
-    }
-   ],
-   "url": "https://www.etenders.gov.za/Home/opportunities?id=1",
-   "cidb_required": [],
-   "score": 50,
-   "band": "Possible",
-   "services_matched": [
-    "reservoir construction / upgrade"
-   ],
-   "reasons": [
-    "Related work: reservoir construction / upgrade",
-    "Category: Construction",
-    "No CIDB grading mentioned in the advert",
-    "Compulsory briefing on 04 Dec 10:00"
-   ],
-   "flags": [
-    "briefing_compulsory"
-   ],
-   "excluded": false,
-   "first_seen_at": "2026-11-27T16:08:44+02:00",
    "notified_at": null
   },
   {
@@ -1498,55 +1396,6 @@
    "notified_at": null
   },
   {
-   "uid": "etenders:180253",
-   "source": "etenders_portal",
-   "source_id": "180253",
-   "tender_no": "RFQ 422",
-   "title": "DRILLING OF BOREHOLE, SUPPLY, INSTALLATION OF WATER TANKS AND PRESSURE PUMP AT TAUNG REGISTERING AUTHORITY/TRAFFIC STATION",
-   "entity": "North West - Department of Community Safety and Transport Management",
-   "province": "North West",
-   "category": "Services: General",
-   "tender_type": "Request for Quotation",
-   "conditions": "PLEASE REFER TO THE REQUEST FOR QUOTATION FORM 9RFQ)",
-   "delivery_location": "TAUNG REGISTERING AUTHORITY-TAUNG-TAUNG-8584",
-   "published_at": "2026-11-27T00:00:00+02:00",
-   "closing_at": "2026-12-09T11:00:00+02:00",
-   "briefing_session": true,
-   "briefing_compulsory": true,
-   "briefing_at": "2026-12-04T09:30:00+02:00",
-   "briefing_venue": "TAUNG REGISTERING AUTHORITY",
-   "contact_person": "MODISE MOKOTO",
-   "contact_email": "mimokoto@nwpg.gov.za",
-   "contact_phone": "018-200-8071",
-   "e_submission": false,
-   "documents": [
-    {
-     "name": "DRILLING OF BOREHOLE, SUPPLY, INSTALLATION OF WATER TANKS AND PRESSURE PUMP AT TAUNG REGISTERING AUTHORITY.pdf",
-     "url": "https://www.etenders.gov.za/home/Download?blobName=567a4647-5354-4a61-84fd-c9f386ca9fc0.pdf&downloadedFileName=DRILLING%20OF%20BOREHOLE%2C%20SUPPLY%2C%20INSTALLATION%20OF%20WATER%20TANKS%20AND%20PRESSURE%20PUMP%20AT%20TAUNG%20REGISTERING%20AUTHORITY.pdf"
-    }
-   ],
-   "url": "https://www.etenders.gov.za/Home/opportunities?id=1",
-   "cidb_required": [],
-   "score": 20,
-   "band": "Low",
-   "services_matched": [
-    "water storage tanks"
-   ],
-   "reasons": [
-    "Related work: water storage tanks",
-    "Mainly another trade (electrical / plumbing / mechanical...)",
-    "No CIDB grading mentioned in the advert",
-    "Request for Quotation (+5)",
-    "Compulsory briefing on 04 Dec 09:30"
-   ],
-   "flags": [
-    "briefing_compulsory"
-   ],
-   "excluded": false,
-   "first_seen_at": "2026-11-27T16:08:44+02:00",
-   "notified_at": null
-  },
-  {
    "uid": "etenders:179677",
    "source": "etenders_portal",
    "source_id": "179677",
@@ -1594,55 +1443,6 @@
    ],
    "excluded": false,
    "first_seen_at": "2026-11-25T09:56:53+02:00",
-   "notified_at": null
-  },
-  {
-   "uid": "etenders:180257",
-   "source": "etenders_portal",
-   "source_id": "180257",
-   "tender_no": "RFQ 421",
-   "title": "SUPPLY AND INSTALLATION OF WATER TANKS AND PRESSURE PUMP AT TAUNG LICENSING DEPARTMENT",
-   "entity": "North West - Department of Community Safety and Transport Management",
-   "province": "North West",
-   "category": "Services: General",
-   "tender_type": "Request for Quotation",
-   "conditions": "PLEASE REFER TO THE REQUEST FOR QUOTATION (RFQ)",
-   "delivery_location": "TAUNG LICENSING DEPARTMENT-TAUNG-TAUNG-8085",
-   "published_at": "2026-11-27T00:00:00+02:00",
-   "closing_at": "2026-12-10T11:00:00+02:00",
-   "briefing_session": true,
-   "briefing_compulsory": true,
-   "briefing_at": "2026-12-04T11:00:00+02:00",
-   "briefing_venue": "TAUNG LICENSING DEPARTMENT",
-   "contact_person": "MODISE MOKOTO",
-   "contact_email": "mimokoto@nwpg.gov.za",
-   "contact_phone": "018-200-8071",
-   "e_submission": false,
-   "documents": [
-    {
-     "name": "SUPPLY AND INSTALLATION OF WATER TANKS AND PRESSURE PUMP AT TAUNG LICENSE DEPARTEMENT.pdf",
-     "url": "https://www.etenders.gov.za/home/Download?blobName=1fcc2a71-25a4-4ac0-9f0e-c4bdd6c3ebf5.pdf&downloadedFileName=SUPPLY%20AND%20INSTALLATION%20OF%20WATER%20TANKS%20AND%20PRESSURE%20PUMP%20AT%20TAUNG%20LICENSE%20DEPARTEMENT.pdf"
-    }
-   ],
-   "url": "https://www.etenders.gov.za/Home/opportunities?id=1",
-   "cidb_required": [],
-   "score": 20,
-   "band": "Low",
-   "services_matched": [
-    "water storage tanks"
-   ],
-   "reasons": [
-    "Related work: water storage tanks",
-    "Mainly another trade (electrical / plumbing / mechanical...)",
-    "No CIDB grading mentioned in the advert",
-    "Request for Quotation (+5)",
-    "Compulsory briefing on 04 Dec 11:00"
-   ],
-   "flags": [
-    "briefing_compulsory"
-   ],
-   "excluded": false,
-   "first_seen_at": "2026-11-27T16:08:44+02:00",
    "notified_at": null
   },
   {
@@ -2446,6 +2246,54 @@
    "notified_at": null
   },
   {
+   "uid": "etenders:180215",
+   "source": "etenders_portal",
+   "source_id": "180215",
+   "tender_no": "NC/DALC/2094",
+   "title": "Completion of Outstanding Concrete Overnight Reservoir Construction Work at Majeng farm",
+   "entity": "Northern Cape - Agriculture and Land Reform",
+   "province": "Northern Cape",
+   "category": "Construction",
+   "tender_type": "Request for Bid(Open-Tender)",
+   "conditions": null,
+   "delivery_location": "Vaalharts Research station-Vaalharts Research station-Jan Kempdrop-8550",
+   "published_at": "2026-11-27T00:00:00+02:00",
+   "closing_at": "2026-12-11T11:00:00+02:00",
+   "briefing_session": true,
+   "briefing_compulsory": true,
+   "briefing_at": "2026-12-04T10:00:00+02:00",
+   "briefing_venue": "Vaalharts Research station",
+   "contact_person": "Mr Xola robiyana",
+   "contact_email": "xolarobiyana@gmail.com",
+   "contact_phone": "082-560-8779",
+   "e_submission": false,
+   "documents": [
+    {
+     "name": "NC-DALC-2094.pdf",
+     "url": "https://www.etenders.gov.za/home/Download?blobName=1bd1cb57-ea92-4a92-ba99-7281f8f51769.pdf&downloadedFileName=NC-DALC-2094.pdf"
+    }
+   ],
+   "url": "https://www.etenders.gov.za/Home/opportunities?id=1",
+   "cidb_required": [],
+   "score": 10,
+   "band": "Low",
+   "services_matched": [
+    "reservoir construction / upgrade"
+   ],
+   "reasons": [
+    "Related work: reservoir construction / upgrade",
+    "Category: Construction",
+    "No CIDB grading mentioned in the advert",
+    "Compulsory briefing was on 04 Dec 10:00: missed"
+   ],
+   "flags": [
+    "briefing_missed"
+   ],
+   "excluded": false,
+   "first_seen_at": "2026-11-27T16:08:44+02:00",
+   "notified_at": null
+  },
+  {
    "uid": "etenders:180322",
    "source": "etenders_portal",
    "source_id": "180322",
@@ -2545,59 +2393,101 @@
    "notified_at": null
   },
   {
-   "uid": "etenders:177935",
+   "uid": "etenders:180253",
    "source": "etenders_portal",
-   "source_id": "177935",
-   "tender_no": "ES/26/ROOF/01",
-   "title": "Provision of Maintenance and Roof Repair Services to ELIDZ buildings",
-   "entity": "Eastern Cape - East London Industrial Development Zone Corporation",
-   "province": "Eastern Cape",
-   "category": "Services: Professional",
-   "tender_type": "Request for Proposal",
-   "conditions": "CIDB 6SN or higher Full bid conditions and documents available from www.elidz.co.za > opportunities > tenders",
-   "delivery_location": "Lower Chester Road-Sunnyridge-East London-5201",
-   "published_at": "2026-11-13T00:00:00+02:00",
-   "closing_at": "2026-12-04T12:00:00+02:00",
+   "source_id": "180253",
+   "tender_no": "RFQ 422",
+   "title": "DRILLING OF BOREHOLE, SUPPLY, INSTALLATION OF WATER TANKS AND PRESSURE PUMP AT TAUNG REGISTERING AUTHORITY/TRAFFIC STATION",
+   "entity": "North West - Department of Community Safety and Transport Management",
+   "province": "North West",
+   "category": "Services: General",
+   "tender_type": "Request for Quotation",
+   "conditions": "PLEASE REFER TO THE REQUEST FOR QUOTATION FORM 9RFQ)",
+   "delivery_location": "TAUNG REGISTERING AUTHORITY-TAUNG-TAUNG-8584",
+   "published_at": "2026-11-27T00:00:00+02:00",
+   "closing_at": "2026-12-09T11:00:00+02:00",
    "briefing_session": true,
    "briefing_compulsory": true,
-   "briefing_at": "2026-11-24T10:00:00+02:00",
-   "briefing_venue": "Virtually via Microsoft Teams Meeting ID: 330 987 125 209 536 6 and Passcode: Zz9vj2ri",
-   "contact_person": "Anathi Mzantsi",
-   "contact_email": "anathi@elidz.co.za",
-   "contact_phone": "043-702-8258",
+   "briefing_at": "2026-12-04T09:30:00+02:00",
+   "briefing_venue": "TAUNG REGISTERING AUTHORITY",
+   "contact_person": "MODISE MOKOTO",
+   "contact_email": "mimokoto@nwpg.gov.za",
+   "contact_phone": "018-200-8071",
    "e_submission": false,
    "documents": [
     {
-     "name": "Roof Envelope A Final (.pdf",
-     "url": "https://www.etenders.gov.za/home/Download?blobName=d1227bd2-ac3e-414a-b52b-18fb1cc6400b.pdf&downloadedFileName=Roof%20Envelope%20A%20Final%20%28.pdf"
-    },
-    {
-     "name": "Roof Envelope B Final.pdf",
-     "url": "https://www.etenders.gov.za/home/Download?blobName=49ba95f2-446b-426f-9e8f-ff3480dd49d8.pdf&downloadedFileName=Roof%20Envelope%20B%20Final.pdf"
+     "name": "DRILLING OF BOREHOLE, SUPPLY, INSTALLATION OF WATER TANKS AND PRESSURE PUMP AT TAUNG REGISTERING AUTHORITY.pdf",
+     "url": "https://www.etenders.gov.za/home/Download?blobName=567a4647-5354-4a61-84fd-c9f386ca9fc0.pdf&downloadedFileName=DRILLING%20OF%20BOREHOLE%2C%20SUPPLY%2C%20INSTALLATION%20OF%20WATER%20TANKS%20AND%20PRESSURE%20PUMP%20AT%20TAUNG%20REGISTERING%20AUTHORITY.pdf"
     }
    ],
    "url": "https://www.etenders.gov.za/Home/opportunities?id=1",
-   "cidb_required": [
-    "6SN"
-   ],
+   "cidb_required": [],
    "score": 0,
    "band": "Low",
    "services_matched": [
-    "roof repair / maintenance"
+    "water storage tanks"
    ],
    "reasons": [
-    "Related work: roof repair / maintenance",
-    "Needs CIDB 6SN: possible subcontract / JV lead",
-    "Compulsory briefing was on 24 Nov 10:00: missed",
-    "Closes 04 Dec 12:00"
+    "Related work: water storage tanks",
+    "Mainly another trade (electrical / plumbing / mechanical...)",
+    "No CIDB grading mentioned in the advert",
+    "Request for Quotation (+5)",
+    "Compulsory briefing was on 04 Dec 09:30: missed"
    ],
    "flags": [
-    "cidb_required",
-    "briefing_missed",
-    "closing_soon"
+    "briefing_missed"
    ],
    "excluded": false,
-   "first_seen_at": "2026-11-25T09:56:53+02:00",
+   "first_seen_at": "2026-11-27T16:08:44+02:00",
+   "notified_at": null
+  },
+  {
+   "uid": "etenders:180257",
+   "source": "etenders_portal",
+   "source_id": "180257",
+   "tender_no": "RFQ 421",
+   "title": "SUPPLY AND INSTALLATION OF WATER TANKS AND PRESSURE PUMP AT TAUNG LICENSING DEPARTMENT",
+   "entity": "North West - Department of Community Safety and Transport Management",
+   "province": "North West",
+   "category": "Services: General",
+   "tender_type": "Request for Quotation",
+   "conditions": "PLEASE REFER TO THE REQUEST FOR QUOTATION (RFQ)",
+   "delivery_location": "TAUNG LICENSING DEPARTMENT-TAUNG-TAUNG-8085",
+   "published_at": "2026-11-27T00:00:00+02:00",
+   "closing_at": "2026-12-10T11:00:00+02:00",
+   "briefing_session": true,
+   "briefing_compulsory": true,
+   "briefing_at": "2026-12-04T11:00:00+02:00",
+   "briefing_venue": "TAUNG LICENSING DEPARTMENT",
+   "contact_person": "MODISE MOKOTO",
+   "contact_email": "mimokoto@nwpg.gov.za",
+   "contact_phone": "018-200-8071",
+   "e_submission": false,
+   "documents": [
+    {
+     "name": "SUPPLY AND INSTALLATION OF WATER TANKS AND PRESSURE PUMP AT TAUNG LICENSE DEPARTEMENT.pdf",
+     "url": "https://www.etenders.gov.za/home/Download?blobName=1fcc2a71-25a4-4ac0-9f0e-c4bdd6c3ebf5.pdf&downloadedFileName=SUPPLY%20AND%20INSTALLATION%20OF%20WATER%20TANKS%20AND%20PRESSURE%20PUMP%20AT%20TAUNG%20LICENSE%20DEPARTEMENT.pdf"
+    }
+   ],
+   "url": "https://www.etenders.gov.za/Home/opportunities?id=1",
+   "cidb_required": [],
+   "score": 0,
+   "band": "Low",
+   "services_matched": [
+    "water storage tanks"
+   ],
+   "reasons": [
+    "Related work: water storage tanks",
+    "Mainly another trade (electrical / plumbing / mechanical...)",
+    "No CIDB grading mentioned in the advert",
+    "Request for Quotation (+5)",
+    "Compulsory briefing was on 04 Dec 11:00: missed"
+   ],
+   "flags": [
+    "briefing_missed"
+   ],
+   "excluded": false,
+   "first_seen_at": "2026-11-27T16:08:44+02:00",
    "notified_at": null
   },
   {
