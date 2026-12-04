@@ -1,12 +1,12 @@
 {
  "meta": {
-  "generated_at": "2026-12-03T15:13:55+02:00",
-  "open_tenders_scanned": 2041,
+  "generated_at": "2026-12-04T07:27:28+02:00",
+  "open_tenders_scanned": 2093,
   "sources": {
    "etenders_portal": {
     "ok": true,
-    "count": 2045,
-    "seconds": 8.1
+    "count": 2097,
+    "seconds": 7.9
    }
   },
   "company": "Damtech",
@@ -987,6 +987,75 @@
    ],
    "excluded": false,
    "first_seen_at": "2026-11-30T17:57:25+02:00",
+   "notified_at": null
+  },
+  {
+   "uid": "etenders:181219",
+   "source": "etenders_portal",
+   "source_id": "181219",
+   "tender_no": "E3931GXGPLET",
+   "title": "Maintenance and Repair of stainless – steel and chromium carbide liners in coal silos.",
+   "entity": "ESKOM",
+   "province": "Gauteng",
+   "category": "Other service activities",
+   "tender_type": "Request for Bid(Open-Tender)",
+   "conditions": "CIDB LEVEL – CIDB 5ME or HIGHER ONLY - CRS Number and valid CIDB Report to be submitted at tender closing date and time",
+   "delivery_location": "Lethabo Power Station Situated ± 18 km South of Vereeniging on the Viljoensdrift-Deneysville Road, F-Deneysville-Vereeniging-2271",
+   "published_at": "2026-12-03T00:00:00+02:00",
+   "closing_at": "2027-01-13T10:00:00+02:00",
+   "briefing_session": true,
+   "briefing_compulsory": false,
+   "briefing_at": "2026-12-10T14:00:00+02:00",
+   "briefing_venue": "MS TEAMS",
+   "contact_person": "Carron Mashilwane",
+   "contact_email": "Mashilcm@eskom.co.za",
+   "contact_phone": "016-457-5514",
+   "e_submission": false,
+   "documents": [
+    {
+     "name": "E-tendering Help Manual for supplier - 27 January 2025.pdf",
+     "url": "https://www.etenders.gov.za/home/Download?blobName=d9631473-6e3f-49d3-9e59-45f11c742deb.pdf&downloadedFileName=E-tendering%20Help%20Manual%20for%20supplier%20-%2027%20January%202025.pdf"
+    },
+    {
+     "name": "Supplier Evaluation Pack Template for 01 March 2023 to 29 February 2024.pdf",
+     "url": "https://www.etenders.gov.za/home/Download?blobName=b3dda502-553d-4c85-a5db-68a7bf77b2c4.pdf&downloadedFileName=Supplier%20Evaluation%20Pack%20Template%20for%2001%20March%202023%20to%2029%20February%202024.pdf"
+    },
+    {
+     "name": "E-Tenderers E-Tendering Training Acknowledgement Form - 27 January 2025.pdf",
+     "url": "https://www.etenders.gov.za/home/Download?blobName=a2724889-8038-4c90-9f3c-8428a888f357.pdf&downloadedFileName=E-Tenderers%20E-Tendering%20Training%20Acknowledgement%20Form%20-%2027%20January%202025.pdf"
+    },
+    {
+     "name": "Eskom_Supplier_Integrity_Pact_-_02_June_2023.pdf",
+     "url": "https://www.etenders.gov.za/home/Download?blobName=e2b77d39-f18d-4bcb-bc50-a472a0c4c98d.pdf&downloadedFileName=Eskom_Supplier_Integrity_Pact_-_02_June_2023.pdf"
+    },
+    {
+     "name": "Authorisation_Form_-_08_November_2024.pdf",
+     "url": "https://www.etenders.gov.za/home/Download?blobName=8cac56ef-5cab-476c-ac4a-ad2459916eb8.pdf&downloadedFileName=Authorisation_Form_-_08_November_2024.pdf"
+    },
+    {
+     "name": "Eskom Standard Conditions of Tender.pdf",
+     "url": "https://www.etenders.gov.za/home/Download?blobName=252c073e-3552-46cd-b51d-f9c9300aa518.pdf&downloadedFileName=Eskom%20Standard%20Conditions%20of%20Tender.pdf"
+    }
+   ],
+   "url": "https://www.etenders.gov.za/Home/opportunities?id=1",
+   "cidb_required": [
+    "5ME"
+   ],
+   "score": 45,
+   "band": "Possible",
+   "services_matched": [
+    "liner"
+   ],
+   "reasons": [
+    "Core service: liner",
+    "Preferred province: Gauteng",
+    "Needs CIDB 5ME: possible subcontract / JV lead"
+   ],
+   "flags": [
+    "cidb_required"
+   ],
+   "excluded": false,
+   "first_seen_at": "2026-12-04T07:27:28+02:00",
    "notified_at": null
   },
   {
