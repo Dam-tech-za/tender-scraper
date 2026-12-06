@@ -1,12 +1,12 @@
 {
  "meta": {
-  "generated_at": "2026-12-05T21:11:09+02:00",
-  "open_tenders_scanned": 2031,
+  "generated_at": "2026-12-06T21:08:48+02:00",
+  "open_tenders_scanned": 2030,
   "sources": {
    "etenders_portal": {
     "ok": true,
-    "count": 2035,
-    "seconds": 10.7
+    "count": 2034,
+    "seconds": 8.2
    }
   },
   "company": "Damtech",
@@ -1236,52 +1236,6 @@
    "notified_at": null
   },
   {
-   "uid": "etenders:178275",
-   "source": "etenders_portal",
-   "source_id": "178275",
-   "tender_no": "Bid SAWS-487/26",
-   "title": "Appointment of a panel of electrical companies with electricians for electrical installations, electrical repairs and maintenance of the SAWS electrical infrastructure on an as-and-when required basis.",
-   "entity": "South African Weather Service",
-   "province": "Gauteng",
-   "category": "Electricity, gas, steam and air conditioning",
-   "tender_type": "Request for Bid(Open-Tender)",
-   "conditions": "Refer to section 7 of bid document.",
-   "delivery_location": "HEAD OFFICE -Centurion Central-Centurion-0046",
-   "published_at": "2026-11-16T00:00:00+02:00",
-   "closing_at": "2026-12-08T11:00:00+02:00",
-   "briefing_session": false,
-   "briefing_compulsory": false,
-   "briefing_at": null,
-   "briefing_venue": null,
-   "contact_person": "Maletsatsi Sekhampu",
-   "contact_email": "tsatsi.sekhampu@weathersa.co.za",
-   "contact_phone": "012-367-6172",
-   "e_submission": true,
-   "documents": [
-    {
-     "name": "SAWS-487  Appointment of a Panel of Electricians.pdf",
-     "url": "https://www.etenders.gov.za/home/Download?blobName=4d7959a3-9d8b-4495-af65-fa19aa6ca08b.pdf&downloadedFileName=SAWS-487%20%20Appointment%20of%20a%20Panel%20of%20Electricians.pdf"
-    }
-   ],
-   "url": "https://www.etenders.gov.za/Home/opportunities?id=1",
-   "cidb_required": [],
-   "score": 30,
-   "band": "Low",
-   "services_matched": [
-    "building maintenance / repairs"
-   ],
-   "reasons": [
-    "Related work: building maintenance / repairs",
-    "Mainly another trade (electrical / plumbing / mechanical...)",
-    "Preferred province: Gauteng",
-    "No CIDB grading mentioned in the advert"
-   ],
-   "flags": [],
-   "excluded": false,
-   "first_seen_at": "2026-11-25T09:56:53+02:00",
-   "notified_at": null
-  },
-  {
    "uid": "etenders:172945",
    "source": "etenders_portal",
    "source_id": "172945",
@@ -1391,6 +1345,55 @@
     "No CIDB grading mentioned in the advert"
    ],
    "flags": [],
+   "excluded": false,
+   "first_seen_at": "2026-11-25T09:56:53+02:00",
+   "notified_at": null
+  },
+  {
+   "uid": "etenders:178275",
+   "source": "etenders_portal",
+   "source_id": "178275",
+   "tender_no": "Bid SAWS-487/26",
+   "title": "Appointment of a panel of electrical companies with electricians for electrical installations, electrical repairs and maintenance of the SAWS electrical infrastructure on an as-and-when required basis.",
+   "entity": "South African Weather Service",
+   "province": "Gauteng",
+   "category": "Electricity, gas, steam and air conditioning",
+   "tender_type": "Request for Bid(Open-Tender)",
+   "conditions": "Refer to section 7 of bid document.",
+   "delivery_location": "HEAD OFFICE -Centurion Central-Centurion-0046",
+   "published_at": "2026-11-16T00:00:00+02:00",
+   "closing_at": "2026-12-08T11:00:00+02:00",
+   "briefing_session": false,
+   "briefing_compulsory": false,
+   "briefing_at": null,
+   "briefing_venue": null,
+   "contact_person": "Maletsatsi Sekhampu",
+   "contact_email": "tsatsi.sekhampu@weathersa.co.za",
+   "contact_phone": "012-367-6172",
+   "e_submission": true,
+   "documents": [
+    {
+     "name": "SAWS-487  Appointment of a Panel of Electricians.pdf",
+     "url": "https://www.etenders.gov.za/home/Download?blobName=4d7959a3-9d8b-4495-af65-fa19aa6ca08b.pdf&downloadedFileName=SAWS-487%20%20Appointment%20of%20a%20Panel%20of%20Electricians.pdf"
+    }
+   ],
+   "url": "https://www.etenders.gov.za/Home/opportunities?id=1",
+   "cidb_required": [],
+   "score": 20,
+   "band": "Low",
+   "services_matched": [
+    "building maintenance / repairs"
+   ],
+   "reasons": [
+    "Related work: building maintenance / repairs",
+    "Mainly another trade (electrical / plumbing / mechanical...)",
+    "Preferred province: Gauteng",
+    "No CIDB grading mentioned in the advert",
+    "Closes 08 Dec 11:00"
+   ],
+   "flags": [
+    "closing_soon"
+   ],
    "excluded": false,
    "first_seen_at": "2026-11-25T09:56:53+02:00",
    "notified_at": null
@@ -2194,58 +2197,6 @@
    "notified_at": null
   },
   {
-   "uid": "etenders:178218",
-   "source": "etenders_portal",
-   "source_id": "178218",
-   "tender_no": "MEGA/2027/09",
-   "title": "BID FOR THE APPOINTMENT OF A SERVICE PROVIDER TO UNDERTAKE BUILDING REFURBISHMENT, ALTERATIONS AND OFFICE FIT-OUT WORKS FOR THE ESTABLISHMENT OF THE MEGA INVESTA ONE-STOP SHOP",
-   "entity": "Mpumalanga - Mpumalanga Economic Growth Agency (MEGA)",
-   "province": "Mpumalanga",
-   "category": "Construction",
-   "tender_type": "Request for Bid(Open-Tender)",
-   "conditions": null,
-   "delivery_location": "MEGA Office park, 02 eastern boulevard, Riverside-Riverside-Mbombela-1200",
-   "published_at": "2026-11-13T00:00:00+02:00",
-   "closing_at": "2026-12-08T12:00:00+02:00",
-   "briefing_session": true,
-   "briefing_compulsory": true,
-   "briefing_at": "2026-11-18T11:00:00+02:00",
-   "briefing_venue": "MEGA OFFICE PARK 02 EASTERN BOULEVARD RIVERSIDE MBOMBELA",
-   "contact_person": "Mr E Nyathikazi",
-   "contact_email": "eric.nyathikazi@mega.gov.za",
-   "contact_phone": "013-492-5818",
-   "e_submission": false,
-   "documents": [
-    {
-     "name": "MEGA  2027 09 ADDENDUM.pdf",
-     "url": "https://www.etenders.gov.za/home/Download?blobName=ea0fffbf-923e-4d25-8027-021bde6feeab.pdf&downloadedFileName=MEGA%20%202027%2009%20ADDENDUM.pdf"
-    },
-    {
-     "name": "MEGA 09.pdf",
-     "url": "https://www.etenders.gov.za/home/Download?blobName=a35a7821-71a1-4b60-bee2-da6f10fbcfcd.pdf&downloadedFileName=MEGA%2009.pdf"
-    }
-   ],
-   "url": "https://www.etenders.gov.za/Home/opportunities?id=1",
-   "cidb_required": [],
-   "score": 10,
-   "band": "Low",
-   "services_matched": [
-    "building maintenance / repairs"
-   ],
-   "reasons": [
-    "Related work: building maintenance / repairs",
-    "Category: Construction",
-    "No CIDB grading mentioned in the advert",
-    "Compulsory briefing was on 18 Nov 11:00: missed"
-   ],
-   "flags": [
-    "briefing_missed"
-   ],
-   "excluded": false,
-   "first_seen_at": "2026-11-25T09:56:53+02:00",
-   "notified_at": null
-  },
-  {
    "uid": "etenders:180215",
    "source": "etenders_portal",
    "source_id": "180215",
@@ -2387,6 +2338,60 @@
    "flags": [
     "cidb_required",
     "briefing_missed"
+   ],
+   "excluded": false,
+   "first_seen_at": "2026-11-25T09:56:53+02:00",
+   "notified_at": null
+  },
+  {
+   "uid": "etenders:178218",
+   "source": "etenders_portal",
+   "source_id": "178218",
+   "tender_no": "MEGA/2027/09",
+   "title": "BID FOR THE APPOINTMENT OF A SERVICE PROVIDER TO UNDERTAKE BUILDING REFURBISHMENT, ALTERATIONS AND OFFICE FIT-OUT WORKS FOR THE ESTABLISHMENT OF THE MEGA INVESTA ONE-STOP SHOP",
+   "entity": "Mpumalanga - Mpumalanga Economic Growth Agency (MEGA)",
+   "province": "Mpumalanga",
+   "category": "Construction",
+   "tender_type": "Request for Bid(Open-Tender)",
+   "conditions": null,
+   "delivery_location": "MEGA Office park, 02 eastern boulevard, Riverside-Riverside-Mbombela-1200",
+   "published_at": "2026-11-13T00:00:00+02:00",
+   "closing_at": "2026-12-08T12:00:00+02:00",
+   "briefing_session": true,
+   "briefing_compulsory": true,
+   "briefing_at": "2026-11-18T11:00:00+02:00",
+   "briefing_venue": "MEGA OFFICE PARK 02 EASTERN BOULEVARD RIVERSIDE MBOMBELA",
+   "contact_person": "Mr E Nyathikazi",
+   "contact_email": "eric.nyathikazi@mega.gov.za",
+   "contact_phone": "013-492-5818",
+   "e_submission": false,
+   "documents": [
+    {
+     "name": "MEGA  2027 09 ADDENDUM.pdf",
+     "url": "https://www.etenders.gov.za/home/Download?blobName=ea0fffbf-923e-4d25-8027-021bde6feeab.pdf&downloadedFileName=MEGA%20%202027%2009%20ADDENDUM.pdf"
+    },
+    {
+     "name": "MEGA 09.pdf",
+     "url": "https://www.etenders.gov.za/home/Download?blobName=a35a7821-71a1-4b60-bee2-da6f10fbcfcd.pdf&downloadedFileName=MEGA%2009.pdf"
+    }
+   ],
+   "url": "https://www.etenders.gov.za/Home/opportunities?id=1",
+   "cidb_required": [],
+   "score": 0,
+   "band": "Low",
+   "services_matched": [
+    "building maintenance / repairs"
+   ],
+   "reasons": [
+    "Related work: building maintenance / repairs",
+    "Category: Construction",
+    "No CIDB grading mentioned in the advert",
+    "Compulsory briefing was on 18 Nov 11:00: missed",
+    "Closes 08 Dec 12:00"
+   ],
+   "flags": [
+    "briefing_missed",
+    "closing_soon"
    ],
    "excluded": false,
    "first_seen_at": "2026-11-25T09:56:53+02:00",
