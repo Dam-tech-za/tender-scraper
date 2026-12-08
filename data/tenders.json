@@ -1,12 +1,12 @@
 {
  "meta": {
-  "generated_at": "2026-12-08T17:46:28+02:00",
-  "open_tenders_scanned": 1967,
+  "generated_at": "2026-12-09T00:17:07+02:00",
+  "open_tenders_scanned": 1979,
   "sources": {
    "etenders_portal": {
     "ok": true,
-    "count": 1970,
-    "seconds": 7.5
+    "count": 1982,
+    "seconds": 9.1
    }
   },
   "company": "Damtech",
