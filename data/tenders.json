@@ -1,12 +1,12 @@
 {
  "meta": {
-  "generated_at": "2026-12-09T00:17:07+02:00",
-  "open_tenders_scanned": 1979,
+  "generated_at": "2026-12-09T20:13:35+02:00",
+  "open_tenders_scanned": 1929,
   "sources": {
    "etenders_portal": {
     "ok": true,
-    "count": 1982,
-    "seconds": 9.1
+    "count": 1932,
+    "seconds": 6.9
    }
   },
   "company": "Damtech",
@@ -17,161 +17,58 @@
  },
  "tenders": [
   {
-   "uid": "etenders:180819",
+   "uid": "etenders:181899",
    "source": "etenders_portal",
-   "source_id": "180819",
-   "tender_no": "E3552DXGOUR",
-   "title": "The provision of fire systems and water tank installation at Eskom Rosherville Distribution site for the period of Twelve (12) months",
-   "entity": "ESKOM",
+   "source_id": "181899",
+   "tender_no": "09/12/2027/GAU-ROL",
+   "title": "REQUEST FOR QUOTATION (RFQ) FOR APPOINTMENT OF A CONTRACTOR (4GB) FOR DESIGN, DELIVERY AND INSTALLATION HALF LINE 8 AND 9 ROOF PLATFORM IN THE MAINTENANCE WORKSHOP FOR BRAAMFONTEIN ROLLING STOCK MAINTENANCE FACILITIES",
+   "entity": "Passenger Rail Agency of South Africa",
    "province": "Gauteng",
-   "category": "Services: Building",
-   "tender_type": "Request for Bid(Open-Tender)",
+   "category": "Construction of buildings",
+   "tender_type": "Request for Quotation",
    "conditions": null,
-   "delivery_location": "Dale road-Midrand-Johannesburg-0000",
-   "published_at": "2026-12-02T00:00:00+02:00",
-   "closing_at": "2026-12-15T10:00:00+02:00",
-   "briefing_session": false,
+   "delivery_location": "78 Simmonds street-Braamfontein-Johannnesburg-2001",
+   "published_at": "2026-12-09T00:00:00+02:00",
+   "closing_at": "2027-01-18T10:00:00+02:00",
+   "briefing_session": true,
    "briefing_compulsory": false,
-   "briefing_at": null,
-   "briefing_venue": null,
-   "contact_person": "Phenyo Menwe",
-   "contact_email": "menwep@eskom.co.za",
-   "contact_phone": "011-800-8493",
-   "e_submission": true,
+   "briefing_at": "2026-12-17T11:00:00+02:00",
+   "briefing_venue": "41 Car street, Braamfontein",
+   "contact_person": "khuthadzo Tshikhudo",
+   "contact_email": "khuthadzo.tshikhudo@prasa.com",
+   "contact_phone": "011-085-7060",
+   "e_submission": false,
    "documents": [
     {
-     "name": "FD2002 Fire Protection Details & Schematic-Layout1-1.pdf",
-     "url": "https://www.etenders.gov.za/home/Download?blobName=e3409e4c-3110-4005-926e-12424e55e3e9.pdf&downloadedFileName=FD2002%20Fire%20Protection%20Details%20%26%20Schematic-Layout1-1.pdf"
+     "name": "RFQ-09-12-2027-GAU-ROL .pdf",
+     "url": "https://www.etenders.gov.za/home/Download?blobName=d8e17fa8-7535-4925-a2a6-4d6460cf4a31.pdf&downloadedFileName=RFQ-09-12-2027-GAU-ROL%20.pdf"
     },
     {
-     "name": "Technical Evaluation Strategy.pdf",
-     "url": "https://www.etenders.gov.za/home/Download?blobName=d776318c-ff0e-4707-a9b2-17f5f5ffa4b2.pdf&downloadedFileName=Technical%20Evaluation%20Strategy.pdf"
+     "name": "Roof Access Design Drawings.zip",
+     "url": "https://www.etenders.gov.za/home/Download?blobName=7bf1efe1-8453-438e-944c-e0f6a49f7407.zip&downloadedFileName=Roof%20Access%20Design%20Drawings.zip"
     },
     {
-     "name": "Eskom_-_Standard_Conditions_of_Tender_-_30_January_2025_(G20_Logo).pdf",
-     "url": "https://www.etenders.gov.za/home/Download?blobName=dc40038f-1348-4bf0-9de1-186b113c54a0.pdf&downloadedFileName=Eskom_-_Standard_Conditions_of_Tender_-_30_January_2025_%28G20_Logo%29.pdf"
-    },
-    {
-     "name": "E-Tenderers E-Tendering Training Acknowledgement Form - 27 January 2025 (G20 Logo).pdf",
-     "url": "https://www.etenders.gov.za/home/Download?blobName=9b6bd62a-7ba0-4ccf-ba1b-1e528152b794.pdf&downloadedFileName=E-Tenderers%20E-Tendering%20Training%20Acknowledgement%20Form%20-%2027%20January%202025%20%28G20%20Logo%29.pdf"
-    },
-    {
-     "name": "ESKOM WAREHOUSE WITH A 100MM RING MAIN fhc.pdf",
-     "url": "https://www.etenders.gov.za/home/Download?blobName=447d18f7-21f8-48f1-b404-2b0f57093e9c.pdf&downloadedFileName=ESKOM%20WAREHOUSE%20WITH%20A%20100MM%20RING%20MAIN%20fhc.pdf"
-    },
-    {
-     "name": "Eskom General Conditions of Purchase.pdf",
-     "url": "https://www.etenders.gov.za/home/Download?blobName=ad3bc989-42c1-4243-b85c-3b15b40d3c97.pdf&downloadedFileName=Eskom%20General%20Conditions%20of%20Purchase.pdf"
-    },
-    {
-     "name": "FP2002 Fire Protection Details & Schematic (1).pdf",
-     "url": "https://www.etenders.gov.za/home/Download?blobName=d08d271f-3472-4667-b54d-40210691a2ef.pdf&downloadedFileName=FP2002%20Fire%20Protection%20Details%20%26%20Schematic%20%281%29.pdf"
-    },
-    {
-     "name": "2026-10-13_ROSH FIRE SYSTEMS_ BOQ rev.xls",
-     "url": "https://www.etenders.gov.za/home/Download?blobName=5e811ced-b7ee-49bf-b290-45c095f462fd.xls&downloadedFileName=2026-10-13_ROSH%20FIRE%20SYSTEMS_%20BOQ%20rev.xls"
-    },
-    {
-     "name": "SHE Spec Rosherville Fire Water Tank, Hydrant & Fire Alarm.pdf",
-     "url": "https://www.etenders.gov.za/home/Download?blobName=797858d7-7aa5-4145-9713-4ab00c2432c7.pdf&downloadedFileName=SHE%20Spec%20Rosherville%20Fire%20Water%20Tank%2C%20Hydrant%20%26%20Fire%20Alarm.pdf"
-    },
-    {
-     "name": "NEC_Rosherville Fire Systems Project_221026 rev.pdf",
-     "url": "https://www.etenders.gov.za/home/Download?blobName=99ee9422-f21b-445e-89da-4ab8cace7c83.pdf&downloadedFileName=NEC_Rosherville%20Fire%20Systems%20Project_221026%20rev.pdf"
-    },
-    {
-     "name": "FD2001 Warehouse Fire Protection Layout-Layout1-1.pdf",
-     "url": "https://www.etenders.gov.za/home/Download?blobName=c035899e-0d6f-4d46-9dc0-59438634e943.pdf&downloadedFileName=FD2001%20Warehouse%20Fire%20Protection%20Layout-Layout1-1.pdf"
-    },
-    {
-     "name": "(High Risks) SHE Tender Requirements Rosherville Fire Water Tank, Hydrant & Fire Alarm.pdf",
-     "url": "https://www.etenders.gov.za/home/Download?blobName=6320e836-97cc-4b58-8634-71256609c37b.pdf&downloadedFileName=%28High%20Risks%29%20SHE%20Tender%20Requirements%20Rosherville%20Fire%20Water%20Tank%2C%20Hydrant%20%26%20Fire%20Alarm.pdf"
-    },
-    {
-     "name": "Supplier Development Localisation  Industrialisation (SDLI) Strategy Setting Template for Bidders - Rosherville Fire system and tank project.pdf",
-     "url": "https://www.etenders.gov.za/home/Download?blobName=06cdc3cd-7229-48a3-8144-789fe5dc10e5.pdf&downloadedFileName=Supplier%20Development%20Localisation%20%20Industrialisation%20%28SDLI%29%20Strategy%20Setting%20Template%20for%20Bidders%20-%20Rosherville%20Fire%20system%20and%20tank%20project.pdf"
-    },
-    {
-     "name": "150MM GRIDDED REMOTE fhc.pdf",
-     "url": "https://www.etenders.gov.za/home/Download?blobName=8d106707-1f9c-4bbd-9990-80e81e712ece.pdf&downloadedFileName=150MM%20GRIDDED%20REMOTE%20fhc.pdf"
-    },
-    {
-     "name": "240-12248652 (Rev 7)_List of Tender Returnables-EDC Formatted LTN 03.02.2022.pdf",
-     "url": "https://www.etenders.gov.za/home/Download?blobName=5de62a43-5758-44c8-b88f-82560fc07335.pdf&downloadedFileName=240-12248652%20%28Rev%207%29_List%20of%20Tender%20Returnables-EDC%20Formatted%20LTN%2003.02.2022.pdf"
-    },
-    {
-     "name": "FP2001 Warehouse Fire Protection Layout.pdf",
-     "url": "https://www.etenders.gov.za/home/Download?blobName=aa4125fa-7a2b-4db8-b9fd-84006d4e3a40.pdf&downloadedFileName=FP2001%20Warehouse%20Fire%20Protection%20Layout.pdf"
-    },
-    {
-     "name": "240-109253302 _ Quality Control Plan or Inspection Test Plan (QCP or ITP) rev 2.docx",
-     "url": "https://www.etenders.gov.za/home/Download?blobName=b0ced6f4-aa79-44a0-88ce-8532d46ce092.docx&downloadedFileName=240-109253302%20_%20Quality%20Control%20Plan%20or%20Inspection%20Test%20Plan%20%28QCP%20or%20ITP%29%20rev%202.docx"
-    },
-    {
-     "name": "FD2001 Warehouse Fire Detection Layout-Layout1.pdf",
-     "url": "https://www.etenders.gov.za/home/Download?blobName=d41a3713-b979-4784-ab63-8d94ffcc8fa9.pdf&downloadedFileName=FD2001%20Warehouse%20Fire%20Detection%20Layout-Layout1.pdf"
-    },
-    {
-     "name": "32-136 Latest Update.pdf",
-     "url": "https://www.etenders.gov.za/home/Download?blobName=a338e092-b0be-424b-95c7-98b0b2ae776c.pdf&downloadedFileName=32-136%20Latest%20Update.pdf"
-    },
-    {
-     "name": "240-109253698 CQP Template 2021.docx",
-     "url": "https://www.etenders.gov.za/home/Download?blobName=be08ff3d-e158-4186-9e03-c10cdb53a9bb.docx&downloadedFileName=240-109253698%20CQP%20Template%202021.docx"
-    },
-    {
-     "name": "Eskom_Supplier_Integrity_Pact_-_02_June_2023.pdf",
-     "url": "https://www.etenders.gov.za/home/Download?blobName=a71357d6-e9a2-42f3-a202-c80dd9d3f8bb.pdf&downloadedFileName=Eskom_Supplier_Integrity_Pact_-_02_June_2023.pdf"
-    },
-    {
-     "name": "240-105658000 Supplier Quality Management Specification (3).pdf",
-     "url": "https://www.etenders.gov.za/home/Download?blobName=14330b42-30f3-4d56-a00d-cf270b77ec73.pdf&downloadedFileName=240-105658000%20Supplier%20Quality%20Management%20Specification%20%283%29.pdf"
-    },
-    {
-     "name": "FP2002 Fire Protection Details & Schematic.pdf",
-     "url": "https://www.etenders.gov.za/home/Download?blobName=7f8ef050-8bb8-4114-a28e-d55c9d175486.pdf&downloadedFileName=FP2002%20Fire%20Protection%20Details%20%26%20Schematic.pdf"
-    },
-    {
-     "name": "100MM RING PUMP CURVE qcap.pdf",
-     "url": "https://www.etenders.gov.za/home/Download?blobName=cc1f4435-f222-4a9c-a73d-f10c30f3400f.pdf&downloadedFileName=100MM%20RING%20PUMP%20CURVE%20qcap.pdf"
-    },
-    {
-     "name": "E-tendering Help Manual for supplier - 27 January 2025 (G20 Logo).pdf",
-     "url": "https://www.etenders.gov.za/home/Download?blobName=fc20e148-b899-4de2-bc12-f3a8cf429e16.pdf&downloadedFileName=E-tendering%20Help%20Manual%20for%20supplier%20-%2027%20January%202025%20%28G20%20Logo%29.pdf"
-    },
-    {
-     "name": "FP2001 Warehouse Fire Protection Layout (1).pdf",
-     "url": "https://www.etenders.gov.za/home/Download?blobName=6effd49d-4dee-4899-9070-f3f9ec8644a7.pdf&downloadedFileName=FP2001%20Warehouse%20Fire%20Protection%20Layout%20%281%29.pdf"
-    },
-    {
-     "name": "ECC3 Rosherville Superstore Fire Protection Project.pdf",
-     "url": "https://www.etenders.gov.za/home/Download?blobName=ec08da5e-6d86-4d28-acdd-fab17ff79af9.pdf&downloadedFileName=ECC3%20Rosherville%20Superstore%20Fire%20Protection%20Project.pdf"
-    },
-    {
-     "name": "Environmental Specifications for Rosherville Super Store Fire Protection Project.xlsx",
-     "url": "https://www.etenders.gov.za/home/Download?blobName=dca01837-991e-42d9-a186-fd734582be6a.xlsx&downloadedFileName=Environmental%20Specifications%20for%20Rosherville%20Super%20Store%20Fire%20Protection%20Project.xlsx"
-    },
-    {
-     "name": "Annexure B-Acknowledgement Form for Eskom SHE Rules.pdf",
-     "url": "https://www.etenders.gov.za/home/Download?blobName=fb0a6244-d997-4428-8887-fd9ad493ba05.pdf&downloadedFileName=Annexure%20B-Acknowledgement%20Form%20for%20Eskom%20SHE%20Rules.pdf"
+     "name": "ANNEXURE_B BOQ BRR ROOF_ACCESS PIT 8_and_9.pdf",
+     "url": "https://www.etenders.gov.za/home/Download?blobName=3daf1ced-3b8b-4256-a070-f7f176f05300.pdf&downloadedFileName=ANNEXURE_B%20BOQ%20BRR%20ROOF_ACCESS%20PIT%208_and_9.pdf"
     }
    ],
    "url": "https://www.etenders.gov.za/Home/opportunities?id=1",
    "cidb_required": [],
-   "score": 65,
+   "score": 70,
    "band": "Strong",
    "services_matched": [
-    "water storage tanks"
+    "roof repair / maintenance"
    ],
    "reasons": [
-    "Related work: water storage tanks",
-    "Category: Services: Building",
+    "Related work: roof repair / maintenance",
+    "Category: Construction of buildings",
     "Preferred province: Gauteng",
-    "No CIDB grading mentioned in the advert"
+    "No CIDB grading mentioned in the advert",
+    "Request for Quotation (+5)"
    ],
    "flags": [],
    "excluded": false,
-   "first_seen_at": "2026-12-02T10:40:36+02:00",
+   "first_seen_at": "2026-12-09T20:13:35+02:00",
    "notified_at": null
   },
   {
@@ -225,61 +122,6 @@
    ],
    "excluded": false,
    "first_seen_at": "2026-12-07T17:57:09+02:00",
-   "notified_at": null
-  },
-  {
-   "uid": "etenders:180765",
-   "source": "etenders_portal",
-   "source_id": "180765",
-   "tender_no": "RFP068/2026",
-   "title": "APPOINTMENT OF A SERVICE PROVIDER FOR THE SUPPLY, INSTALLATION AND REFURBISHMENT OF MECHANICAL AND ELECTRICAL WORKS FOR THE CONSTRUCTION OF THE TZANEEN DAM.",
-   "entity": "Development Bank of Southern Africa",
-   "province": "Limpopo",
-   "category": "Services: Electrical",
-   "tender_type": "Request for Proposal",
-   "conditions": "Tender documents can be downloaded on DBSA website from 2 December 2026- https://www.dbsa.org/procurement. The closing time for receipt of Tenders is 23h55 on Tuesday, January 26, 2027. No. 1 Voortrekker Road, Tzaneen Dam, Construction North office - Tzaneen. Please use Deer Park Road to access the briefing venue",
-   "delivery_location": "Deer Park Road-Tzaneen Dam (Doornhoek)-Tzaneen-0850",
-   "published_at": "2026-12-01T00:00:00+02:00",
-   "closing_at": "2027-01-26T23:30:00+02:00",
-   "briefing_session": true,
-   "briefing_compulsory": true,
-   "briefing_at": "2026-12-09T11:00:00+02:00",
-   "briefing_venue": "Voortrekker Road, Tzaneen Dam, Construction North office - Tzaneen.",
-   "contact_person": "Nokuthula Sangweni",
-   "contact_email": "NokuthulaSCM@dbsa.org",
-   "contact_phone": "011-313-3101",
-   "e_submission": false,
-   "documents": [
-    {
-     "name": "RFP068.2026 Tender Pack.zip",
-     "url": "https://www.etenders.gov.za/home/Download?blobName=b5128af2-5db8-4b47-972b-1ade5f9f5a28.zip&downloadedFileName=RFP068.2026%20Tender%20Pack.zip"
-    },
-    {
-     "name": "RFP068.2026 Addendum 01.docx (2).pdf",
-     "url": "https://www.etenders.gov.za/home/Download?blobName=d38bc0dd-004b-4e3a-bb77-9d9db0f7f26f.pdf&downloadedFileName=RFP068.2026%20Addendum%2001.docx%20%282%29.pdf"
-    },
-    {
-     "name": "RFP068.2025 Mechanical Drawings.zip",
-     "url": "https://www.etenders.gov.za/home/Download?blobName=671750ea-c3f0-4fb3-8b02-d305ac0dc3a6.zip&downloadedFileName=RFP068.2025%20Mechanical%20Drawings.zip"
-    }
-   ],
-   "url": "https://www.etenders.gov.za/Home/opportunities?id=1",
-   "cidb_required": [],
-   "score": 65,
-   "band": "Strong",
-   "services_matched": [
-    "dam / pond repair or construction"
-   ],
-   "reasons": [
-    "Core service: dam / pond repair or construction",
-    "No CIDB grading mentioned in the advert",
-    "Compulsory briefing on 09 Dec 11:00"
-   ],
-   "flags": [
-    "briefing_compulsory"
-   ],
-   "excluded": false,
-   "first_seen_at": "2026-12-02T00:58:22+02:00",
    "notified_at": null
   },
   {
@@ -477,153 +319,6 @@
    "flags": [],
    "excluded": false,
    "first_seen_at": "2026-12-02T00:58:22+02:00",
-   "notified_at": null
-  },
-  {
-   "uid": "etenders:180614",
-   "source": "etenders_portal",
-   "source_id": "180614",
-   "tender_no": "RFQ 202182",
-   "title": "APPOINTMENT OF A SERVICE PROVIDER FOR GAS SYSTEMS REPAIRS AND MAINTENANCE FOR SABS SITES FOR A PERIOD OF 36 MONTHS.",
-   "entity": "The South African Bureau of Standards (SABS)",
-   "province": "Gauteng",
-   "category": "Other service activities",
-   "tender_type": "Request for Quotation",
-   "conditions": null,
-   "delivery_location": "1 Dr Lategan Road-Groenkloof -Pretoria -0001",
-   "published_at": "2026-12-01T00:00:00+02:00",
-   "closing_at": "2026-12-09T11:00:00+02:00",
-   "briefing_session": true,
-   "briefing_compulsory": false,
-   "briefing_at": "2026-12-03T12:00:00+02:00",
-   "briefing_venue": "Microsoft Teams",
-   "contact_person": "Ntobeko Mweli",
-   "contact_email": "Ntobeko.Mweli@sabs.co.za",
-   "contact_phone": "012-428-6691",
-   "e_submission": false,
-   "documents": [
-    {
-     "name": "RFQ 202182 - Gas Repairs 36 months.pdf",
-     "url": "https://www.etenders.gov.za/home/Download?blobName=ee88d7ce-4b57-457e-bb07-7064fc702880.pdf&downloadedFileName=RFQ%20202182%20-%20Gas%20Repairs%2036%20months.pdf"
-    }
-   ],
-   "url": "https://www.etenders.gov.za/Home/opportunities?id=1",
-   "cidb_required": [],
-   "score": 50,
-   "band": "Possible",
-   "services_matched": [
-    "building maintenance / repairs"
-   ],
-   "reasons": [
-    "Related work: building maintenance / repairs",
-    "Preferred province: Gauteng",
-    "No CIDB grading mentioned in the advert",
-    "Request for Quotation (+5)",
-    "Closes 09 Dec 11:00"
-   ],
-   "flags": [
-    "closing_soon"
-   ],
-   "excluded": false,
-   "first_seen_at": "2026-12-02T00:58:22+02:00",
-   "notified_at": null
-  },
-  {
-   "uid": "etenders:180879",
-   "source": "etenders_portal",
-   "source_id": "180879",
-   "tender_no": "JDADPF/RM-SALISBURY/12/2026",
-   "title": "RFQ – EXTERIOR REPAIRS AND MAINTENANCE WORKS AT SALISBURY HOUSE FOR A PERIOD OF 3 MONTHS",
-   "entity": "Johannesburg Development Agency",
-   "province": "Gauteng",
-   "category": "Services: Professional",
-   "tender_type": "Request for Quotation",
-   "conditions": null,
-   "delivery_location": "No.3 Helen Joseph-Newtown-Johannesburg-2190",
-   "published_at": "2026-12-02T00:00:00+02:00",
-   "closing_at": "2026-12-09T12:00:00+02:00",
-   "briefing_session": true,
-   "briefing_compulsory": false,
-   "briefing_at": "2026-12-04T10:00:00+02:00",
-   "briefing_venue": "https://teams.microsoft.com/meet/3263084549717666?p=WxbS2MYZEnrypiV14V",
-   "contact_person": "Ms. Mmatsie Nene",
-   "contact_email": "MNene@jda.org.za",
-   "contact_phone": "011-688-7851",
-   "e_submission": false,
-   "documents": [
-    {
-     "name": "RFQ  EXTERIOR REPAIRS AND MAINTENANCE WORKS AT SALISBURY HOUSE FOR A PERIOD OF 3 MONTHS FV.pdf",
-     "url": "https://www.etenders.gov.za/home/Download?blobName=f5bbc39f-4648-4914-a7e4-a541db0911aa.pdf&downloadedFileName=RFQ%20%20EXTERIOR%20REPAIRS%20AND%20MAINTENANCE%20WORKS%20AT%20SALISBURY%20HOUSE%20FOR%20A%20PERIOD%20OF%203%20MONTHS%20FV.pdf"
-    }
-   ],
-   "url": "https://www.etenders.gov.za/Home/opportunities?id=1",
-   "cidb_required": [],
-   "score": 50,
-   "band": "Possible",
-   "services_matched": [
-    "building maintenance / repairs"
-   ],
-   "reasons": [
-    "Related work: building maintenance / repairs",
-    "Preferred province: Gauteng",
-    "No CIDB grading mentioned in the advert",
-    "Request for Quotation (+5)",
-    "Closes 09 Dec 12:00"
-   ],
-   "flags": [
-    "closing_soon"
-   ],
-   "excluded": false,
-   "first_seen_at": "2026-12-03T06:07:39+02:00",
-   "notified_at": null
-  },
-  {
-   "uid": "etenders:177484",
-   "source": "etenders_portal",
-   "source_id": "177484",
-   "tender_no": "Bid No 24/2026",
-   "title": "BID NO. 24/2026: PANEL OF CONTRACTORS FOR AD-HOC REPAIRS AND MAINTENANCE OF MUNICIPAL BUILDING FACILITIES FOR A PERIOD OF THREE (3) YEARS",
-   "entity": "Sarah Baartman District Municipality",
-   "province": "Eastern Cape",
-   "category": "Construction of buildings",
-   "tender_type": "Request for Bid(Open-Tender)",
-   "conditions": null,
-   "delivery_location": "32 Govan Mbeki Avenue-South End-Gqeberha-6000",
-   "published_at": "2026-11-10T00:00:00+02:00",
-   "closing_at": "2026-12-11T12:00:00+02:00",
-   "briefing_session": false,
-   "briefing_compulsory": false,
-   "briefing_at": null,
-   "briefing_venue": null,
-   "contact_person": "Ms Sinovuyo Nondlazi",
-   "contact_email": "snondlazi@sbdm.co.za",
-   "contact_phone": "041-508-7335",
-   "e_submission": false,
-   "documents": [
-    {
-     "name": "Panel Advert.pdf",
-     "url": "https://www.etenders.gov.za/home/Download?blobName=ea626ca0-a371-4cfd-855b-336d5966546a.pdf&downloadedFileName=Panel%20Advert.pdf"
-    },
-    {
-     "name": "Repairs and Maintenance of Municipal Facilities.pdf",
-     "url": "https://www.etenders.gov.za/home/Download?blobName=fc7f58b7-760a-48d2-958e-fdc4ec7588ae.pdf&downloadedFileName=Repairs%20and%20Maintenance%20of%20Municipal%20Facilities.pdf"
-    }
-   ],
-   "url": "https://www.etenders.gov.za/Home/opportunities?id=1",
-   "cidb_required": [],
-   "score": 50,
-   "band": "Possible",
-   "services_matched": [
-    "building maintenance / repairs"
-   ],
-   "reasons": [
-    "Related work: building maintenance / repairs",
-    "Category: Construction of buildings",
-    "No CIDB grading mentioned in the advert"
-   ],
-   "flags": [],
-   "excluded": false,
-   "first_seen_at": "2026-11-25T09:56:53+02:00",
    "notified_at": null
   },
   {
@@ -855,6 +550,58 @@
    ],
    "excluded": false,
    "first_seen_at": "2026-12-04T07:27:28+02:00",
+   "notified_at": null
+  },
+  {
+   "uid": "etenders:177484",
+   "source": "etenders_portal",
+   "source_id": "177484",
+   "tender_no": "Bid No 24/2026",
+   "title": "BID NO. 24/2026: PANEL OF CONTRACTORS FOR AD-HOC REPAIRS AND MAINTENANCE OF MUNICIPAL BUILDING FACILITIES FOR A PERIOD OF THREE (3) YEARS",
+   "entity": "Sarah Baartman District Municipality",
+   "province": "Eastern Cape",
+   "category": "Construction of buildings",
+   "tender_type": "Request for Bid(Open-Tender)",
+   "conditions": null,
+   "delivery_location": "32 Govan Mbeki Avenue-South End-Gqeberha-6000",
+   "published_at": "2026-11-10T00:00:00+02:00",
+   "closing_at": "2026-12-11T12:00:00+02:00",
+   "briefing_session": false,
+   "briefing_compulsory": false,
+   "briefing_at": null,
+   "briefing_venue": null,
+   "contact_person": "Ms Sinovuyo Nondlazi",
+   "contact_email": "snondlazi@sbdm.co.za",
+   "contact_phone": "041-508-7335",
+   "e_submission": false,
+   "documents": [
+    {
+     "name": "Panel Advert.pdf",
+     "url": "https://www.etenders.gov.za/home/Download?blobName=ea626ca0-a371-4cfd-855b-336d5966546a.pdf&downloadedFileName=Panel%20Advert.pdf"
+    },
+    {
+     "name": "Repairs and Maintenance of Municipal Facilities.pdf",
+     "url": "https://www.etenders.gov.za/home/Download?blobName=fc7f58b7-760a-48d2-958e-fdc4ec7588ae.pdf&downloadedFileName=Repairs%20and%20Maintenance%20of%20Municipal%20Facilities.pdf"
+    }
+   ],
+   "url": "https://www.etenders.gov.za/Home/opportunities?id=1",
+   "cidb_required": [],
+   "score": 40,
+   "band": "Low",
+   "services_matched": [
+    "building maintenance / repairs"
+   ],
+   "reasons": [
+    "Related work: building maintenance / repairs",
+    "Category: Construction of buildings",
+    "No CIDB grading mentioned in the advert",
+    "Closes 11 Dec 12:00"
+   ],
+   "flags": [
+    "closing_soon"
+   ],
+   "excluded": false,
+   "first_seen_at": "2026-11-25T09:56:53+02:00",
    "notified_at": null
   },
   {
@@ -1368,6 +1115,52 @@
    "notified_at": null
   },
   {
+   "uid": "etenders:181737",
+   "source": "etenders_portal",
+   "source_id": "181737",
+   "tender_no": "GRDM/16/26-27",
+   "title": "SUPPLY, DELIVERY AND FITMENT OF ONE FOUR AXLE ROLL-ON DRAWBAR TRAILER COMPLETE WITH INTERCHANGEABLE MODULAR HOOK LIFT PLATFORM SYSTEM AND 2 X 10 000 LITER ALUMINIUM WATER TANK MODULES WITH COMPATIBLE MODULARE PLATFORMS TO BE USED WITH EXISTING MERCEDES BENZ HOOK LIFT TRUCK",
+   "entity": "Garden Route District Local Municipality",
+   "province": "Western Cape",
+   "category": "Services: General",
+   "tender_type": "Request for Proposal",
+   "conditions": null,
+   "delivery_location": "54 York street-George-George-6530",
+   "published_at": "2026-12-09T00:00:00+02:00",
+   "closing_at": "2027-01-11T11:00:00+02:00",
+   "briefing_session": false,
+   "briefing_compulsory": false,
+   "briefing_at": null,
+   "briefing_venue": null,
+   "contact_person": "NORMAN OCTOBER",
+   "contact_email": "normano@gardenroute.gov.za",
+   "contact_phone": "044-803-1337",
+   "e_submission": false,
+   "documents": [
+    {
+     "name": "GRDM1626-27(1) Supply,Delivery and fitment of one four axle roll-on drawbar trailer complete with interchangeable modular hook lift platform s.pdf",
+     "url": "https://www.etenders.gov.za/home/Download?blobName=78c3b412-dc07-468f-977f-9632f872c67f.pdf&downloadedFileName=GRDM1626-27%281%29%20Supply%2CDelivery%20and%20fitment%20of%20one%20four%20axle%20roll-on%20drawbar%20trailer%20complete%20with%20interchangeable%20modular%20hook%20lift%20platform%20s.pdf"
+    }
+   ],
+   "url": "https://www.etenders.gov.za/Home/opportunities?id=1",
+   "cidb_required": [],
+   "score": 30,
+   "band": "Low",
+   "services_matched": [
+    "water storage tanks"
+   ],
+   "reasons": [
+    "Related work: water storage tanks",
+    "Mainly another trade (electrical / plumbing / mechanical...)",
+    "Preferred province: Western Cape",
+    "No CIDB grading mentioned in the advert"
+   ],
+   "flags": [],
+   "excluded": false,
+   "first_seen_at": "2026-12-09T20:13:35+02:00",
+   "notified_at": null
+  },
+  {
    "uid": "etenders:172945",
    "source": "etenders_portal",
    "source_id": "172945",
@@ -1477,58 +1270,6 @@
     "No CIDB grading mentioned in the advert"
    ],
    "flags": [],
-   "excluded": false,
-   "first_seen_at": "2026-11-25T09:56:53+02:00",
-   "notified_at": null
-  },
-  {
-   "uid": "etenders:179677",
-   "source": "etenders_portal",
-   "source_id": "179677",
-   "tender_no": "RFQJW066NS26-27",
-   "title": "Repair of Ffennell Road Round Building (including Telemetry Wing) Roof",
-   "entity": "Johannesburg Water",
-   "province": "Gauteng",
-   "category": "Services to buildings and landscape activities",
-   "tender_type": "Request for Quotation",
-   "conditions": null,
-   "delivery_location": "Robinson 82-Ir-Ffennel ,Johannesburg-Johannesburg-2107",
-   "published_at": "2026-11-24T00:00:00+02:00",
-   "closing_at": "2026-12-09T16:00:00+02:00",
-   "briefing_session": true,
-   "briefing_compulsory": true,
-   "briefing_at": "2026-12-02T09:00:00+02:00",
-   "briefing_venue": "FFENNELL RD DEPOT, ROUND BUILDING",
-   "contact_person": "Nompumezo Sobhekwa",
-   "contact_email": "nompumezo.mramba@jwater.co.za",
-   "contact_phone": "011-688-1656",
-   "e_submission": true,
-   "documents": [
-    {
-     "name": "RFQJW066NS26-27 Repair of Ffennell Road Round Building (including Telemetry Wing) Roof(24 NOV-09 DEC).pdf",
-     "url": "https://www.etenders.gov.za/home/Download?blobName=c173184a-0b16-4865-9def-8cae01e47cd4.pdf&downloadedFileName=RFQJW066NS26-27%20Repair%20of%20Ffennell%20Road%20Round%20Building%20%28including%20Telemetry%20Wing%29%20Roof%2824%20NOV-09%20DEC%29.pdf"
-    }
-   ],
-   "url": "https://www.etenders.gov.za/Home/opportunities?id=1",
-   "cidb_required": [],
-   "score": 20,
-   "band": "Low",
-   "services_matched": [
-    "roof repair / maintenance"
-   ],
-   "reasons": [
-    "Related work: roof repair / maintenance",
-    "Category: Services to buildings and landscape activities",
-    "Preferred province: Gauteng",
-    "No CIDB grading mentioned in the advert",
-    "Request for Quotation (+5)",
-    "Compulsory briefing was on 02 Dec 09:00: missed",
-    "Closes 09 Dec 16:00"
-   ],
-   "flags": [
-    "briefing_missed",
-    "closing_soon"
-   ],
    "excluded": false,
    "first_seen_at": "2026-11-25T09:56:53+02:00",
    "notified_at": null
@@ -2013,6 +1754,61 @@
    "notified_at": null
   },
   {
+   "uid": "etenders:180765",
+   "source": "etenders_portal",
+   "source_id": "180765",
+   "tender_no": "RFP068/2026",
+   "title": "APPOINTMENT OF A SERVICE PROVIDER FOR THE SUPPLY, INSTALLATION AND REFURBISHMENT OF MECHANICAL AND ELECTRICAL WORKS FOR THE CONSTRUCTION OF THE TZANEEN DAM.",
+   "entity": "Development Bank of Southern Africa",
+   "province": "Limpopo",
+   "category": "Services: Electrical",
+   "tender_type": "Request for Proposal",
+   "conditions": "Tender documents can be downloaded on DBSA website from 2 December 2026- https://www.dbsa.org/procurement. The closing time for receipt of Tenders is 23h55 on Tuesday, January 26, 2027. No. 1 Voortrekker Road, Tzaneen Dam, Construction North office - Tzaneen. Please use Deer Park Road to access the briefing venue",
+   "delivery_location": "Deer Park Road-Tzaneen Dam (Doornhoek)-Tzaneen-0850",
+   "published_at": "2026-12-01T00:00:00+02:00",
+   "closing_at": "2027-01-26T23:30:00+02:00",
+   "briefing_session": true,
+   "briefing_compulsory": true,
+   "briefing_at": "2026-12-09T11:00:00+02:00",
+   "briefing_venue": "Voortrekker Road, Tzaneen Dam, Construction North office - Tzaneen.",
+   "contact_person": "Nokuthula Sangweni",
+   "contact_email": "NokuthulaSCM@dbsa.org",
+   "contact_phone": "011-313-3101",
+   "e_submission": false,
+   "documents": [
+    {
+     "name": "RFP068.2026 Tender Pack.zip",
+     "url": "https://www.etenders.gov.za/home/Download?blobName=b5128af2-5db8-4b47-972b-1ade5f9f5a28.zip&downloadedFileName=RFP068.2026%20Tender%20Pack.zip"
+    },
+    {
+     "name": "RFP068.2026 Addendum 01.docx (2).pdf",
+     "url": "https://www.etenders.gov.za/home/Download?blobName=d38bc0dd-004b-4e3a-bb77-9d9db0f7f26f.pdf&downloadedFileName=RFP068.2026%20Addendum%2001.docx%20%282%29.pdf"
+    },
+    {
+     "name": "RFP068.2025 Mechanical Drawings.zip",
+     "url": "https://www.etenders.gov.za/home/Download?blobName=671750ea-c3f0-4fb3-8b02-d305ac0dc3a6.zip&downloadedFileName=RFP068.2025%20Mechanical%20Drawings.zip"
+    }
+   ],
+   "url": "https://www.etenders.gov.za/Home/opportunities?id=1",
+   "cidb_required": [],
+   "score": 20,
+   "band": "Low",
+   "services_matched": [
+    "dam / pond repair or construction"
+   ],
+   "reasons": [
+    "Core service: dam / pond repair or construction",
+    "No CIDB grading mentioned in the advert",
+    "Compulsory briefing was on 09 Dec 11:00: missed"
+   ],
+   "flags": [
+    "briefing_missed"
+   ],
+   "excluded": false,
+   "first_seen_at": "2026-12-02T00:58:22+02:00",
+   "notified_at": null
+  },
+  {
    "uid": "etenders:178437",
    "source": "etenders_portal",
    "source_id": "178437",
@@ -2232,102 +2028,6 @@
    "notified_at": null
   },
   {
-   "uid": "etenders:180215",
-   "source": "etenders_portal",
-   "source_id": "180215",
-   "tender_no": "NC/DALC/2094",
-   "title": "Completion of Outstanding Concrete Overnight Reservoir Construction Work at Majeng farm",
-   "entity": "Northern Cape - Agriculture and Land Reform",
-   "province": "Northern Cape",
-   "category": "Construction",
-   "tender_type": "Request for Bid(Open-Tender)",
-   "conditions": null,
-   "delivery_location": "Vaalharts Research station-Vaalharts Research station-Jan Kempdrop-8550",
-   "published_at": "2026-11-27T00:00:00+02:00",
-   "closing_at": "2026-12-11T11:00:00+02:00",
-   "briefing_session": true,
-   "briefing_compulsory": true,
-   "briefing_at": "2026-12-04T10:00:00+02:00",
-   "briefing_venue": "Vaalharts Research station",
-   "contact_person": "Mr Xola robiyana",
-   "contact_email": "xolarobiyana@gmail.com",
-   "contact_phone": "082-560-8779",
-   "e_submission": false,
-   "documents": [
-    {
-     "name": "NC-DALC-2094.pdf",
-     "url": "https://www.etenders.gov.za/home/Download?blobName=1bd1cb57-ea92-4a92-ba99-7281f8f51769.pdf&downloadedFileName=NC-DALC-2094.pdf"
-    }
-   ],
-   "url": "https://www.etenders.gov.za/Home/opportunities?id=1",
-   "cidb_required": [],
-   "score": 10,
-   "band": "Low",
-   "services_matched": [
-    "reservoir construction / upgrade"
-   ],
-   "reasons": [
-    "Related work: reservoir construction / upgrade",
-    "Category: Construction",
-    "No CIDB grading mentioned in the advert",
-    "Compulsory briefing was on 04 Dec 10:00: missed"
-   ],
-   "flags": [
-    "briefing_missed"
-   ],
-   "excluded": false,
-   "first_seen_at": "2026-11-27T16:08:44+02:00",
-   "notified_at": null
-  },
-  {
-   "uid": "etenders:180322",
-   "source": "etenders_portal",
-   "source_id": "180322",
-   "tender_no": "MLM/2026-27/LED/001",
-   "title": "APPOINTMENT OF A SERVICE PROVIDER FOR SUPPLY FOR THE RENOVATIONS OF THE BAB BUILDING AND PROVISION OF A STANDBY WATER TANK IN MAKHANDA FOR MAKANA LOCAL MUNICIPALITY",
-   "entity": "Makana Local Municipality",
-   "province": "Eastern Cape",
-   "category": "Services: Building",
-   "tender_type": "Request for Bid(Open-Tender)",
-   "conditions": "An electronic copy of the completed tender document with returnable documents MUST be submitted with tender submission saved in a flash drive. Failure to submit AN ORIGINAL HARD COPY AND A COPY ON USB will deem the bid non-responsive",
-   "delivery_location": "92 HIGH STREET-MAKHANDA-MAKHANDA-6139",
-   "published_at": "2026-11-27T00:00:00+02:00",
-   "closing_at": "2026-12-11T12:00:00+02:00",
-   "briefing_session": true,
-   "briefing_compulsory": true,
-   "briefing_at": "2026-12-03T11:00:00+02:00",
-   "briefing_venue": "CITY HALL",
-   "contact_person": "MR. X. KLAAS",
-   "contact_email": "xklaas@makana.gov.za",
-   "contact_phone": "046-603-6222",
-   "e_submission": false,
-   "documents": [
-    {
-     "name": "TEAR SHEET - 27 NOV 2026.pdf",
-     "url": "https://www.etenders.gov.za/home/Download?blobName=928f2689-5c4c-4859-ba82-40ed038503b4.pdf&downloadedFileName=TEAR%20SHEET%20-%2027%20NOV%202026.pdf"
-    }
-   ],
-   "url": "https://www.etenders.gov.za/Home/opportunities?id=1",
-   "cidb_required": [],
-   "score": 10,
-   "band": "Low",
-   "services_matched": [
-    "water storage tanks"
-   ],
-   "reasons": [
-    "Related work: water storage tanks",
-    "Category: Services: Building",
-    "No CIDB grading mentioned in the advert",
-    "Compulsory briefing was on 03 Dec 11:00: missed"
-   ],
-   "flags": [
-    "briefing_missed"
-   ],
-   "excluded": false,
-   "first_seen_at": "2026-11-27T16:08:44+02:00",
-   "notified_at": null
-  },
-  {
    "uid": "etenders:180374",
    "source": "etenders_portal",
    "source_id": "180374",
@@ -2524,113 +2224,6 @@
    "notified_at": null
   },
   {
-   "uid": "etenders:176435",
-   "source": "etenders_portal",
-   "source_id": "176435",
-   "tender_no": "SO/098/10/2026",
-   "title": "Appointment of five (5) civil works contractors on a panel basis at SANSA sites Nationwide for a period of five (5) years",
-   "entity": "South African National Space Agency",
-   "province": "National",
-   "category": "Services: Civil",
-   "tender_type": "Request for Bid(Open-Tender)",
-   "conditions": "For tender annexures, download them on SANSA website under procurement, tender (www.sansa.org.za)",
-   "delivery_location": "Farm No 502 JQ, Hartebeesthoek, Krugersdorp District-Hartebeeshoek -Mogale City-",
-   "published_at": "2026-10-30T00:00:00+02:00",
-   "closing_at": "2026-12-09T11:00:00+02:00",
-   "briefing_session": true,
-   "briefing_compulsory": true,
-   "briefing_at": "2026-11-17T10:00:00+02:00",
-   "briefing_venue": "SANSA Space Operations Office, Farm JQ 502 Haartebeesthoek, Mogale city, West Rand District, South A",
-   "contact_person": "SCM Department",
-   "contact_email": "spaceops-scm@sansa.org.za",
-   "contact_phone": "012-334-5000",
-   "e_submission": true,
-   "documents": [
-    {
-     "name": "J238-02-14-01.pdf",
-     "url": "https://www.etenders.gov.za/home/Download?blobName=b9f7f11a-7a00-41b2-8151-0d783a6fc80d.pdf&downloadedFileName=J238-02-14-01.pdf"
-    },
-    {
-     "name": "BOQ-2014-10-10 - Scenario B Matjiesfontein (WC).xls",
-     "url": "https://www.etenders.gov.za/home/Download?blobName=4af61434-c3dc-4af6-8a8d-14423163a636.xls&downloadedFileName=BOQ-2014-10-10%20-%20Scenario%20B%20Matjiesfontein%20%28WC%29.xls"
-    },
-    {
-     "name": "BOQ-2014-10-10 - Scenario A Hartebeesthoek (GP).xls",
-     "url": "https://www.etenders.gov.za/home/Download?blobName=1d0b658c-e020-4c2c-b66d-1c291e281233.xls&downloadedFileName=BOQ-2014-10-10%20-%20Scenario%20A%20Hartebeesthoek%20%28GP%29.xls"
-    },
-    {
-     "name": "J238-02-22-02-001.pdf",
-     "url": "https://www.etenders.gov.za/home/Download?blobName=439de072-b975-4520-a2ef-26260e02cff3.pdf&downloadedFileName=J238-02-22-02-001.pdf"
-    },
-    {
-     "name": "J238-02-22-03.pdf",
-     "url": "https://www.etenders.gov.za/home/Download?blobName=a99fe6c1-38ba-4493-a9fc-3d9974814246.pdf&downloadedFileName=J238-02-22-03.pdf"
-    },
-    {
-     "name": "J238-02-22-02.pdf",
-     "url": "https://www.etenders.gov.za/home/Download?blobName=47ea80e3-a4ee-4189-beba-8956b83e3c2b.pdf&downloadedFileName=J238-02-22-02.pdf"
-    },
-    {
-     "name": "J238-02-22-01.pdf",
-     "url": "https://www.etenders.gov.za/home/Download?blobName=01503a03-b24f-49ab-9620-a608b9757c72.pdf&downloadedFileName=J238-02-22-01.pdf"
-    },
-    {
-     "name": "J238-02-10-01.pdf",
-     "url": "https://www.etenders.gov.za/home/Download?blobName=699535ad-c75d-4d9c-9363-b1c3ce000b83.pdf&downloadedFileName=J238-02-10-01.pdf"
-    },
-    {
-     "name": "J238-02-10-02.pdf",
-     "url": "https://www.etenders.gov.za/home/Download?blobName=bce06011-d19e-45b6-ac28-b24842781da3.pdf&downloadedFileName=J238-02-10-02.pdf"
-    },
-    {
-     "name": "J238-02-14-02.pdf",
-     "url": "https://www.etenders.gov.za/home/Download?blobName=4440770b-6249-4bab-b872-d1fbb33b544f.pdf&downloadedFileName=J238-02-14-02.pdf"
-    },
-    {
-     "name": "J238-02-22-01-008.pdf",
-     "url": "https://www.etenders.gov.za/home/Download?blobName=d89e0776-aacf-4917-926c-d3c33a727575.pdf&downloadedFileName=J238-02-22-01-008.pdf"
-    },
-    {
-     "name": "J238-02-22-01-003.pdf",
-     "url": "https://www.etenders.gov.za/home/Download?blobName=5c253665-e849-431c-9281-e56c418ec0fb.pdf&downloadedFileName=J238-02-22-01-003.pdf"
-    },
-    {
-     "name": "SCM-F-10-Bid Document - Civil Works Contractors.pdf",
-     "url": "https://www.etenders.gov.za/home/Download?blobName=a96f33cd-11d4-4ae2-ae0f-ed2a789acd40.pdf&downloadedFileName=SCM-F-10-Bid%20Document%20-%20Civil%20Works%20Contractors.pdf"
-    },
-    {
-     "name": "Drawing Register.pdf",
-     "url": "https://www.etenders.gov.za/home/Download?blobName=06964023-81d8-4bcd-ae16-efdcdaed9edf.pdf&downloadedFileName=Drawing%20Register.pdf"
-    },
-    {
-     "name": "J238-02-22-01-001.pdf",
-     "url": "https://www.etenders.gov.za/home/Download?blobName=81f61cea-3e40-41aa-ac32-f70107dac837.pdf&downloadedFileName=J238-02-22-01-001.pdf"
-    }
-   ],
-   "url": "https://www.etenders.gov.za/Home/opportunities?id=1",
-   "cidb_required": [],
-   "score": 8,
-   "band": "Low",
-   "services_matched": [
-    "civil works"
-   ],
-   "reasons": [
-    "Related work: civil works",
-    "Category: Services: Civil",
-    "National tender (site may be anywhere)",
-    "No CIDB grading mentioned in the advert",
-    "Compulsory briefing was on 17 Nov 10:00: missed",
-    "Closes 09 Dec 11:00"
-   ],
-   "flags": [
-    "briefing_missed",
-    "closing_soon"
-   ],
-   "excluded": false,
-   "first_seen_at": "2026-11-25T09:56:53+02:00",
-   "notified_at": null
-  },
-  {
    "uid": "etenders:177819",
    "source": "etenders_portal",
    "source_id": "177819",
@@ -2679,57 +2272,6 @@
    ],
    "excluded": false,
    "first_seen_at": "2026-11-25T09:56:53+02:00",
-   "notified_at": null
-  },
-  {
-   "uid": "etenders:180253",
-   "source": "etenders_portal",
-   "source_id": "180253",
-   "tender_no": "RFQ 422",
-   "title": "DRILLING OF BOREHOLE, SUPPLY, INSTALLATION OF WATER TANKS AND PRESSURE PUMP AT TAUNG REGISTERING AUTHORITY/TRAFFIC STATION",
-   "entity": "North West - Department of Community Safety and Transport Management",
-   "province": "North West",
-   "category": "Services: General",
-   "tender_type": "Request for Quotation",
-   "conditions": "PLEASE REFER TO THE REQUEST FOR QUOTATION FORM 9RFQ)",
-   "delivery_location": "TAUNG REGISTERING AUTHORITY-TAUNG-TAUNG-8584",
-   "published_at": "2026-11-27T00:00:00+02:00",
-   "closing_at": "2026-12-09T11:00:00+02:00",
-   "briefing_session": true,
-   "briefing_compulsory": true,
-   "briefing_at": "2026-12-04T09:30:00+02:00",
-   "briefing_venue": "TAUNG REGISTERING AUTHORITY",
-   "contact_person": "MODISE MOKOTO",
-   "contact_email": "mimokoto@nwpg.gov.za",
-   "contact_phone": "018-200-8071",
-   "e_submission": false,
-   "documents": [
-    {
-     "name": "DRILLING OF BOREHOLE, SUPPLY, INSTALLATION OF WATER TANKS AND PRESSURE PUMP AT TAUNG REGISTERING AUTHORITY.pdf",
-     "url": "https://www.etenders.gov.za/home/Download?blobName=567a4647-5354-4a61-84fd-c9f386ca9fc0.pdf&downloadedFileName=DRILLING%20OF%20BOREHOLE%2C%20SUPPLY%2C%20INSTALLATION%20OF%20WATER%20TANKS%20AND%20PRESSURE%20PUMP%20AT%20TAUNG%20REGISTERING%20AUTHORITY.pdf"
-    }
-   ],
-   "url": "https://www.etenders.gov.za/Home/opportunities?id=1",
-   "cidb_required": [],
-   "score": 0,
-   "band": "Low",
-   "services_matched": [
-    "water storage tanks"
-   ],
-   "reasons": [
-    "Related work: water storage tanks",
-    "Mainly another trade (electrical / plumbing / mechanical...)",
-    "No CIDB grading mentioned in the advert",
-    "Request for Quotation (+5)",
-    "Compulsory briefing was on 04 Dec 09:30: missed",
-    "Closes 09 Dec 11:00"
-   ],
-   "flags": [
-    "briefing_missed",
-    "closing_soon"
-   ],
-   "excluded": false,
-   "first_seen_at": "2026-11-27T16:08:44+02:00",
    "notified_at": null
   },
   {
@@ -2784,6 +2326,106 @@
    "notified_at": null
   },
   {
+   "uid": "etenders:180215",
+   "source": "etenders_portal",
+   "source_id": "180215",
+   "tender_no": "NC/DALC/2094",
+   "title": "Completion of Outstanding Concrete Overnight Reservoir Construction Work at Majeng farm",
+   "entity": "Northern Cape - Agriculture and Land Reform",
+   "province": "Northern Cape",
+   "category": "Construction",
+   "tender_type": "Request for Bid(Open-Tender)",
+   "conditions": null,
+   "delivery_location": "Vaalharts Research station-Vaalharts Research station-Jan Kempdrop-8550",
+   "published_at": "2026-11-27T00:00:00+02:00",
+   "closing_at": "2026-12-11T11:00:00+02:00",
+   "briefing_session": true,
+   "briefing_compulsory": true,
+   "briefing_at": "2026-12-04T10:00:00+02:00",
+   "briefing_venue": "Vaalharts Research station",
+   "contact_person": "Mr Xola robiyana",
+   "contact_email": "xolarobiyana@gmail.com",
+   "contact_phone": "082-560-8779",
+   "e_submission": false,
+   "documents": [
+    {
+     "name": "NC-DALC-2094.pdf",
+     "url": "https://www.etenders.gov.za/home/Download?blobName=1bd1cb57-ea92-4a92-ba99-7281f8f51769.pdf&downloadedFileName=NC-DALC-2094.pdf"
+    }
+   ],
+   "url": "https://www.etenders.gov.za/Home/opportunities?id=1",
+   "cidb_required": [],
+   "score": 0,
+   "band": "Low",
+   "services_matched": [
+    "reservoir construction / upgrade"
+   ],
+   "reasons": [
+    "Related work: reservoir construction / upgrade",
+    "Category: Construction",
+    "No CIDB grading mentioned in the advert",
+    "Compulsory briefing was on 04 Dec 10:00: missed",
+    "Closes 11 Dec 11:00"
+   ],
+   "flags": [
+    "briefing_missed",
+    "closing_soon"
+   ],
+   "excluded": false,
+   "first_seen_at": "2026-11-27T16:08:44+02:00",
+   "notified_at": null
+  },
+  {
+   "uid": "etenders:180322",
+   "source": "etenders_portal",
+   "source_id": "180322",
+   "tender_no": "MLM/2026-27/LED/001",
+   "title": "APPOINTMENT OF A SERVICE PROVIDER FOR SUPPLY FOR THE RENOVATIONS OF THE BAB BUILDING AND PROVISION OF A STANDBY WATER TANK IN MAKHANDA FOR MAKANA LOCAL MUNICIPALITY",
+   "entity": "Makana Local Municipality",
+   "province": "Eastern Cape",
+   "category": "Services: Building",
+   "tender_type": "Request for Bid(Open-Tender)",
+   "conditions": "An electronic copy of the completed tender document with returnable documents MUST be submitted with tender submission saved in a flash drive. Failure to submit AN ORIGINAL HARD COPY AND A COPY ON USB will deem the bid non-responsive",
+   "delivery_location": "92 HIGH STREET-MAKHANDA-MAKHANDA-6139",
+   "published_at": "2026-11-27T00:00:00+02:00",
+   "closing_at": "2026-12-11T12:00:00+02:00",
+   "briefing_session": true,
+   "briefing_compulsory": true,
+   "briefing_at": "2026-12-03T11:00:00+02:00",
+   "briefing_venue": "CITY HALL",
+   "contact_person": "MR. X. KLAAS",
+   "contact_email": "xklaas@makana.gov.za",
+   "contact_phone": "046-603-6222",
+   "e_submission": false,
+   "documents": [
+    {
+     "name": "TEAR SHEET - 27 NOV 2026.pdf",
+     "url": "https://www.etenders.gov.za/home/Download?blobName=928f2689-5c4c-4859-ba82-40ed038503b4.pdf&downloadedFileName=TEAR%20SHEET%20-%2027%20NOV%202026.pdf"
+    }
+   ],
+   "url": "https://www.etenders.gov.za/Home/opportunities?id=1",
+   "cidb_required": [],
+   "score": 0,
+   "band": "Low",
+   "services_matched": [
+    "water storage tanks"
+   ],
+   "reasons": [
+    "Related work: water storage tanks",
+    "Category: Services: Building",
+    "No CIDB grading mentioned in the advert",
+    "Compulsory briefing was on 03 Dec 11:00: missed",
+    "Closes 11 Dec 12:00"
+   ],
+   "flags": [
+    "briefing_missed",
+    "closing_soon"
+   ],
+   "excluded": false,
+   "first_seen_at": "2026-11-27T16:08:44+02:00",
+   "notified_at": null
+  },
+  {
    "uid": "etenders:175528",
    "source": "etenders_portal",
    "source_id": "175528",
@@ -2828,11 +2470,13 @@
     "Related work: reservoir construction / upgrade",
     "Category: Civil engineering",
     "Needs CIDB 8CE: possible subcontract / JV lead",
-    "Compulsory briefing was on 03 Nov 10:00: missed"
+    "Compulsory briefing was on 03 Nov 10:00: missed",
+    "Closes 11 Dec 12:00"
    ],
    "flags": [
     "cidb_required",
-    "briefing_missed"
+    "briefing_missed",
+    "closing_soon"
    ],
    "excluded": false,
    "first_seen_at": "2026-11-25T09:56:53+02:00",
@@ -2996,6 +2640,56 @@
    "notified_at": null
   },
   {
+   "uid": "etenders:179521",
+   "source": "etenders_portal",
+   "source_id": "179521",
+   "tender_no": "ATNS/RFP04/11/2026/27-ATA-BUILDING MAINTENANCE",
+   "title": "Appointment of a suitably qualified and experienced service provider to provide plumbing and general building maintenance services at the Aviation Training Academy (ATA) for a period of five (5) years on an as and-when required basis",
+   "entity": "Air Traffic and Navigation Services Company Limited",
+   "province": "National",
+   "category": "Services: Building",
+   "tender_type": "Request for Proposal",
+   "conditions": null,
+   "delivery_location": "Bonaero Drive-Bonaero Park - ATA-Kempton Park-1627",
+   "published_at": "2026-11-23T00:00:00+02:00",
+   "closing_at": "2027-01-27T14:00:00+02:00",
+   "briefing_session": true,
+   "briefing_compulsory": true,
+   "briefing_at": "2026-11-30T11:00:00+02:00",
+   "briefing_venue": "ATNS Aviation Training Academy (ATA) 14 Bonaero Drive Bonaero Park Kempton Park Gauteng",
+   "contact_person": "Bright Blessie",
+   "contact_email": "BrightB@atns.co.za",
+   "contact_phone": "011-607-1000",
+   "e_submission": true,
+   "documents": [
+    {
+     "name": "Volume 1A - Building Maintenance ATA.pdf",
+     "url": "https://www.etenders.gov.za/home/Download?blobName=9a52157c-0e53-4bc7-936b-0487529adaa5.pdf&downloadedFileName=Volume%201A%20-%20Building%20Maintenance%20ATA.pdf"
+    }
+   ],
+   "url": "https://www.etenders.gov.za/Home/opportunities?id=1",
+   "cidb_required": [],
+   "score": 0,
+   "band": "Low",
+   "services_matched": [
+    "building maintenance / repairs"
+   ],
+   "reasons": [
+    "Related work: building maintenance / repairs",
+    "Mainly another trade (electrical / plumbing / mechanical...)",
+    "Category: Services: Building",
+    "National tender (site may be anywhere)",
+    "No CIDB grading mentioned in the advert",
+    "Compulsory briefing was on 30 Nov 11:00: missed"
+   ],
+   "flags": [
+    "briefing_missed"
+   ],
+   "excluded": false,
+   "first_seen_at": "2026-11-25T09:56:53+02:00",
+   "notified_at": null
+  },
+  {
    "uid": "etenders:176456",
    "source": "etenders_portal",
    "source_id": "176456",
@@ -3008,7 +2702,7 @@
    "conditions": null,
    "delivery_location": "Lilian Ngoyi Street-Pretoria-Tshwane-0002",
    "published_at": "2026-10-30T00:00:00+02:00",
-   "closing_at": "2027-01-14T11:00:00+02:00",
+   "closing_at": "2027-02-11T11:00:00+02:00",
    "briefing_session": true,
    "briefing_compulsory": true,
    "briefing_at": "2026-11-26T10:00:00+02:00",
@@ -3018,6 +2712,10 @@
    "contact_phone": "066-124-2781",
    "e_submission": false,
    "documents": [
+    {
+     "name": "DWS07-1026 WTE Erratum no 1.pdf",
+     "url": "https://www.etenders.gov.za/home/Download?blobName=f7ba3aef-9c2b-4fe4-a135-a0dc51797811.pdf&downloadedFileName=DWS07-1026%20WTE%20Erratum%20no%201.pdf"
+    },
     {
      "name": "DWS07-1026 WTE Advert.pdf",
      "url": "https://www.etenders.gov.za/home/Download?blobName=b1d9f728-9e6a-4305-aec3-c47839cd8842.pdf&downloadedFileName=DWS07-1026%20WTE%20Advert.pdf"
@@ -3064,7 +2762,7 @@
    "conditions": "It is estimated that tenderers must have the CIDB contractor grading of 9 CE. Tenderer must have demonstrable experience in associated civil maintenance.",
    "delivery_location": "157 Francis Baard Street-Pretoria Central-Pretoria-0001",
    "published_at": "2026-10-30T00:00:00+02:00",
-   "closing_at": "2027-01-14T11:00:00+02:00",
+   "closing_at": "2027-02-11T11:00:00+02:00",
    "briefing_session": true,
    "briefing_compulsory": true,
    "briefing_at": "2026-11-17T10:00:00+02:00",
@@ -3081,6 +2779,10 @@
     {
      "name": "Bid Document for DWS09-0926WTE.pdf",
      "url": "https://www.etenders.gov.za/home/Download?blobName=35295b23-5ea7-4a86-a919-f71a022c3790.pdf&downloadedFileName=Bid%20Document%20for%20DWS09-0926WTE.pdf"
+    },
+    {
+     "name": "Addendum no.1 for bid DWS09-0926WTE Eastern Operations.pdf",
+     "url": "https://www.etenders.gov.za/home/Download?blobName=8bb86abc-5da0-4399-ab85-fc922603c92d.pdf&downloadedFileName=Addendum%20no.1%20for%20bid%20DWS09-0926WTE%20Eastern%20Operations.pdf"
     }
    ],
    "url": "https://www.etenders.gov.za/Home/opportunities?id=1",
@@ -3120,7 +2822,7 @@
    "conditions": "It is estimated that tenderers must have the CIDB contractor grading of 9 CE. Tenderer must have demonstrable experience in associated civil maintenance",
    "delivery_location": "157 Francis Baard Street-Pretoria Central-Pretoria-0001",
    "published_at": "2026-10-30T00:00:00+02:00",
-   "closing_at": "2027-01-14T11:00:00+02:00",
+   "closing_at": "2027-02-11T11:00:00+02:00",
    "briefing_session": true,
    "briefing_compulsory": true,
    "briefing_at": "2026-11-19T10:00:00+02:00",
@@ -3130,6 +2832,10 @@
    "contact_phone": "012-336-8151",
    "e_submission": false,
    "documents": [
+    {
+     "name": "Addendum no.1 for bid DWS10-0926WTE Southern Operations.pdf",
+     "url": "https://www.etenders.gov.za/home/Download?blobName=a378fdcf-92d1-4a40-8983-2dd8aeb4a295.pdf&downloadedFileName=Addendum%20no.1%20for%20bid%20DWS10-0926WTE%20Southern%20Operations.pdf"
+    },
     {
      "name": "Advert for bid DWS10-0926WTE.pdf",
      "url": "https://www.etenders.gov.za/home/Download?blobName=2115aee2-0982-4b67-ab76-42aa987e6e3a.pdf&downloadedFileName=Advert%20for%20bid%20DWS10-0926WTE.pdf"
@@ -3157,56 +2863,6 @@
    ],
    "flags": [
     "cidb_required",
-    "briefing_missed"
-   ],
-   "excluded": false,
-   "first_seen_at": "2026-11-25T09:56:53+02:00",
-   "notified_at": null
-  },
-  {
-   "uid": "etenders:179521",
-   "source": "etenders_portal",
-   "source_id": "179521",
-   "tender_no": "ATNS/RFP04/11/2026/27-ATA-BUILDING MAINTENANCE",
-   "title": "Appointment of a suitably qualified and experienced service provider to provide plumbing and general building maintenance services at the Aviation Training Academy (ATA) for a period of five (5) years on an as and-when required basis",
-   "entity": "Air Traffic and Navigation Services Company Limited",
-   "province": "National",
-   "category": "Services: Building",
-   "tender_type": "Request for Proposal",
-   "conditions": null,
-   "delivery_location": "Bonaero Drive-Bonaero Park - ATA-Kempton Park-1627",
-   "published_at": "2026-11-23T00:00:00+02:00",
-   "closing_at": "2027-01-27T14:00:00+02:00",
-   "briefing_session": true,
-   "briefing_compulsory": true,
-   "briefing_at": "2026-11-30T11:00:00+02:00",
-   "briefing_venue": "ATNS Aviation Training Academy (ATA) 14 Bonaero Drive Bonaero Park Kempton Park Gauteng",
-   "contact_person": "Bright Blessie",
-   "contact_email": "BrightB@atns.co.za",
-   "contact_phone": "011-607-1000",
-   "e_submission": true,
-   "documents": [
-    {
-     "name": "Volume 1A - Building Maintenance ATA.pdf",
-     "url": "https://www.etenders.gov.za/home/Download?blobName=9a52157c-0e53-4bc7-936b-0487529adaa5.pdf&downloadedFileName=Volume%201A%20-%20Building%20Maintenance%20ATA.pdf"
-    }
-   ],
-   "url": "https://www.etenders.gov.za/Home/opportunities?id=1",
-   "cidb_required": [],
-   "score": 0,
-   "band": "Low",
-   "services_matched": [
-    "building maintenance / repairs"
-   ],
-   "reasons": [
-    "Related work: building maintenance / repairs",
-    "Mainly another trade (electrical / plumbing / mechanical...)",
-    "Category: Services: Building",
-    "National tender (site may be anywhere)",
-    "No CIDB grading mentioned in the advert",
-    "Compulsory briefing was on 30 Nov 11:00: missed"
-   ],
-   "flags": [
     "briefing_missed"
    ],
    "excluded": false,
