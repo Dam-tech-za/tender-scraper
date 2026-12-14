@@ -1,12 +1,12 @@
 {
  "meta": {
-  "generated_at": "2026-12-10T03:23:49+02:00",
-  "open_tenders_scanned": 1937,
+  "generated_at": "2026-12-14T23:23:42+02:00",
+  "open_tenders_scanned": 1619,
   "sources": {
    "etenders_portal": {
     "ok": true,
-    "count": 1940,
-    "seconds": 7.2
+    "count": 1620,
+    "seconds": 7.1
    }
   },
   "company": "Damtech",
@@ -16,6 +16,57 @@
   ]
  },
  "tenders": [
+  {
+   "uid": "etenders:182037",
+   "source": "etenders_portal",
+   "source_id": "182037",
+   "tender_no": "SCMU 06 - 2026 2027",
+   "title": "APPOINTMENT OF A CONTRACTOR FOR ROOF REPAIRS, WATERPROOFING, ELECTRICAL, PLUMBING AND ASSOCIATED BUILDING REFURBISHMENT WORKS AT THE ECRDA OFFICE",
+   "entity": "Eastern Cape Rural Development Agency",
+   "province": "Eastern Cape",
+   "category": "Services: Building",
+   "tender_type": "Request for Bid(Open-Tender)",
+   "conditions": "Refer to bid document, page 18 and 19",
+   "delivery_location": "52 Sprigg Street -Mthatha-Mthatha-5099",
+   "published_at": "2026-12-11T00:00:00+02:00",
+   "closing_at": "2027-02-05T11:00:00+02:00",
+   "briefing_session": true,
+   "briefing_compulsory": true,
+   "briefing_at": "2027-01-22T11:00:00+02:00",
+   "briefing_venue": "52 Sprigg Street Mthatha",
+   "contact_person": "Aviwe Langa",
+   "contact_email": "langaa@ecrda.co.za",
+   "contact_phone": "043-703-6300",
+   "e_submission": false,
+   "documents": [
+    {
+     "name": "SCMU 06 - 2026 2027 MTHATHA RENOVATIONS.pdf",
+     "url": "https://www.etenders.gov.za/home/Download?blobName=80f0d5ef-b6c2-407c-bb62-606d6c544ebb.pdf&downloadedFileName=SCMU%2006%20-%202026%202027%20MTHATHA%20RENOVATIONS.pdf"
+    }
+   ],
+   "url": "https://www.etenders.gov.za/Home/opportunities?id=1",
+   "cidb_required": [],
+   "score": 85,
+   "band": "Hot",
+   "services_matched": [
+    "waterproofing",
+    "roof leaks / sealing",
+    "roof repair / maintenance",
+    "building maintenance / repairs"
+   ],
+   "reasons": [
+    "Core service: waterproofing, roof leaks / sealing",
+    "Category: Services: Building",
+    "No CIDB grading mentioned in the advert",
+    "Compulsory briefing on 22 Jan 11:00"
+   ],
+   "flags": [
+    "briefing_compulsory"
+   ],
+   "excluded": false,
+   "first_seen_at": "2026-12-14T23:23:42+02:00",
+   "notified_at": null
+  },
   {
    "uid": "etenders:181899",
    "source": "etenders_portal",
@@ -178,6 +229,151 @@
    "notified_at": null
   },
   {
+   "uid": "etenders:181960",
+   "source": "etenders_portal",
+   "source_id": "181960",
+   "tender_no": "RFQ 0038-26",
+   "title": "PANELS OF SERVICE PROVIDERS FOR SAAT FACILITIES MAINTENANCE",
+   "entity": "Air Chefs SOC Ltd",
+   "province": "Gauteng",
+   "category": "Other service activities",
+   "tender_type": "Request for Quotation",
+   "conditions": null,
+   "delivery_location": "8 JONES ROAD, OR TAMBO INTERNATIONAL-KEMPTON PARK-Ekurhuleni-1619",
+   "published_at": "2026-12-10T00:00:00+02:00",
+   "closing_at": "2027-01-19T16:00:00+02:00",
+   "briefing_session": false,
+   "briefing_compulsory": false,
+   "briefing_at": null,
+   "briefing_venue": null,
+   "contact_person": "MMAPITSO KHOETHA",
+   "contact_email": "MmapitsoKhoetha@flysaa.co.za",
+   "contact_phone": "063-296-4087",
+   "e_submission": false,
+   "documents": [
+    {
+     "name": "Bid Request Form - Panel of Service Providers for Facilities Management.pdf",
+     "url": "https://www.etenders.gov.za/home/Download?blobName=d5fc9000-5299-4ed0-8691-0f6588c37c84.pdf&downloadedFileName=Bid%20Request%20Form%20-%20Panel%20of%20Service%20Providers%20for%20Facilities%20Management.pdf"
+    },
+    {
+     "name": "RFQ_SAAT_ SP0038-26_Facilities Management 1.pdf",
+     "url": "https://www.etenders.gov.za/home/Download?blobName=71be5e9a-28ea-406b-8d98-2ed2aac8b860.pdf&downloadedFileName=RFQ_SAAT_%20SP0038-26_Facilities%20Management%201.pdf"
+    },
+    {
+     "name": "Annexure A - SAAT_FM_Panel_Evaluation_Criteria.xlsx",
+     "url": "https://www.etenders.gov.za/home/Download?blobName=5774068d-a3b9-43b6-8b68-de4ee6275187.xlsx&downloadedFileName=Annexure%20A%20-%20SAAT_FM_Panel_Evaluation_Criteria.xlsx"
+    }
+   ],
+   "url": "https://www.etenders.gov.za/Home/opportunities?id=1",
+   "cidb_required": [],
+   "score": 60,
+   "band": "Strong",
+   "services_matched": [
+    "building maintenance / repairs"
+   ],
+   "reasons": [
+    "Related work: building maintenance / repairs",
+    "Preferred province: Gauteng",
+    "No CIDB grading mentioned in the advert",
+    "Request for Quotation (+5)"
+   ],
+   "flags": [],
+   "excluded": false,
+   "first_seen_at": "2026-12-14T23:23:42+02:00",
+   "notified_at": null
+  },
+  {
+   "uid": "etenders:182171",
+   "source": "etenders_portal",
+   "source_id": "182171",
+   "tender_no": "RFQ69/12/2026",
+   "title": "REPAIRS AND MAINTENANCE OF MUNICIPAL OFFICES",
+   "entity": "Enoch Mgijima Local Municipality",
+   "province": "Eastern Cape",
+   "category": "Services: Building",
+   "tender_type": "Request for Quotation",
+   "conditions": null,
+   "delivery_location": "08 OWEN STREET-KOMANI-KOMANI-5320",
+   "published_at": "2026-12-11T00:00:00+02:00",
+   "closing_at": "2026-12-18T12:00:00+02:00",
+   "briefing_session": false,
+   "briefing_compulsory": false,
+   "briefing_at": null,
+   "briefing_venue": null,
+   "contact_person": "Mr Z Rafu",
+   "contact_email": "zrafu@enochmgijima.gov.za",
+   "contact_phone": "045-807-2606",
+   "e_submission": false,
+   "documents": [
+    {
+     "name": "REPAIRS AND MAINTENENCE MM OFFICES.pdf",
+     "url": "https://www.etenders.gov.za/home/Download?blobName=b86a9bf9-c063-44f8-9b42-23be9fa974b9.pdf&downloadedFileName=REPAIRS%20AND%20MAINTENENCE%20MM%20OFFICES.pdf"
+    }
+   ],
+   "url": "https://www.etenders.gov.za/Home/opportunities?id=1",
+   "cidb_required": [],
+   "score": 55,
+   "band": "Possible",
+   "services_matched": [
+    "building maintenance / repairs"
+   ],
+   "reasons": [
+    "Related work: building maintenance / repairs",
+    "Category: Services: Building",
+    "No CIDB grading mentioned in the advert",
+    "Request for Quotation (+5)"
+   ],
+   "flags": [],
+   "excluded": false,
+   "first_seen_at": "2026-12-14T23:23:42+02:00",
+   "notified_at": null
+  },
+  {
+   "uid": "etenders:182000",
+   "source": "etenders_portal",
+   "source_id": "182000",
+   "tender_no": "E1096DXEALR-Letter to Extend Validity Period",
+   "title": "Letter to Extend Validity Period of Tender - E1096DXEALR- Provision for civil work on MV/LV underground cables within Eskom Distribution Gauteng Cluster for a period of 5 years on an “as and when” required basis",
+   "entity": "ESKOM",
+   "province": "Gauteng",
+   "category": "Services: General",
+   "tender_type": "Request for Bid(Open-Tender)",
+   "conditions": null,
+   "delivery_location": "12 Dale Street-Johannesburg-Midrand-",
+   "published_at": "2026-12-10T00:00:00+02:00",
+   "closing_at": "2026-12-28T16:00:00+02:00",
+   "briefing_session": false,
+   "briefing_compulsory": false,
+   "briefing_at": null,
+   "briefing_venue": null,
+   "contact_person": "TLOU PHILLIPINE MASHILO",
+   "contact_email": "mabitsph@eskom.co.za",
+   "contact_phone": "011-417-9162",
+   "e_submission": false,
+   "documents": [
+    {
+     "name": "Letter to Extend validity period of Tender E1096DXEALR.pdf",
+     "url": "https://www.etenders.gov.za/home/Download?blobName=b6d997bd-c48e-4b9f-b959-ed7e927424b0.pdf&downloadedFileName=Letter%20to%20Extend%20validity%20period%20of%20Tender%20E1096DXEALR.pdf"
+    }
+   ],
+   "url": "https://www.etenders.gov.za/Home/opportunities?id=1",
+   "cidb_required": [],
+   "score": 55,
+   "band": "Possible",
+   "services_matched": [
+    "civil works"
+   ],
+   "reasons": [
+    "Related work: civil works",
+    "Preferred province: Gauteng",
+    "No CIDB grading mentioned in the advert"
+   ],
+   "flags": [],
+   "excluded": false,
+   "first_seen_at": "2026-12-14T23:23:42+02:00",
+   "notified_at": null
+  },
+  {
    "uid": "etenders:180607",
    "source": "etenders_portal",
    "source_id": "180607",
@@ -322,124 +518,6 @@
    "notified_at": null
   },
   {
-   "uid": "etenders:180537",
-   "source": "etenders_portal",
-   "source_id": "180537",
-   "tender_no": "TE/2026/07/2917/8789 RFP",
-   "title": "FOR THE DESIGN, CONSTRUCT, SUPPLY, INSTALLATION, TESTING AND COMMISSIONING OF VARIOUS CIVIL WORKS UPGRADES, ON A ONCE OFF BASIS FOR A PERIOD NOT EXCEEDING SIX (06) MONTHS.",
-   "entity": "Transnet SOC Ltd",
-   "province": "KwaZulu-Natal",
-   "category": "Construction",
-   "tender_type": "Request for Bid(Open-Tender)",
-   "conditions": "Please take note of the special requirements as listed in the RFP document",
-   "delivery_location": "311 Solomon Mahlangu Drive, Rossburgh-Rossburgh-Durban-4000",
-   "published_at": "2026-11-30T00:00:00+02:00",
-   "closing_at": "2027-01-22T16:00:00+02:00",
-   "briefing_session": true,
-   "briefing_compulsory": true,
-   "briefing_at": "2026-12-10T10:00:00+02:00",
-   "briefing_venue": "311 Solomon Mahlangu Drive, Rossburgh",
-   "contact_person": "Sagie Naiker",
-   "contact_email": "Sagie.naiker@transnet.net",
-   "contact_phone": "011-012-2709",
-   "e_submission": false,
-   "documents": [
-    {
-     "name": "Event_8_2_Various_Civil_Scope Updated_28 Oct 2026.pdf",
-     "url": "https://www.etenders.gov.za/home/Download?blobName=76280e4f-af3f-4d5e-bf2f-200cc5f7da02.pdf&downloadedFileName=Event_8_2_Various_Civil_Scope%20Updated_28%20Oct%202026.pdf"
-    },
-    {
-     "name": "RFP CIVIL RESTORATIONS _NEC _26 Nov 2026.pdf",
-     "url": "https://www.etenders.gov.za/home/Download?blobName=6ac359a4-4946-4119-b9cc-51998c1d26d9.pdf&downloadedFileName=RFP%20CIVIL%20RESTORATIONS%20_NEC%20_26%20Nov%202026.pdf"
-    },
-    {
-     "name": "Event_8_2_Civil_BOQ_Rev05__finalised_11 Nov 2026.pdf",
-     "url": "https://www.etenders.gov.za/home/Download?blobName=0b4868c4-c38f-464d-8c37-c22557a5cf08.pdf&downloadedFileName=Event_8_2_Civil_BOQ_Rev05__finalised_11%20Nov%202026.pdf"
-    },
-    {
-     "name": "Technical_Evaluation_Various_Civil_Updated_RkJ4vfg_26 Nov 2026.pdf",
-     "url": "https://www.etenders.gov.za/home/Download?blobName=3164fc7f-823c-4b8f-8000-c8629861eae2.pdf&downloadedFileName=Technical_Evaluation_Various_Civil_Updated_RkJ4vfg_26%20Nov%202026.pdf"
-    },
-    {
-     "name": "PEMM_DBN_SOW_056_Event_8.2_BOQ (1)_23 Nov 2026.xlsx",
-     "url": "https://www.etenders.gov.za/home/Download?blobName=6bf7116c-db5e-44fb-a541-df50c3220c7e.xlsx&downloadedFileName=PEMM_DBN_SOW_056_Event_8.2_BOQ%20%281%29_23%20Nov%202026.xlsx"
-    }
-   ],
-   "url": "https://www.etenders.gov.za/Home/opportunities?id=1",
-   "cidb_required": [],
-   "score": 50,
-   "band": "Possible",
-   "services_matched": [
-    "civil works"
-   ],
-   "reasons": [
-    "Related work: civil works",
-    "Category: Construction",
-    "No CIDB grading mentioned in the advert",
-    "Compulsory briefing on 10 Dec 10:00"
-   ],
-   "flags": [
-    "briefing_compulsory"
-   ],
-   "excluded": false,
-   "first_seen_at": "2026-11-30T17:57:25+02:00",
-   "notified_at": null
-  },
-  {
-   "uid": "etenders:181470",
-   "source": "etenders_portal",
-   "source_id": "181470",
-   "tender_no": "ID-3299792",
-   "title": "REPAIR LEAKING ROOF (DOUBLE STORY BUILDING) AT BETHAL SAPS",
-   "entity": "Public Works",
-   "province": "Mpumalanga",
-   "category": "Services: Building",
-   "tender_type": "Request for Quotation",
-   "conditions": "ONLY BIDDERS WITH CIDB REGISTRATION 1GB OR CE OR HIGHER MAY SUBMIT QUOTATION. E-MAIL SUBMISSION WILL BE ACCEPTABLE. NO LATE QUOTATIONS WILL BE ACCEPTED",
-   "delivery_location": "30 BROWN STREET-NEDBANK BUILDING, 9TH FLOOR-NESLPRUIT CBD-1200",
-   "published_at": "2026-12-07T00:00:00+02:00",
-   "closing_at": "2026-12-10T11:00:00+02:00",
-   "briefing_session": false,
-   "briefing_compulsory": false,
-   "briefing_at": null,
-   "briefing_venue": null,
-   "contact_person": "MS A NOBELA",
-   "contact_email": "andile.nobela@dpw.gov.za",
-   "contact_phone": "013-753-6303",
-   "e_submission": false,
-   "documents": [
-    {
-     "name": "Quotation document with scope of work.pdf",
-     "url": "https://www.etenders.gov.za/home/Download?blobName=650e1a7f-6275-422b-8127-d523d7405fe8.pdf&downloadedFileName=Quotation%20document%20with%20scope%20of%20work.pdf"
-    }
-   ],
-   "url": "https://www.etenders.gov.za/Home/opportunities?id=1",
-   "cidb_required": [
-    "1GB"
-   ],
-   "score": 45,
-   "band": "Possible",
-   "services_matched": [
-    "roof leaks / sealing",
-    "roof repair / maintenance",
-    "leak repair"
-   ],
-   "reasons": [
-    "Core service: roof leaks / sealing",
-    "Category: Services: Building",
-    "Needs CIDB 1GB: possible subcontract / JV lead",
-    "Request for Quotation (+5)",
-    "Closes 10 Dec 11:00"
-   ],
-   "flags": [
-    "cidb_required",
-    "closing_soon"
-   ],
-   "excluded": false,
-   "first_seen_at": "2026-12-07T17:57:09+02:00",
-   "notified_at": null
-  },
-  {
    "uid": "etenders:181219",
    "source": "etenders_portal",
    "source_id": "181219",
@@ -553,55 +631,55 @@
    "notified_at": null
   },
   {
-   "uid": "etenders:177484",
+   "uid": "etenders:182027",
    "source": "etenders_portal",
-   "source_id": "177484",
-   "tender_no": "Bid No 24/2026",
-   "title": "BID NO. 24/2026: PANEL OF CONTRACTORS FOR AD-HOC REPAIRS AND MAINTENANCE OF MUNICIPAL BUILDING FACILITIES FOR A PERIOD OF THREE (3) YEARS",
-   "entity": "Sarah Baartman District Municipality",
-   "province": "Eastern Cape",
-   "category": "Construction of buildings",
+   "source_id": "182027",
+   "tender_no": "ZNTU 04343 W",
+   "title": "Department of Public Works and Infrastructure: WIMS No 081415 - LA Building Waterproofing of Existing Roof - Refurbishment. CIDB required is 4GB or Higher Contract period is 06 Calendar Months",
+   "entity": "Public Works",
+   "province": "KwaZulu-Natal",
+   "category": "Construction",
    "tender_type": "Request for Bid(Open-Tender)",
-   "conditions": null,
-   "delivery_location": "32 Govan Mbeki Avenue-South End-Gqeberha-6000",
-   "published_at": "2026-11-10T00:00:00+02:00",
-   "closing_at": "2026-12-11T12:00:00+02:00",
-   "briefing_session": false,
-   "briefing_compulsory": false,
-   "briefing_at": null,
-   "briefing_venue": null,
-   "contact_person": "Ms Sinovuyo Nondlazi",
-   "contact_email": "snondlazi@sbdm.co.za",
-   "contact_phone": "041-508-7335",
+   "conditions": "80/20 principle is applicable. 80 for price, 10 points for ownership by black, 10 points for enterprise within King Cetshwayo/Umkhanyakude/ Zululand District.",
+   "delivery_location": "709 Wombe Street, Unit A-Ulundi-Ulundi-3838",
+   "published_at": "2026-12-11T00:00:00+02:00",
+   "closing_at": "2027-01-26T11:00:00+02:00",
+   "briefing_session": true,
+   "briefing_compulsory": true,
+   "briefing_at": "2027-01-11T11:00:00+02:00",
+   "briefing_venue": "Legislative Assembly, LA Chamber - Ulundi",
+   "contact_person": "Ms. S. Mncwango",
+   "contact_email": "Simangele.mncwango@kznworks.gov.za",
+   "contact_phone": "071-170-3671",
    "e_submission": false,
    "documents": [
     {
-     "name": "Panel Advert.pdf",
-     "url": "https://www.etenders.gov.za/home/Download?blobName=ea626ca0-a371-4cfd-855b-336d5966546a.pdf&downloadedFileName=Panel%20Advert.pdf"
-    },
-    {
-     "name": "Repairs and Maintenance of Municipal Facilities.pdf",
-     "url": "https://www.etenders.gov.za/home/Download?blobName=fc7f58b7-760a-48d2-958e-fdc4ec7588ae.pdf&downloadedFileName=Repairs%20and%20Maintenance%20of%20Municipal%20Facilities.pdf"
+     "name": "LA waterproofing.zip",
+     "url": "https://www.etenders.gov.za/home/Download?blobName=95821689-765d-4cc9-9dc8-09feeb1c83eb.zip&downloadedFileName=LA%20waterproofing.zip"
     }
    ],
    "url": "https://www.etenders.gov.za/Home/opportunities?id=1",
-   "cidb_required": [],
-   "score": 40,
-   "band": "Low",
+   "cidb_required": [
+    "4GB"
+   ],
+   "score": 45,
+   "band": "Possible",
    "services_matched": [
-    "building maintenance / repairs"
+    "waterproofing",
+    "roof repair / maintenance"
    ],
    "reasons": [
-    "Related work: building maintenance / repairs",
-    "Category: Construction of buildings",
-    "No CIDB grading mentioned in the advert",
-    "Closes 11 Dec 12:00"
+    "Core service: waterproofing",
+    "Category: Construction",
+    "Needs CIDB 4GB: possible subcontract / JV lead",
+    "Compulsory briefing on 11 Jan 11:00"
    ],
    "flags": [
-    "closing_soon"
+    "cidb_required",
+    "briefing_compulsory"
    ],
    "excluded": false,
-   "first_seen_at": "2026-11-25T09:56:53+02:00",
+   "first_seen_at": "2026-12-14T23:23:42+02:00",
    "notified_at": null
   },
   {
@@ -921,55 +999,102 @@
    "notified_at": null
   },
   {
-   "uid": "etenders:181460",
+   "uid": "etenders:182125",
    "source": "etenders_portal",
-   "source_id": "181460",
-   "tender_no": "ID-3300299",
-   "title": "REPAIR THE BURST MAIN UNDERGROUND PIPE FROM THE STEEL TANK TO THE STATION AT NEW MBUZINI SAPS",
-   "entity": "Public Works",
-   "province": "Mpumalanga",
-   "category": "Services: Building",
+   "source_id": "182125",
+   "tender_no": "RFQ/NRF-SAASTA 159/2026/2027",
+   "title": "THE NATIONAL RESEARCH FOUNDATION| SAASTA (NRF|SAASTA) WISHES TO APPOINTMENT A SUITABLY QUALIFIED AND EXPERIENCED SERVICE PROVIDER WITH A MINIMUM CIDB GRADE 2 GB OR HIGHER FOR THE GENERAL BUILDING MAINTENANCE SERVICES FOR A PERIOD OF 24 MONTHS, ON AN AS-AND-WHEN-REQUIRED BASIS, AT THE DIDACTA BUILDING",
+   "entity": "National Research Foundation",
+   "province": "Gauteng",
+   "category": "Construction of buildings",
    "tender_type": "Request for Quotation",
-   "conditions": "ONLY BIDDERS WITH CIDB REGISTRATION 1 SO OR HIGHER CAN SUBMIT A QUOTATION. E-MAILS ARE ACCEPTABLE.",
-   "delivery_location": "30 BROWN STREET-NEDBANK BUILDING, 9TH FLOOR-NESLPRUIT CBD-1200",
-   "published_at": "2026-12-07T00:00:00+02:00",
-   "closing_at": "2026-12-10T11:00:00+02:00",
-   "briefing_session": false,
-   "briefing_compulsory": false,
-   "briefing_at": null,
-   "briefing_venue": null,
-   "contact_person": "MS A NOBELA",
-   "contact_email": "andile.nobela@dpw.gov.za",
-   "contact_phone": "013-753-6303",
+   "conditions": "All the information is attached on the RFQ document",
+   "delivery_location": "211 Nana street -Pretoria, Gauteng-Pretoria, Gauteng-0081",
+   "published_at": "2026-12-11T00:00:00+02:00",
+   "closing_at": "2027-01-22T11:00:00+02:00",
+   "briefing_session": true,
+   "briefing_compulsory": true,
+   "briefing_at": "2027-01-12T10:00:00+02:00",
+   "briefing_venue": "211 Nana Sita Street; DIDACTA Building, SAASTA",
+   "contact_person": "Yanga Nkenkana",
+   "contact_email": "Y.Nkenkana@saasta.nrf.ac.za",
+   "contact_phone": "012-392-9395",
    "e_submission": false,
    "documents": [
     {
-     "name": "Quotation document with scope of work for ID-3300299.pdf",
-     "url": "https://www.etenders.gov.za/home/Download?blobName=3be6e436-d4a6-4b0f-9f56-808e1273fe52.pdf&downloadedFileName=Quotation%20document%20with%20scope%20of%20work%20for%20ID-3300299.pdf"
+     "name": "RFQ-159-2026-2027- GENERAL BUILDING MAINTENANCE FOR 24 MONTHS.pdf",
+     "url": "https://www.etenders.gov.za/home/Download?blobName=049eed6e-e8e9-4896-b8fe-bc279b4a6360.pdf&downloadedFileName=RFQ-159-2026-2027-%20GENERAL%20BUILDING%20MAINTENANCE%20FOR%2024%20MONTHS.pdf"
     }
    ],
    "url": "https://www.etenders.gov.za/Home/opportunities?id=1",
    "cidb_required": [
-    "1SO"
+    "2GB"
    ],
    "score": 35,
    "band": "Low",
    "services_matched": [
-    "steel water tanks / reservoirs"
+    "building maintenance / repairs"
    ],
    "reasons": [
-    "Core service: steel water tanks / reservoirs",
-    "Category: Services: Building",
-    "Needs CIDB 1SO: possible subcontract / JV lead",
+    "Related work: building maintenance / repairs",
+    "Category: Construction of buildings",
+    "Preferred province: Gauteng",
+    "Needs CIDB 2GB: possible subcontract / JV lead",
     "Request for Quotation (+5)",
-    "Closes 10 Dec 11:00"
+    "Compulsory briefing on 12 Jan 10:00"
    ],
    "flags": [
     "cidb_required",
-    "closing_soon"
+    "briefing_compulsory"
    ],
    "excluded": false,
-   "first_seen_at": "2026-12-07T17:57:09+02:00",
+   "first_seen_at": "2026-12-14T23:23:42+02:00",
+   "notified_at": null
+  },
+  {
+   "uid": "etenders:181737",
+   "source": "etenders_portal",
+   "source_id": "181737",
+   "tender_no": "GRDM/16/26-27",
+   "title": "SUPPLY, DELIVERY AND FITMENT OF ONE FOUR AXLE ROLL-ON DRAWBAR TRAILER COMPLETE WITH INTERCHANGEABLE MODULAR HOOK LIFT PLATFORM SYSTEM AND 2 X 10 000 LITER ALUMINIUM WATER TANK MODULES WITH COMPATIBLE MODULARE PLATFORMS TO BE USED WITH EXISTING MERCEDES BENZ HOOK LIFT TRUCK",
+   "entity": "Garden Route District Local Municipality",
+   "province": "Western Cape",
+   "category": "Services: General",
+   "tender_type": "Request for Proposal",
+   "conditions": null,
+   "delivery_location": "54 York street-George-George-6530",
+   "published_at": "2026-12-09T00:00:00+02:00",
+   "closing_at": "2027-01-11T11:00:00+02:00",
+   "briefing_session": false,
+   "briefing_compulsory": false,
+   "briefing_at": null,
+   "briefing_venue": null,
+   "contact_person": "NORMAN OCTOBER",
+   "contact_email": "normano@gardenroute.gov.za",
+   "contact_phone": "044-803-1337",
+   "e_submission": false,
+   "documents": [
+    {
+     "name": "GRDM1626-27(1) Supply,Delivery and fitment of one four axle roll-on drawbar trailer complete with interchangeable modular hook lift platform s.pdf",
+     "url": "https://www.etenders.gov.za/home/Download?blobName=78c3b412-dc07-468f-977f-9632f872c67f.pdf&downloadedFileName=GRDM1626-27%281%29%20Supply%2CDelivery%20and%20fitment%20of%20one%20four%20axle%20roll-on%20drawbar%20trailer%20complete%20with%20interchangeable%20modular%20hook%20lift%20platform%20s.pdf"
+    }
+   ],
+   "url": "https://www.etenders.gov.za/Home/opportunities?id=1",
+   "cidb_required": [],
+   "score": 30,
+   "band": "Low",
+   "services_matched": [
+    "water storage tanks"
+   ],
+   "reasons": [
+    "Related work: water storage tanks",
+    "Mainly another trade (electrical / plumbing / mechanical...)",
+    "Preferred province: Western Cape",
+    "No CIDB grading mentioned in the advert"
+   ],
+   "flags": [],
+   "excluded": false,
+   "first_seen_at": "2026-12-09T20:13:35+02:00",
    "notified_at": null
   },
   {
@@ -1002,7 +1127,7 @@
    ],
    "url": "https://www.etenders.gov.za/Home/opportunities?id=1",
    "cidb_required": [],
-   "score": 35,
+   "score": 25,
    "band": "Low",
    "services_matched": [
     "water storage tanks"
@@ -1012,9 +1137,12 @@
     "Mainly another trade (electrical / plumbing / mechanical...)",
     "Preferred province: Gauteng",
     "No CIDB grading mentioned in the advert",
-    "Request for Quotation (+5)"
+    "Request for Quotation (+5)",
+    "Closes 15 Dec 16:00"
    ],
-   "flags": [],
+   "flags": [
+    "closing_soon"
+   ],
    "excluded": false,
    "first_seen_at": "2026-12-08T17:46:28+02:00",
    "notified_at": null
@@ -1097,7 +1225,7 @@
    ],
    "url": "https://www.etenders.gov.za/Home/opportunities?id=1",
    "cidb_required": [],
-   "score": 33,
+   "score": 23,
    "band": "Low",
    "services_matched": [
     "polluted / ash dams (related)"
@@ -1107,217 +1235,114 @@
     "Mainly another trade (electrical / plumbing / mechanical...)",
     "Category: Civil engineering",
     "National tender (site may be anywhere)",
-    "No CIDB grading mentioned in the advert"
-   ],
-   "flags": [],
-   "excluded": false,
-   "first_seen_at": "2026-11-25T09:56:53+02:00",
-   "notified_at": null
-  },
-  {
-   "uid": "etenders:181737",
-   "source": "etenders_portal",
-   "source_id": "181737",
-   "tender_no": "GRDM/16/26-27",
-   "title": "SUPPLY, DELIVERY AND FITMENT OF ONE FOUR AXLE ROLL-ON DRAWBAR TRAILER COMPLETE WITH INTERCHANGEABLE MODULAR HOOK LIFT PLATFORM SYSTEM AND 2 X 10 000 LITER ALUMINIUM WATER TANK MODULES WITH COMPATIBLE MODULARE PLATFORMS TO BE USED WITH EXISTING MERCEDES BENZ HOOK LIFT TRUCK",
-   "entity": "Garden Route District Local Municipality",
-   "province": "Western Cape",
-   "category": "Services: General",
-   "tender_type": "Request for Proposal",
-   "conditions": null,
-   "delivery_location": "54 York street-George-George-6530",
-   "published_at": "2026-12-09T00:00:00+02:00",
-   "closing_at": "2027-01-11T11:00:00+02:00",
-   "briefing_session": false,
-   "briefing_compulsory": false,
-   "briefing_at": null,
-   "briefing_venue": null,
-   "contact_person": "NORMAN OCTOBER",
-   "contact_email": "normano@gardenroute.gov.za",
-   "contact_phone": "044-803-1337",
-   "e_submission": false,
-   "documents": [
-    {
-     "name": "GRDM1626-27(1) Supply,Delivery and fitment of one four axle roll-on drawbar trailer complete with interchangeable modular hook lift platform s.pdf",
-     "url": "https://www.etenders.gov.za/home/Download?blobName=78c3b412-dc07-468f-977f-9632f872c67f.pdf&downloadedFileName=GRDM1626-27%281%29%20Supply%2CDelivery%20and%20fitment%20of%20one%20four%20axle%20roll-on%20drawbar%20trailer%20complete%20with%20interchangeable%20modular%20hook%20lift%20platform%20s.pdf"
-    }
-   ],
-   "url": "https://www.etenders.gov.za/Home/opportunities?id=1",
-   "cidb_required": [],
-   "score": 30,
-   "band": "Low",
-   "services_matched": [
-    "water storage tanks"
-   ],
-   "reasons": [
-    "Related work: water storage tanks",
-    "Mainly another trade (electrical / plumbing / mechanical...)",
-    "Preferred province: Western Cape",
-    "No CIDB grading mentioned in the advert"
-   ],
-   "flags": [],
-   "excluded": false,
-   "first_seen_at": "2026-12-09T20:13:35+02:00",
-   "notified_at": null
-  },
-  {
-   "uid": "etenders:172945",
-   "source": "etenders_portal",
-   "source_id": "172945",
-   "tender_no": "E3308GXMPMAT",
-   "title": "Civil Maintenance and Electrical Contract for Kriel Properties at Matla Power Station for 60 months",
-   "entity": "ESKOM",
-   "province": "Mpumalanga",
-   "category": "Services: Civil",
-   "tender_type": "Request for Bid(Open-Tender)",
-   "conditions": "Eskom E- tendering site",
-   "delivery_location": "Matla Power Station-Kriel-Kriel-2271",
-   "published_at": "2026-10-05T00:00:00+02:00",
-   "closing_at": "2026-12-14T10:00:00+02:00",
-   "briefing_session": true,
-   "briefing_compulsory": false,
-   "briefing_at": "2026-10-13T10:00:00+02:00",
-   "briefing_venue": "MS TEAMS",
-   "contact_person": "Nkinshi Hlongwa",
-   "contact_email": "Hlongwns@eskom.co.za",
-   "contact_phone": "017-799-3601",
-   "e_submission": false,
-   "documents": [
-    {
-     "name": "Supplier Evaluation Pack for 01 March 2026 to 28 February 2027.docx (002).pdf",
-     "url": "https://www.etenders.gov.za/home/Download?blobName=30357eb9-1768-4f3e-b107-11ab7ddf68d3.pdf&downloadedFileName=Supplier%20Evaluation%20Pack%20for%2001%20March%202026%20to%2028%20February%202027.docx%20%28002%29.pdf"
-    },
-    {
-     "name": "Scope of Work rev 7.pdf",
-     "url": "https://www.etenders.gov.za/home/Download?blobName=4c59b3a0-7957-4f67-a78d-1f1bebb4ccf0.pdf&downloadedFileName=Scope%20of%20Work%20rev%207.pdf"
-    },
-    {
-     "name": "Eskom_-_Standard_Conditions_of_Tender_-_30_January_2025.pdf",
-     "url": "https://www.etenders.gov.za/home/Download?blobName=ab323344-faa2-41f5-b55a-24c16786891d.pdf&downloadedFileName=Eskom_-_Standard_Conditions_of_Tender_-_30_January_2025.pdf"
-    },
-    {
-     "name": "Addendum-E3308GXMPMAT(Civil Maintenance and Electrical Contract for Kriel Properties at Matla Power Station for 60 months).pdf",
-     "url": "https://www.etenders.gov.za/home/Download?blobName=efb2742d-ae9a-4ae8-9e23-284bf370ef5f.pdf&downloadedFileName=Addendum-E3308GXMPMAT%28Civil%20Maintenance%20and%20Electrical%20Contract%20for%20Kriel%20Properties%20at%20Matla%20Power%20Station%20for%2060%20months%29.pdf"
-    },
-    {
-     "name": "Addendum-E3308GXMPMAT(Number2).pdf",
-     "url": "https://www.etenders.gov.za/home/Download?blobName=6db507b2-c9d7-4d6f-a8ed-4740e0f907e5.pdf&downloadedFileName=Addendum-E3308GXMPMAT%28Number2%29.pdf"
-    },
-    {
-     "name": "NEW BOQ.xlsx",
-     "url": "https://www.etenders.gov.za/home/Download?blobName=8565bd94-c4f9-421f-8951-4ff408e7c927.xlsx&downloadedFileName=NEW%20BOQ.xlsx"
-    },
-    {
-     "name": "Non-Disclosure Agreement (NDA) Vendors Template-CIVIL MAINTANANCE AND ELECTRICAL CONTRACT FOR KRIEL PROPERTIES AT MATLA POWER STATION FOR SIXTY (60) MONTHS..pdf",
-     "url": "https://www.etenders.gov.za/home/Download?blobName=c17164b7-f3e1-433b-8eaa-64814c595f37.pdf&downloadedFileName=Non-Disclosure%20Agreement%20%28NDA%29%20Vendors%20Template-CIVIL%20MAINTANANCE%20AND%20ELECTRICAL%20CONTRACT%20FOR%20KRIEL%20PROPERTIES%20AT%20MATLA%20POWER%20STATION%20FOR%20SIXTY%20%2860%29%20MONTHS..pdf"
-    },
-    {
-     "name": "Life Saving-Rules.pdf",
-     "url": "https://www.etenders.gov.za/home/Download?blobName=48a3278e-abaa-4f45-a076-6bb67dcd1c51.pdf&downloadedFileName=Life%20Saving-Rules.pdf"
-    },
-    {
-     "name": "Eskom Supplier Integrity Pact.pdf",
-     "url": "https://www.etenders.gov.za/home/Download?blobName=1d3c7de1-2f3e-4230-8192-71acc1447d83.pdf&downloadedFileName=Eskom%20Supplier%20Integrity%20Pact.pdf"
-    },
-    {
-     "name": "Invitation to Tender (ITT)-Civil Maintenance and Electrical Contract for 20.11.2026.pdf",
-     "url": "https://www.etenders.gov.za/home/Download?blobName=fe67c033-8654-46bf-af06-74de11ade01b.pdf&downloadedFileName=Invitation%20to%20Tender%20%28ITT%29-Civil%20Maintenance%20and%20Electrical%20Contract%20for%2020.11.2026.pdf"
-    },
-    {
-     "name": "NEC Civil Maintenance and Electrical Contract for Kriel 20.11.2026.pdf",
-     "url": "https://www.etenders.gov.za/home/Download?blobName=f0d15140-f72c-4ddc-bf94-7ea315b17e6e.pdf&downloadedFileName=NEC%20Civil%20Maintenance%20and%20Electrical%20Contract%20for%20Kriel%2020.11.2026.pdf"
-    },
-    {
-     "name": "TECHNICAL EVALUATION CRITERIA FOR KRIEL PROPERTIES 02.11.2026.pdf",
-     "url": "https://www.etenders.gov.za/home/Download?blobName=094f9e29-06b9-45d6-b121-8c2339ca629c.pdf&downloadedFileName=TECHNICAL%20EVALUATION%20CRITERIA%20FOR%20KRIEL%20PROPERTIES%2002.11.2026.pdf"
-    },
-    {
-     "name": "E-Tenderers E-Tendering Training Acknowledgement Form.pdf",
-     "url": "https://www.etenders.gov.za/home/Download?blobName=da7116c3-72d9-4035-8dff-9266b5bb1490.pdf&downloadedFileName=E-Tenderers%20E-Tendering%20Training%20Acknowledgement%20Form.pdf"
-    },
-    {
-     "name": "Tender Questions and Answers Template -Civil and Electrical contract 20.11.2026.pdf",
-     "url": "https://www.etenders.gov.za/home/Download?blobName=7eb1ed4d-3dd7-4ee6-a802-9ffa0ce8504c.pdf&downloadedFileName=Tender%20Questions%20and%20Answers%20Template%20-Civil%20and%20Electrical%20contract%2020.11.2026.pdf"
-    },
-    {
-     "name": "Quality.xlsx",
-     "url": "https://www.etenders.gov.za/home/Download?blobName=68a92232-9a4c-4b39-80e7-ad72988f195f.xlsx&downloadedFileName=Quality.xlsx"
-    },
-    {
-     "name": "MATLA MAP.pdf",
-     "url": "https://www.etenders.gov.za/home/Download?blobName=08665dc4-a034-4e0d-a5bf-c7c42f18649b.pdf&downloadedFileName=MATLA%20MAP.pdf"
-    },
-    {
-     "name": "Supplier Declaration of Interest-CIVIL MAINTANANCE AND ELECTRICAL CONTRACT FOR KRIEL PROPERTIES AT MATLA POWER STATION FOR SIXTY (60) MONTHS..pdf",
-     "url": "https://www.etenders.gov.za/home/Download?blobName=747f5e67-ba97-47df-966b-c9a51d1b56d3.pdf&downloadedFileName=Supplier%20Declaration%20of%20Interest-CIVIL%20MAINTANANCE%20AND%20ELECTRICAL%20CONTRACT%20FOR%20KRIEL%20PROPERTIES%20AT%20MATLA%20POWER%20STATION%20FOR%20SIXTY%20%2860%29%20MONTHS..pdf"
-    },
-    {
-     "name": "E-tendering Help Manual for supplier - 27 January 2025.pdf",
-     "url": "https://www.etenders.gov.za/home/Download?blobName=6a8a42da-d969-4414-afd8-cc25aad5c9d5.pdf&downloadedFileName=E-tendering%20Help%20Manual%20for%20supplier%20-%2027%20January%202025.pdf"
-    }
-   ],
-   "url": "https://www.etenders.gov.za/Home/opportunities?id=1",
-   "cidb_required": [],
-   "score": 25,
-   "band": "Low",
-   "services_matched": [
-    "civil works"
-   ],
-   "reasons": [
-    "Related work: civil works",
-    "Mainly another trade (electrical / plumbing / mechanical...)",
-    "Category: Services: Civil",
-    "No CIDB grading mentioned in the advert"
-   ],
-   "flags": [],
-   "excluded": false,
-   "first_seen_at": "2026-11-25T09:56:53+02:00",
-   "notified_at": null
-  },
-  {
-   "uid": "etenders:180684",
-   "source": "etenders_portal",
-   "source_id": "180684",
-   "tender_no": "NST26/022RFQ",
-   "title": "EMALAHLENI (WITBANK) LABOUR BUILDING PROVINCIAL OFFICE: INSTALLATION OF 2X5000LT WATER TANKS WITH PUMP ON GROUND FLOOR AND SUPPLY OF FRESH AIR HANDLER IN MAIN BOARDROOM (C41)",
-   "entity": "Public Works",
-   "province": "Mpumalanga",
-   "category": "Services: Professional",
-   "tender_type": "Request for Quotation",
-   "conditions": null,
-   "delivery_location": "30 BROWN STREET-NELSPRUIT-NELSPRUIT-1200",
-   "published_at": "2026-12-01T00:00:00+02:00",
-   "closing_at": "2026-12-14T11:00:00+02:00",
-   "briefing_session": false,
-   "briefing_compulsory": false,
-   "briefing_at": null,
-   "briefing_venue": null,
-   "contact_person": "AYANDA MKHONZA",
-   "contact_email": "ayanda.mkonza@dpw.gov.za",
-   "contact_phone": "013-753-6318",
-   "e_submission": false,
-   "documents": [
-    {
-     "name": "NST26-022RFQ PDF.pdf",
-     "url": "https://www.etenders.gov.za/home/Download?blobName=f9387c18-923d-40e5-b88c-baa79bbebf06.pdf&downloadedFileName=NST26-022RFQ%20PDF.pdf"
-    }
-   ],
-   "url": "https://www.etenders.gov.za/Home/opportunities?id=1",
-   "cidb_required": [],
-   "score": 20,
-   "band": "Low",
-   "services_matched": [
-    "water storage tanks"
-   ],
-   "reasons": [
-    "Related work: water storage tanks",
-    "Mainly another trade (electrical / plumbing / mechanical...)",
     "No CIDB grading mentioned in the advert",
-    "Request for Quotation (+5)"
+    "Closes 15 Dec 10:00"
    ],
-   "flags": [],
+   "flags": [
+    "closing_soon"
+   ],
    "excluded": false,
-   "first_seen_at": "2026-12-02T00:58:22+02:00",
+   "first_seen_at": "2026-11-25T09:56:53+02:00",
+   "notified_at": null
+  },
+  {
+   "uid": "etenders:182137",
+   "source": "etenders_portal",
+   "source_id": "182137",
+   "tender_no": "CIDB/008/2627",
+   "title": "APPOINTMENT OF A SERVICE PROVIDER FOR STORMWATER HARVESTING BY MEANS OF INSTALLATION OF ROOFING IN BALCONIES, GUTTERS AND WATER TANKS AT CIDB HEAD OFFICE, CENTURION.",
+   "entity": "Construction Industry Development Board",
+   "province": "National",
+   "category": "Construction",
+   "tender_type": "Request for Bid(Open-Tender)",
+   "conditions": null,
+   "delivery_location": "1267 Gordon Hood Road-Centurion-Pretoria-0157",
+   "published_at": "2026-12-11T00:00:00+02:00",
+   "closing_at": "2027-01-29T11:00:00+02:00",
+   "briefing_session": true,
+   "briefing_compulsory": true,
+   "briefing_at": "2027-01-14T11:00:00+02:00",
+   "briefing_venue": "1267 Gordon Hood Road Next to Centurion Mall and Anew Hotel Centurion",
+   "contact_person": "Ulizwi Mngoma",
+   "contact_email": "UlizwiM@cidb.org.za",
+   "contact_phone": "012-482-7252",
+   "e_submission": false,
+   "documents": [
+    {
+     "name": "CIDB 2627- Stormwater harvesting tender document (1).pdf",
+     "url": "https://www.etenders.gov.za/home/Download?blobName=545de2d0-ccc8-4ddc-b09a-11194450af7a.pdf&downloadedFileName=CIDB%202627-%20Stormwater%20harvesting%20tender%20document%20%281%29.pdf"
+    },
+    {
+     "name": "BOQ for stormwater harvesting unpriced Rev 01.xlsx",
+     "url": "https://www.etenders.gov.za/home/Download?blobName=47e301ae-98be-4d9f-aa14-2aa1d9696a68.xlsx&downloadedFileName=BOQ%20for%20stormwater%20harvesting%20unpriced%20Rev%2001.xlsx"
+    },
+    {
+     "name": "Structural Details Sheet 4 of 6.pdf",
+     "url": "https://www.etenders.gov.za/home/Download?blobName=c12d41bd-64f8-4c73-89d2-358c949c8e99.pdf&downloadedFileName=Structural%20Details%20Sheet%204%20of%206.pdf"
+    },
+    {
+     "name": "Catchments Areas- Sheet 2 of 2 - R1.pdf",
+     "url": "https://www.etenders.gov.za/home/Download?blobName=2440ac1b-008f-4d3f-99cc-3cdb82b8e039.pdf&downloadedFileName=Catchments%20Areas-%20Sheet%202%20of%202%20-%20R1.pdf"
+    },
+    {
+     "name": "Catchments Areas- Sheet 1 of 2 - R1.pdf",
+     "url": "https://www.etenders.gov.za/home/Download?blobName=4f072689-f430-4e95-8709-4cb464e11b2b.pdf&downloadedFileName=Catchments%20Areas-%20Sheet%201%20of%202%20-%20R1.pdf"
+    },
+    {
+     "name": "Subsoil.pdf",
+     "url": "https://www.etenders.gov.za/home/Download?blobName=4fa99aba-d6ff-40fb-92a0-4e62efea3fa7.pdf&downloadedFileName=Subsoil.pdf"
+    },
+    {
+     "name": "Structural Details Sheet 1 of 6.pdf",
+     "url": "https://www.etenders.gov.za/home/Download?blobName=e388a726-a489-4af8-a52b-794d18c6b209.pdf&downloadedFileName=Structural%20Details%20Sheet%201%20of%206.pdf"
+    },
+    {
+     "name": "Catchments Areas- Sheet 1 of 2 - R1 (1).pdf",
+     "url": "https://www.etenders.gov.za/home/Download?blobName=fb7e64ad-5c31-416d-98ae-96fc7e941e7e.pdf&downloadedFileName=Catchments%20Areas-%20Sheet%201%20of%202%20-%20R1%20%281%29.pdf"
+    },
+    {
+     "name": "Structural Details Sheet 2 of 6.pdf",
+     "url": "https://www.etenders.gov.za/home/Download?blobName=3d1f0a64-aab6-4b5f-bce8-a95bfdf514ea.pdf&downloadedFileName=Structural%20Details%20Sheet%202%20of%206.pdf"
+    },
+    {
+     "name": "Catchments Areas- Sheet 2 of 2 - R1 (2).pdf",
+     "url": "https://www.etenders.gov.za/home/Download?blobName=830bde71-ad3a-4712-a82f-baae7ad185b4.pdf&downloadedFileName=Catchments%20Areas-%20Sheet%202%20of%202%20-%20R1%20%282%29.pdf"
+    },
+    {
+     "name": "Structural Details Sheet 6 of 6.pdf",
+     "url": "https://www.etenders.gov.za/home/Download?blobName=dfd467da-928b-468d-9521-e76c56cf98ce.pdf&downloadedFileName=Structural%20Details%20Sheet%206%20of%206.pdf"
+    },
+    {
+     "name": "Structural Details Sheet 5 of 6.pdf",
+     "url": "https://www.etenders.gov.za/home/Download?blobName=a4f1027d-3be7-4372-8ffe-e95590d825e9.pdf&downloadedFileName=Structural%20Details%20Sheet%205%20of%206.pdf"
+    },
+    {
+     "name": "Structural Details Sheet 3 of 6.pdf",
+     "url": "https://www.etenders.gov.za/home/Download?blobName=35375996-c911-4a97-8b53-fe31da8eddb5.pdf&downloadedFileName=Structural%20Details%20Sheet%203%20of%206.pdf"
+    }
+   ],
+   "url": "https://www.etenders.gov.za/Home/opportunities?id=1",
+   "cidb_required": [
+    "CIDB (grade in documents)"
+   ],
+   "score": 23,
+   "band": "Low",
+   "services_matched": [
+    "water storage tanks"
+   ],
+   "reasons": [
+    "Related work: water storage tanks",
+    "Category: Construction",
+    "National tender (site may be anywhere)",
+    "Needs CIDB CIDB (grade in documents): possible subcontract / JV lead",
+    "Compulsory briefing on 14 Jan 11:00"
+   ],
+   "flags": [
+    "cidb_required",
+    "briefing_compulsory"
+   ],
+   "excluded": false,
+   "first_seen_at": "2026-12-14T23:23:42+02:00",
    "notified_at": null
   },
   {
@@ -1366,10 +1391,12 @@
     "Category: Services: Building",
     "Preferred province: Gauteng",
     "No CIDB grading mentioned in the advert",
-    "Compulsory briefing was on 08 Dec 10:30: missed"
+    "Compulsory briefing was on 08 Dec 10:30: missed",
+    "Closes 15 Dec 11:00"
    ],
    "flags": [
-    "briefing_missed"
+    "briefing_missed",
+    "closing_soon"
    ],
    "excluded": false,
    "first_seen_at": "2026-12-02T00:58:22+02:00",
@@ -1809,180 +1836,6 @@
    "notified_at": null
   },
   {
-   "uid": "etenders:178437",
-   "source": "etenders_portal",
-   "source_id": "178437",
-   "tender_no": "E3809DXMPOU",
-   "title": "The Provision of Core Technical Services (Mechanical Building Maintenance Services) on as and when required basis) in LimLanga cluster- Mpumalanga for a period of 60 Month",
-   "entity": "ESKOM",
-   "province": "Mpumalanga",
-   "category": "Other service activities",
-   "tender_type": "Request for Bid(Open-Tender)",
-   "conditions": null,
-   "delivery_location": "LimLanga cluster- Mpumalanga-Mpumalanga areas Limpopo areas-Mpumalanga areas Limpopo areas-0699",
-   "published_at": "2026-11-16T00:00:00+02:00",
-   "closing_at": "2026-12-15T10:00:00+02:00",
-   "briefing_session": true,
-   "briefing_compulsory": false,
-   "briefing_at": null,
-   "briefing_venue": "Venue: Online – Microsoft Team LinkJoin: https://teams.microsoft.com/meet/3210409538683484?p=vrLIzZX",
-   "contact_person": "Janine Kiet",
-   "contact_email": "kietjc@eskom.co.za",
-   "contact_phone": "083-463-2108",
-   "e_submission": false,
-   "documents": [
-    {
-     "name": "Mechanical  Maintenance   tender requirements_.pdf",
-     "url": "https://www.etenders.gov.za/home/Download?blobName=f8f0a1c0-06da-4f93-907a-293b1b0a8d74.pdf&downloadedFileName=Mechanical%20%20Maintenance%20%20%20tender%20requirements_.pdf"
-    },
-    {
-     "name": "Invitation to Tender (ITT)  .pdf",
-     "url": "https://www.etenders.gov.za/home/Download?blobName=809ef9de-7d4a-4ed0-bfa9-2db766053793.pdf&downloadedFileName=Invitation%20to%20Tender%20%28ITT%29%20%20.pdf"
-    },
-    {
-     "name": "SDL&I Strategy Setting Bidders 2026.pdf",
-     "url": "https://www.etenders.gov.za/home/Download?blobName=80c55bd8-a4fc-4a2d-946d-345b90111ff6.pdf&downloadedFileName=SDL%26I%20Strategy%20Setting%20Bidders%202026.pdf"
-    },
-    {
-     "name": "NEC Mechanical building maintenance services to Eskom Distribution Property Management facilities at MOU Lowveld Zone(1).docx 2026.pdf",
-     "url": "https://www.etenders.gov.za/home/Download?blobName=3abf2dd3-00d7-48d9-ae9c-6b2e6e1f4db8.pdf&downloadedFileName=NEC%20Mechanical%20building%20maintenance%20services%20to%20Eskom%20Distribution%20Property%20Management%20facilities%20at%20MOU%20Lowveld%20Zone%281%29.docx%202026.pdf"
-    },
-    {
-     "name": "technical evaluation .pdf 2026.pdf",
-     "url": "https://www.etenders.gov.za/home/Download?blobName=316820cc-abfc-425b-a7e4-7bd662c835ee.pdf&downloadedFileName=technical%20evaluation%20.pdf%202026.pdf"
-    },
-    {
-     "name": "240-77471499 Annexure B Eskom Acknowledgement Form for OHS Legal and Other Requirements - Rev 4.pdf",
-     "url": "https://www.etenders.gov.za/home/Download?blobName=4421b7ba-9c7b-455a-b752-a6684e6194b2.pdf&downloadedFileName=240-77471499%20Annexure%20B%20Eskom%20Acknowledgement%20Form%20for%20OHS%20Legal%20and%20Other%20Requirements%20-%20Rev%204.pdf"
-    },
-    {
-     "name": "QUALITY 2026.zip",
-     "url": "https://www.etenders.gov.za/home/Download?blobName=6ff7bab7-183b-49f3-89b1-e755cb388989.zip&downloadedFileName=QUALITY%202026.zip"
-    },
-    {
-     "name": "Mechanical Building Maitenance Environmental Tender Requirements Aug 2026.pdf",
-     "url": "https://www.etenders.gov.za/home/Download?blobName=ed391173-e0b7-4d8c-90e8-e87bc48f846e.pdf&downloadedFileName=Mechanical%20Building%20Maitenance%20Environmental%20Tender%20Requirements%20Aug%202026.pdf"
-    },
-    {
-     "name": "NEC-Mechanical building maintenance services to Eskom Distribution Property Management facilities at MOU Highveld Zone(1).docx 2026.pdf",
-     "url": "https://www.etenders.gov.za/home/Download?blobName=90f67d3c-ea6d-4942-b958-edd3d86d509a.pdf&downloadedFileName=NEC-Mechanical%20building%20maintenance%20services%20to%20Eskom%20Distribution%20Property%20Management%20facilities%20at%20MOU%20Highveld%20Zone%281%29.docx%202026.pdf"
-    }
-   ],
-   "url": "https://www.etenders.gov.za/Home/opportunities?id=1",
-   "cidb_required": [],
-   "score": 15,
-   "band": "Low",
-   "services_matched": [
-    "building maintenance / repairs"
-   ],
-   "reasons": [
-    "Related work: building maintenance / repairs",
-    "Mainly another trade (electrical / plumbing / mechanical...)",
-    "No CIDB grading mentioned in the advert"
-   ],
-   "flags": [],
-   "excluded": false,
-   "first_seen_at": "2026-11-25T09:56:53+02:00",
-   "notified_at": null
-  },
-  {
-   "uid": "etenders:178140",
-   "source": "etenders_portal",
-   "source_id": "178140",
-   "tender_no": "OVM-19/2026/27",
-   "title": "Installation, Repair and Maintenance of Irrigation Systems in the Overstrand Municipal Area for a Three-Year Contract Period",
-   "entity": "Overstrand Municipality",
-   "province": "Western Cape",
-   "category": "Other service activities",
-   "tender_type": "Request for Bid(Open-Tender)",
-   "conditions": null,
-   "delivery_location": "1 Magnolia Avenue-Hermanus-Hermanus-7200",
-   "published_at": "2026-11-13T00:00:00+02:00",
-   "closing_at": "2026-12-15T12:00:00+02:00",
-   "briefing_session": true,
-   "briefing_compulsory": true,
-   "briefing_at": "2026-11-24T11:00:00+02:00",
-   "briefing_venue": "MS Teams, the link will be provided to bidders who obtained the tender document",
-   "contact_person": "Liezel S du Preez",
-   "contact_email": "ldupreez@overstrand.gov.za",
-   "contact_phone": "028-313-8000",
-   "e_submission": false,
-   "documents": [
-    {
-     "name": "OVM-19.2026.27 ADVERT.pdf",
-     "url": "https://www.etenders.gov.za/home/Download?blobName=d749d3b9-9f9e-4e29-9ec7-fb46fa72c52b.pdf&downloadedFileName=OVM-19.2026.27%20ADVERT.pdf"
-    }
-   ],
-   "url": "https://www.etenders.gov.za/Home/opportunities?id=1",
-   "cidb_required": [],
-   "score": 15,
-   "band": "Low",
-   "services_matched": [
-    "building maintenance / repairs"
-   ],
-   "reasons": [
-    "Related work: building maintenance / repairs",
-    "Preferred province: Western Cape",
-    "No CIDB grading mentioned in the advert",
-    "Compulsory briefing was on 24 Nov 11:00: missed"
-   ],
-   "flags": [
-    "briefing_missed"
-   ],
-   "excluded": false,
-   "first_seen_at": "2026-11-25T09:56:53+02:00",
-   "notified_at": null
-  },
-  {
-   "uid": "etenders:180727",
-   "source": "etenders_portal",
-   "source_id": "180727",
-   "tender_no": "RFQ/FAC/BLUFFJTROSS/11/2026",
-   "title": "Provision of General and Building Maintenance Services for the PPECB-Durban Bluff and JT Ross Office",
-   "entity": "Perishable Products Export Control Board",
-   "province": "KwaZulu-Natal",
-   "category": "Services to buildings and landscape activities",
-   "tender_type": "Request for Quotation",
-   "conditions": null,
-   "delivery_location": "2 Old Mission Road-Bluff-Durban-1052",
-   "published_at": "2026-12-01T00:00:00+02:00",
-   "closing_at": "2026-12-15T16:00:00+02:00",
-   "briefing_session": true,
-   "briefing_compulsory": true,
-   "briefing_at": "2026-12-03T13:00:00+02:00",
-   "briefing_venue": "2 Old Mission Road/Bluff/Durban",
-   "contact_person": "Simphiwe Yende",
-   "contact_email": "SimphiweY@ppecb.com",
-   "contact_phone": "021-930-1134",
-   "e_submission": false,
-   "documents": [
-    {
-     "name": "RFQ Provision of General Building Maintanance service.pdf",
-     "url": "https://www.etenders.gov.za/home/Download?blobName=162a2f76-e531-4a3e-8696-eb2bfafae6a9.pdf&downloadedFileName=RFQ%20Provision%20of%20General%20Building%20Maintanance%20service.pdf"
-    }
-   ],
-   "url": "https://www.etenders.gov.za/Home/opportunities?id=1",
-   "cidb_required": [],
-   "score": 15,
-   "band": "Low",
-   "services_matched": [
-    "building maintenance / repairs"
-   ],
-   "reasons": [
-    "Related work: building maintenance / repairs",
-    "Category: Services to buildings and landscape activities",
-    "No CIDB grading mentioned in the advert",
-    "Request for Quotation (+5)",
-    "Compulsory briefing was on 03 Dec 13:00: missed"
-   ],
-   "flags": [
-    "briefing_missed"
-   ],
-   "excluded": false,
-   "first_seen_at": "2026-12-02T00:58:22+02:00",
-   "notified_at": null
-  },
-  {
    "uid": "etenders:180794",
    "source": "etenders_portal",
    "source_id": "180794",
@@ -2097,6 +1950,10 @@
     {
      "name": "Attachment 27 - 240-62196227 Life-Saving Rules Standard_rev7 (Final)_February 2025_signed.pdf",
      "url": "https://www.etenders.gov.za/home/Download?blobName=4653e4a8-e6a3-414f-ae0e-6ebbb7298e5b.pdf&downloadedFileName=Attachment%2027%20-%20240-62196227%20Life-Saving%20Rules%20Standard_rev7%20%28Final%29_February%202025_signed.pdf"
+    },
+    {
+     "name": "Jagersrust_Tender_Clarification_Minutes_08_Dec_2026.pdf",
+     "url": "https://www.etenders.gov.za/home/Download?blobName=b01453d9-7370-4284-9c00-771c48a3e7c1.pdf&downloadedFileName=Jagersrust_Tender_Clarification_Minutes_08_Dec_2026.pdf"
     },
     {
      "name": "Attachment 21 - 32-520 OHS Risk assessment procedure revision. 5.pdf",
@@ -2224,6 +2081,301 @@
    "notified_at": null
   },
   {
+   "uid": "etenders:180537",
+   "source": "etenders_portal",
+   "source_id": "180537",
+   "tender_no": "TE/2026/07/2917/8789 RFP",
+   "title": "FOR THE DESIGN, CONSTRUCT, SUPPLY, INSTALLATION, TESTING AND COMMISSIONING OF VARIOUS CIVIL WORKS UPGRADES, ON A ONCE OFF BASIS FOR A PERIOD NOT EXCEEDING SIX (06) MONTHS.",
+   "entity": "Transnet SOC Ltd",
+   "province": "KwaZulu-Natal",
+   "category": "Construction",
+   "tender_type": "Request for Bid(Open-Tender)",
+   "conditions": "Please take note of the special requirements as listed in the RFP document",
+   "delivery_location": "311 Solomon Mahlangu Drive, Rossburgh-Rossburgh-Durban-4000",
+   "published_at": "2026-11-30T00:00:00+02:00",
+   "closing_at": "2027-01-22T16:00:00+02:00",
+   "briefing_session": true,
+   "briefing_compulsory": true,
+   "briefing_at": "2026-12-10T10:00:00+02:00",
+   "briefing_venue": "311 Solomon Mahlangu Drive, Rossburgh",
+   "contact_person": "Sagie Naiker",
+   "contact_email": "Sagie.naiker@transnet.net",
+   "contact_phone": "011-012-2709",
+   "e_submission": false,
+   "documents": [
+    {
+     "name": "Event_8_2_Various_Civil_Scope Updated_28 Oct 2026.pdf",
+     "url": "https://www.etenders.gov.za/home/Download?blobName=76280e4f-af3f-4d5e-bf2f-200cc5f7da02.pdf&downloadedFileName=Event_8_2_Various_Civil_Scope%20Updated_28%20Oct%202026.pdf"
+    },
+    {
+     "name": "RFP CIVIL RESTORATIONS _NEC _26 Nov 2026.pdf",
+     "url": "https://www.etenders.gov.za/home/Download?blobName=6ac359a4-4946-4119-b9cc-51998c1d26d9.pdf&downloadedFileName=RFP%20CIVIL%20RESTORATIONS%20_NEC%20_26%20Nov%202026.pdf"
+    },
+    {
+     "name": "Event_8_2_Civil_BOQ_Rev05__finalised_11 Nov 2026.pdf",
+     "url": "https://www.etenders.gov.za/home/Download?blobName=0b4868c4-c38f-464d-8c37-c22557a5cf08.pdf&downloadedFileName=Event_8_2_Civil_BOQ_Rev05__finalised_11%20Nov%202026.pdf"
+    },
+    {
+     "name": "Technical_Evaluation_Various_Civil_Updated_RkJ4vfg_26 Nov 2026.pdf",
+     "url": "https://www.etenders.gov.za/home/Download?blobName=3164fc7f-823c-4b8f-8000-c8629861eae2.pdf&downloadedFileName=Technical_Evaluation_Various_Civil_Updated_RkJ4vfg_26%20Nov%202026.pdf"
+    },
+    {
+     "name": "PEMM_DBN_SOW_056_Event_8.2_BOQ (1)_23 Nov 2026.xlsx",
+     "url": "https://www.etenders.gov.za/home/Download?blobName=6bf7116c-db5e-44fb-a541-df50c3220c7e.xlsx&downloadedFileName=PEMM_DBN_SOW_056_Event_8.2_BOQ%20%281%29_23%20Nov%202026.xlsx"
+    }
+   ],
+   "url": "https://www.etenders.gov.za/Home/opportunities?id=1",
+   "cidb_required": [],
+   "score": 10,
+   "band": "Low",
+   "services_matched": [
+    "civil works"
+   ],
+   "reasons": [
+    "Related work: civil works",
+    "Category: Construction",
+    "No CIDB grading mentioned in the advert",
+    "Compulsory briefing was on 10 Dec 10:00: missed"
+   ],
+   "flags": [
+    "briefing_missed"
+   ],
+   "excluded": false,
+   "first_seen_at": "2026-11-30T17:57:25+02:00",
+   "notified_at": null
+  },
+  {
+   "uid": "etenders:178437",
+   "source": "etenders_portal",
+   "source_id": "178437",
+   "tender_no": "E3809DXMPOU",
+   "title": "The Provision of Core Technical Services (Mechanical Building Maintenance Services) on as and when required basis) in LimLanga cluster- Mpumalanga for a period of 60 Month",
+   "entity": "ESKOM",
+   "province": "Mpumalanga",
+   "category": "Other service activities",
+   "tender_type": "Request for Bid(Open-Tender)",
+   "conditions": null,
+   "delivery_location": "LimLanga cluster- Mpumalanga-Mpumalanga areas Limpopo areas-Mpumalanga areas Limpopo areas-0699",
+   "published_at": "2026-11-16T00:00:00+02:00",
+   "closing_at": "2026-12-15T10:00:00+02:00",
+   "briefing_session": true,
+   "briefing_compulsory": false,
+   "briefing_at": null,
+   "briefing_venue": "Venue: Online – Microsoft Team LinkJoin: https://teams.microsoft.com/meet/3210409538683484?p=vrLIzZX",
+   "contact_person": "Janine Kiet",
+   "contact_email": "kietjc@eskom.co.za",
+   "contact_phone": "083-463-2108",
+   "e_submission": false,
+   "documents": [
+    {
+     "name": "Mechanical  Maintenance   tender requirements_.pdf",
+     "url": "https://www.etenders.gov.za/home/Download?blobName=f8f0a1c0-06da-4f93-907a-293b1b0a8d74.pdf&downloadedFileName=Mechanical%20%20Maintenance%20%20%20tender%20requirements_.pdf"
+    },
+    {
+     "name": "Invitation to Tender (ITT)  .pdf",
+     "url": "https://www.etenders.gov.za/home/Download?blobName=809ef9de-7d4a-4ed0-bfa9-2db766053793.pdf&downloadedFileName=Invitation%20to%20Tender%20%28ITT%29%20%20.pdf"
+    },
+    {
+     "name": "SDL&I Strategy Setting Bidders 2026.pdf",
+     "url": "https://www.etenders.gov.za/home/Download?blobName=80c55bd8-a4fc-4a2d-946d-345b90111ff6.pdf&downloadedFileName=SDL%26I%20Strategy%20Setting%20Bidders%202026.pdf"
+    },
+    {
+     "name": "NEC Mechanical building maintenance services to Eskom Distribution Property Management facilities at MOU Lowveld Zone(1).docx 2026.pdf",
+     "url": "https://www.etenders.gov.za/home/Download?blobName=3abf2dd3-00d7-48d9-ae9c-6b2e6e1f4db8.pdf&downloadedFileName=NEC%20Mechanical%20building%20maintenance%20services%20to%20Eskom%20Distribution%20Property%20Management%20facilities%20at%20MOU%20Lowveld%20Zone%281%29.docx%202026.pdf"
+    },
+    {
+     "name": "technical evaluation .pdf 2026.pdf",
+     "url": "https://www.etenders.gov.za/home/Download?blobName=316820cc-abfc-425b-a7e4-7bd662c835ee.pdf&downloadedFileName=technical%20evaluation%20.pdf%202026.pdf"
+    },
+    {
+     "name": "240-77471499 Annexure B Eskom Acknowledgement Form for OHS Legal and Other Requirements - Rev 4.pdf",
+     "url": "https://www.etenders.gov.za/home/Download?blobName=4421b7ba-9c7b-455a-b752-a6684e6194b2.pdf&downloadedFileName=240-77471499%20Annexure%20B%20Eskom%20Acknowledgement%20Form%20for%20OHS%20Legal%20and%20Other%20Requirements%20-%20Rev%204.pdf"
+    },
+    {
+     "name": "QUALITY 2026.zip",
+     "url": "https://www.etenders.gov.za/home/Download?blobName=6ff7bab7-183b-49f3-89b1-e755cb388989.zip&downloadedFileName=QUALITY%202026.zip"
+    },
+    {
+     "name": "Mechanical Building Maitenance Environmental Tender Requirements Aug 2026.pdf",
+     "url": "https://www.etenders.gov.za/home/Download?blobName=ed391173-e0b7-4d8c-90e8-e87bc48f846e.pdf&downloadedFileName=Mechanical%20Building%20Maitenance%20Environmental%20Tender%20Requirements%20Aug%202026.pdf"
+    },
+    {
+     "name": "NEC-Mechanical building maintenance services to Eskom Distribution Property Management facilities at MOU Highveld Zone(1).docx 2026.pdf",
+     "url": "https://www.etenders.gov.za/home/Download?blobName=90f67d3c-ea6d-4942-b958-edd3d86d509a.pdf&downloadedFileName=NEC-Mechanical%20building%20maintenance%20services%20to%20Eskom%20Distribution%20Property%20Management%20facilities%20at%20MOU%20Highveld%20Zone%281%29.docx%202026.pdf"
+    }
+   ],
+   "url": "https://www.etenders.gov.za/Home/opportunities?id=1",
+   "cidb_required": [],
+   "score": 5,
+   "band": "Low",
+   "services_matched": [
+    "building maintenance / repairs"
+   ],
+   "reasons": [
+    "Related work: building maintenance / repairs",
+    "Mainly another trade (electrical / plumbing / mechanical...)",
+    "No CIDB grading mentioned in the advert",
+    "Closes 15 Dec 10:00"
+   ],
+   "flags": [
+    "closing_soon"
+   ],
+   "excluded": false,
+   "first_seen_at": "2026-11-25T09:56:53+02:00",
+   "notified_at": null
+  },
+  {
+   "uid": "etenders:178140",
+   "source": "etenders_portal",
+   "source_id": "178140",
+   "tender_no": "OVM-19/2026/27",
+   "title": "Installation, Repair and Maintenance of Irrigation Systems in the Overstrand Municipal Area for a Three-Year Contract Period",
+   "entity": "Overstrand Municipality",
+   "province": "Western Cape",
+   "category": "Other service activities",
+   "tender_type": "Request for Bid(Open-Tender)",
+   "conditions": null,
+   "delivery_location": "1 Magnolia Avenue-Hermanus-Hermanus-7200",
+   "published_at": "2026-11-13T00:00:00+02:00",
+   "closing_at": "2026-12-15T12:00:00+02:00",
+   "briefing_session": true,
+   "briefing_compulsory": true,
+   "briefing_at": "2026-11-24T11:00:00+02:00",
+   "briefing_venue": "MS Teams, the link will be provided to bidders who obtained the tender document",
+   "contact_person": "Liezel S du Preez",
+   "contact_email": "ldupreez@overstrand.gov.za",
+   "contact_phone": "028-313-8000",
+   "e_submission": false,
+   "documents": [
+    {
+     "name": "OVM-19.2026.27 ADVERT.pdf",
+     "url": "https://www.etenders.gov.za/home/Download?blobName=d749d3b9-9f9e-4e29-9ec7-fb46fa72c52b.pdf&downloadedFileName=OVM-19.2026.27%20ADVERT.pdf"
+    }
+   ],
+   "url": "https://www.etenders.gov.za/Home/opportunities?id=1",
+   "cidb_required": [],
+   "score": 5,
+   "band": "Low",
+   "services_matched": [
+    "building maintenance / repairs"
+   ],
+   "reasons": [
+    "Related work: building maintenance / repairs",
+    "Preferred province: Western Cape",
+    "No CIDB grading mentioned in the advert",
+    "Compulsory briefing was on 24 Nov 11:00: missed",
+    "Closes 15 Dec 12:00"
+   ],
+   "flags": [
+    "briefing_missed",
+    "closing_soon"
+   ],
+   "excluded": false,
+   "first_seen_at": "2026-11-25T09:56:53+02:00",
+   "notified_at": null
+  },
+  {
+   "uid": "etenders:180727",
+   "source": "etenders_portal",
+   "source_id": "180727",
+   "tender_no": "RFQ/FAC/BLUFFJTROSS/11/2026",
+   "title": "Provision of General and Building Maintenance Services for the PPECB-Durban Bluff and JT Ross Office",
+   "entity": "Perishable Products Export Control Board",
+   "province": "KwaZulu-Natal",
+   "category": "Services to buildings and landscape activities",
+   "tender_type": "Request for Quotation",
+   "conditions": null,
+   "delivery_location": "2 Old Mission Road-Bluff-Durban-1052",
+   "published_at": "2026-12-01T00:00:00+02:00",
+   "closing_at": "2026-12-15T16:00:00+02:00",
+   "briefing_session": true,
+   "briefing_compulsory": true,
+   "briefing_at": "2026-12-03T13:00:00+02:00",
+   "briefing_venue": "2 Old Mission Road/Bluff/Durban",
+   "contact_person": "Simphiwe Yende",
+   "contact_email": "SimphiweY@ppecb.com",
+   "contact_phone": "021-930-1134",
+   "e_submission": false,
+   "documents": [
+    {
+     "name": "RFQ Provision of General Building Maintanance service.pdf",
+     "url": "https://www.etenders.gov.za/home/Download?blobName=162a2f76-e531-4a3e-8696-eb2bfafae6a9.pdf&downloadedFileName=RFQ%20Provision%20of%20General%20Building%20Maintanance%20service.pdf"
+    }
+   ],
+   "url": "https://www.etenders.gov.za/Home/opportunities?id=1",
+   "cidb_required": [],
+   "score": 5,
+   "band": "Low",
+   "services_matched": [
+    "building maintenance / repairs"
+   ],
+   "reasons": [
+    "Related work: building maintenance / repairs",
+    "Category: Services to buildings and landscape activities",
+    "No CIDB grading mentioned in the advert",
+    "Request for Quotation (+5)",
+    "Compulsory briefing was on 03 Dec 13:00: missed",
+    "Closes 15 Dec 16:00"
+   ],
+   "flags": [
+    "briefing_missed",
+    "closing_soon"
+   ],
+   "excluded": false,
+   "first_seen_at": "2026-12-02T00:58:22+02:00",
+   "notified_at": null
+  },
+  {
+   "uid": "etenders:182071",
+   "source": "etenders_portal",
+   "source_id": "182071",
+   "tender_no": "NSEZ/2026/10",
+   "title": "EOI FOR THE PREQUALIFICATION AND REGISTRATION OF CIDB 4CE OR HIGHER CONTRACTORS FOR INCLUSION ON THE VENDOR DATABASE FOR CIVIL ENGINEERING WORKS AT THE MPUMALANGA NKOMAZI ECONOMIC ZONE (MNSEZ), KOMATIPOORT, MPUMALANGA (CIDB 4CE OR HIGHER)",
+   "entity": "Nkomazi Special Economic Zone",
+   "province": "Mpumalanga",
+   "category": "Services: General",
+   "tender_type": "Request for Bid(Open-Tender)",
+   "conditions": null,
+   "delivery_location": "Mpumalanga N SEZ Offices, MEGA Office building, MEGA office Park, 02 EASTERN BOULEVARD, Riverside Mb-Riverside-Mbombela-1200",
+   "published_at": "2026-12-11T00:00:00+02:00",
+   "closing_at": "2027-01-27T12:00:00+02:00",
+   "briefing_session": true,
+   "briefing_compulsory": true,
+   "briefing_at": "2027-01-12T11:00:00+02:00",
+   "briefing_venue": "SASOL GARAGE, KOMATIPOORT",
+   "contact_person": "Ms S Mazomba",
+   "contact_email": "smazomba@nkomazisez.gov.za",
+   "contact_phone": "061-455-3828",
+   "e_submission": false,
+   "documents": [
+    {
+     "name": "NSEZ 2026 10.pdf",
+     "url": "https://www.etenders.gov.za/home/Download?blobName=e3d4d09e-e2bf-4644-a795-0d2431d78078.pdf&downloadedFileName=NSEZ%202026%2010.pdf"
+    }
+   ],
+   "url": "https://www.etenders.gov.za/Home/opportunities?id=1",
+   "cidb_required": [
+    "4CE"
+   ],
+   "score": 5,
+   "band": "Low",
+   "services_matched": [
+    "civil works"
+   ],
+   "reasons": [
+    "Related work: civil works",
+    "Needs CIDB 4CE: possible subcontract / JV lead",
+    "Compulsory briefing on 12 Jan 11:00"
+   ],
+   "flags": [
+    "cidb_required",
+    "briefing_compulsory"
+   ],
+   "excluded": false,
+   "first_seen_at": "2026-12-14T23:23:42+02:00",
+   "notified_at": null
+  },
+  {
    "uid": "etenders:177819",
    "source": "etenders_portal",
    "source_id": "177819",
@@ -2275,214 +2427,6 @@
    "notified_at": null
   },
   {
-   "uid": "etenders:180257",
-   "source": "etenders_portal",
-   "source_id": "180257",
-   "tender_no": "RFQ 421",
-   "title": "SUPPLY AND INSTALLATION OF WATER TANKS AND PRESSURE PUMP AT TAUNG LICENSING DEPARTMENT",
-   "entity": "North West - Department of Community Safety and Transport Management",
-   "province": "North West",
-   "category": "Services: General",
-   "tender_type": "Request for Quotation",
-   "conditions": "PLEASE REFER TO THE REQUEST FOR QUOTATION (RFQ)",
-   "delivery_location": "TAUNG LICENSING DEPARTMENT-TAUNG-TAUNG-8085",
-   "published_at": "2026-11-27T00:00:00+02:00",
-   "closing_at": "2026-12-10T11:00:00+02:00",
-   "briefing_session": true,
-   "briefing_compulsory": true,
-   "briefing_at": "2026-12-04T11:00:00+02:00",
-   "briefing_venue": "TAUNG LICENSING DEPARTMENT",
-   "contact_person": "MODISE MOKOTO",
-   "contact_email": "mimokoto@nwpg.gov.za",
-   "contact_phone": "018-200-8071",
-   "e_submission": false,
-   "documents": [
-    {
-     "name": "SUPPLY AND INSTALLATION OF WATER TANKS AND PRESSURE PUMP AT TAUNG LICENSE DEPARTEMENT.pdf",
-     "url": "https://www.etenders.gov.za/home/Download?blobName=1fcc2a71-25a4-4ac0-9f0e-c4bdd6c3ebf5.pdf&downloadedFileName=SUPPLY%20AND%20INSTALLATION%20OF%20WATER%20TANKS%20AND%20PRESSURE%20PUMP%20AT%20TAUNG%20LICENSE%20DEPARTEMENT.pdf"
-    }
-   ],
-   "url": "https://www.etenders.gov.za/Home/opportunities?id=1",
-   "cidb_required": [],
-   "score": 0,
-   "band": "Low",
-   "services_matched": [
-    "water storage tanks"
-   ],
-   "reasons": [
-    "Related work: water storage tanks",
-    "Mainly another trade (electrical / plumbing / mechanical...)",
-    "No CIDB grading mentioned in the advert",
-    "Request for Quotation (+5)",
-    "Compulsory briefing was on 04 Dec 11:00: missed",
-    "Closes 10 Dec 11:00"
-   ],
-   "flags": [
-    "briefing_missed",
-    "closing_soon"
-   ],
-   "excluded": false,
-   "first_seen_at": "2026-11-27T16:08:44+02:00",
-   "notified_at": null
-  },
-  {
-   "uid": "etenders:180215",
-   "source": "etenders_portal",
-   "source_id": "180215",
-   "tender_no": "NC/DALC/2094",
-   "title": "Completion of Outstanding Concrete Overnight Reservoir Construction Work at Majeng farm",
-   "entity": "Northern Cape - Agriculture and Land Reform",
-   "province": "Northern Cape",
-   "category": "Construction",
-   "tender_type": "Request for Bid(Open-Tender)",
-   "conditions": null,
-   "delivery_location": "Vaalharts Research station-Vaalharts Research station-Jan Kempdrop-8550",
-   "published_at": "2026-11-27T00:00:00+02:00",
-   "closing_at": "2026-12-11T11:00:00+02:00",
-   "briefing_session": true,
-   "briefing_compulsory": true,
-   "briefing_at": "2026-12-04T10:00:00+02:00",
-   "briefing_venue": "Vaalharts Research station",
-   "contact_person": "Mr Xola robiyana",
-   "contact_email": "xolarobiyana@gmail.com",
-   "contact_phone": "082-560-8779",
-   "e_submission": false,
-   "documents": [
-    {
-     "name": "NC-DALC-2094.pdf",
-     "url": "https://www.etenders.gov.za/home/Download?blobName=1bd1cb57-ea92-4a92-ba99-7281f8f51769.pdf&downloadedFileName=NC-DALC-2094.pdf"
-    }
-   ],
-   "url": "https://www.etenders.gov.za/Home/opportunities?id=1",
-   "cidb_required": [],
-   "score": 0,
-   "band": "Low",
-   "services_matched": [
-    "reservoir construction / upgrade"
-   ],
-   "reasons": [
-    "Related work: reservoir construction / upgrade",
-    "Category: Construction",
-    "No CIDB grading mentioned in the advert",
-    "Compulsory briefing was on 04 Dec 10:00: missed",
-    "Closes 11 Dec 11:00"
-   ],
-   "flags": [
-    "briefing_missed",
-    "closing_soon"
-   ],
-   "excluded": false,
-   "first_seen_at": "2026-11-27T16:08:44+02:00",
-   "notified_at": null
-  },
-  {
-   "uid": "etenders:180322",
-   "source": "etenders_portal",
-   "source_id": "180322",
-   "tender_no": "MLM/2026-27/LED/001",
-   "title": "APPOINTMENT OF A SERVICE PROVIDER FOR SUPPLY FOR THE RENOVATIONS OF THE BAB BUILDING AND PROVISION OF A STANDBY WATER TANK IN MAKHANDA FOR MAKANA LOCAL MUNICIPALITY",
-   "entity": "Makana Local Municipality",
-   "province": "Eastern Cape",
-   "category": "Services: Building",
-   "tender_type": "Request for Bid(Open-Tender)",
-   "conditions": "An electronic copy of the completed tender document with returnable documents MUST be submitted with tender submission saved in a flash drive. Failure to submit AN ORIGINAL HARD COPY AND A COPY ON USB will deem the bid non-responsive",
-   "delivery_location": "92 HIGH STREET-MAKHANDA-MAKHANDA-6139",
-   "published_at": "2026-11-27T00:00:00+02:00",
-   "closing_at": "2026-12-11T12:00:00+02:00",
-   "briefing_session": true,
-   "briefing_compulsory": true,
-   "briefing_at": "2026-12-03T11:00:00+02:00",
-   "briefing_venue": "CITY HALL",
-   "contact_person": "MR. X. KLAAS",
-   "contact_email": "xklaas@makana.gov.za",
-   "contact_phone": "046-603-6222",
-   "e_submission": false,
-   "documents": [
-    {
-     "name": "TEAR SHEET - 27 NOV 2026.pdf",
-     "url": "https://www.etenders.gov.za/home/Download?blobName=928f2689-5c4c-4859-ba82-40ed038503b4.pdf&downloadedFileName=TEAR%20SHEET%20-%2027%20NOV%202026.pdf"
-    }
-   ],
-   "url": "https://www.etenders.gov.za/Home/opportunities?id=1",
-   "cidb_required": [],
-   "score": 0,
-   "band": "Low",
-   "services_matched": [
-    "water storage tanks"
-   ],
-   "reasons": [
-    "Related work: water storage tanks",
-    "Category: Services: Building",
-    "No CIDB grading mentioned in the advert",
-    "Compulsory briefing was on 03 Dec 11:00: missed",
-    "Closes 11 Dec 12:00"
-   ],
-   "flags": [
-    "briefing_missed",
-    "closing_soon"
-   ],
-   "excluded": false,
-   "first_seen_at": "2026-11-27T16:08:44+02:00",
-   "notified_at": null
-  },
-  {
-   "uid": "etenders:175528",
-   "source": "etenders_portal",
-   "source_id": "175528",
-   "tender_no": "RFB/MW/ES-10/2026-27/01",
-   "title": "THE APPOINTMENT OF CONTRACTOR FOR THE CONSTRUCTION OF A NEW BAKUBUNG RESERVOIR WITH ITS RELATED INFRASTRUCTURE - CIDB Grading 8CE or Higher",
-   "entity": "Magalies Water",
-   "province": "North West",
-   "category": "Civil engineering",
-   "tender_type": "Request for Bid(Open-Tender)",
-   "conditions": "Magalies water will hold a virtual Compulsory Briefing meeting. Bidders that are interested to attend the Virtual Compulsory Briefing are requested to send an email to tenders@magalieswater.co.za to be forwarded the virtual meeting link. The closing date for the request to connect to all the Virtual Compulsory Briefing is 30 October 2026 @ 16h00. The Subject of Email “BID DESCRIPTION - BRIEFING”. All prospective Bidders will be sent the link on the 01 November 2026.",
-   "delivery_location": "38 Heystek-Rustenburg-Rustenburg-0299",
-   "published_at": "2026-10-23T00:00:00+02:00",
-   "closing_at": "2026-12-11T12:00:00+02:00",
-   "briefing_session": true,
-   "briefing_compulsory": true,
-   "briefing_at": "2026-11-03T10:00:00+02:00",
-   "briefing_venue": "https://teams.microsoft.com/meet/331217663400583?p=mBqs37HusNPLL48FxL",
-   "contact_person": "Rabelani Mulaudzi",
-   "contact_email": "tenders@magalieswater.co.za",
-   "contact_phone": "014-597-4636",
-   "e_submission": false,
-   "documents": [
-    {
-     "name": "Tender Advert for Bakubung reservoir.pdf",
-     "url": "https://www.etenders.gov.za/home/Download?blobName=45a98d48-deea-4c34-ab0e-51f55d611e7f.pdf&downloadedFileName=Tender%20Advert%20for%20Bakubung%20reservoir.pdf"
-    },
-    {
-     "name": "Notice of extension for Bakung Reservoir.pdf",
-     "url": "https://www.etenders.gov.za/home/Download?blobName=96e1bada-5057-4f2c-83f5-dd7f0d98c5d6.pdf&downloadedFileName=Notice%20of%20extension%20for%20Bakung%20Reservoir.pdf"
-    }
-   ],
-   "url": "https://www.etenders.gov.za/Home/opportunities?id=1",
-   "cidb_required": [
-    "8CE"
-   ],
-   "score": 0,
-   "band": "Low",
-   "services_matched": [
-    "reservoir construction / upgrade"
-   ],
-   "reasons": [
-    "Related work: reservoir construction / upgrade",
-    "Category: Civil engineering",
-    "Needs CIDB 8CE: possible subcontract / JV lead",
-    "Compulsory briefing was on 03 Nov 10:00: missed",
-    "Closes 11 Dec 12:00"
-   ],
-   "flags": [
-    "cidb_required",
-    "briefing_missed",
-    "closing_soon"
-   ],
-   "excluded": false,
-   "first_seen_at": "2026-11-25T09:56:53+02:00",
-   "notified_at": null
-  },
-  {
    "uid": "etenders:179885",
    "source": "etenders_portal",
    "source_id": "179885",
@@ -2525,11 +2469,13 @@
     "Category: Civil engineering",
     "Preferred province: Western Cape",
     "Needs CIDB 3CE: possible subcontract / JV lead",
-    "Compulsory briefing was on 03 Dec 11:00: missed"
+    "Compulsory briefing was on 03 Dec 11:00: missed",
+    "Closes 15 Dec 11:00"
    ],
    "flags": [
     "cidb_required",
-    "briefing_missed"
+    "briefing_missed",
+    "closing_soon"
    ],
    "excluded": false,
    "first_seen_at": "2026-11-25T22:26:02+02:00",
@@ -2715,6 +2661,10 @@
     {
      "name": "DWS07-1026 WTE Erratum no 1.pdf",
      "url": "https://www.etenders.gov.za/home/Download?blobName=f7ba3aef-9c2b-4fe4-a135-a0dc51797811.pdf&downloadedFileName=DWS07-1026%20WTE%20Erratum%20no%201.pdf"
+    },
+    {
+     "name": "DWS07-1026WTE-Addendum No 1.pdf",
+     "url": "https://www.etenders.gov.za/home/Download?blobName=1b964d29-4860-4b3e-a0d4-ae961919433a.pdf&downloadedFileName=DWS07-1026WTE-Addendum%20No%201.pdf"
     },
     {
      "name": "DWS07-1026 WTE Advert.pdf",
