@@ -1,12 +1,12 @@
 {
  "meta": {
-  "generated_at": "2026-12-14T23:23:42+02:00",
-  "open_tenders_scanned": 1619,
+  "generated_at": "2026-12-15T10:28:06+02:00",
+  "open_tenders_scanned": 1591,
   "sources": {
    "etenders_portal": {
     "ok": true,
-    "count": 1620,
-    "seconds": 7.1
+    "count": 1592,
+    "seconds": 5.5
    }
   },
   "company": "Damtech",
@@ -120,59 +120,6 @@
    "flags": [],
    "excluded": false,
    "first_seen_at": "2026-12-09T20:13:35+02:00",
-   "notified_at": null
-  },
-  {
-   "uid": "etenders:181494",
-   "source": "etenders_portal",
-   "source_id": "181494",
-   "tender_no": "TDN-ID-013228",
-   "title": "A2 Building Office Area Roof and Gutter Repairs (Phase 1)",
-   "entity": "DENEL (Pty) Ltd",
-   "province": "Gauteng",
-   "category": "Construction of buildings",
-   "tender_type": "Request for Proposal",
-   "conditions": "Wear full PPE",
-   "delivery_location": "Atlas Road-Bonaero Park-Kempton Park-1619",
-   "published_at": "2026-12-07T00:00:00+02:00",
-   "closing_at": "2027-01-20T11:00:00+02:00",
-   "briefing_session": true,
-   "briefing_compulsory": true,
-   "briefing_at": "2026-12-15T09:00:00+02:00",
-   "briefing_venue": "Denel Aerospace - Kempton Park Campus, Atlas Road",
-   "contact_person": "Shadrack Khanyile",
-   "contact_email": "shadrack.khanyile@denel.co.za",
-   "contact_phone": "011-927-2947",
-   "e_submission": false,
-   "documents": [
-    {
-     "name": "RFP-A2 Roof  Gutter Repairs Phase 1 -TDN-ID-013228 - .pdf",
-     "url": "https://www.etenders.gov.za/home/Download?blobName=52d99ad8-8136-412d-80a2-2f153e197014.pdf&downloadedFileName=RFP-A2%20Roof%20%20Gutter%20Repairs%20Phase%201%20-TDN-ID-013228%20-%20.pdf"
-    },
-    {
-     "name": "A2 Building office  Area_Roof_and_Gutter_Repair_Specification Phase 1.pdf",
-     "url": "https://www.etenders.gov.za/home/Download?blobName=daeb2535-a3f7-4218-8faf-b4b4ba8d400b.pdf&downloadedFileName=A2%20Building%20office%20%20Area_Roof_and_Gutter_Repair_Specification%20Phase%201.pdf"
-    }
-   ],
-   "url": "https://www.etenders.gov.za/Home/opportunities?id=1",
-   "cidb_required": [],
-   "score": 65,
-   "band": "Strong",
-   "services_matched": [
-    "roof repair / maintenance"
-   ],
-   "reasons": [
-    "Related work: roof repair / maintenance",
-    "Category: Construction of buildings",
-    "Preferred province: Gauteng",
-    "No CIDB grading mentioned in the advert",
-    "Compulsory briefing on 15 Dec 09:00"
-   ],
-   "flags": [
-    "briefing_compulsory"
-   ],
-   "excluded": false,
-   "first_seen_at": "2026-12-07T17:57:09+02:00",
    "notified_at": null
   },
   {
@@ -419,59 +366,6 @@
    "notified_at": null
   },
   {
-   "uid": "etenders:181475",
-   "source": "etenders_portal",
-   "source_id": "181475",
-   "tender_no": "ECR/F/01/12/2026",
-   "title": "APPOINTMENT OF SERVICE PROVIDER FOR MINOR STATION BUILDING REFURBISHMENT AT PORT ELIZABETH STATION FOR A PERIOD OF 3 MONTHS AT PRASA IN THE EASTERN CAPE REGION",
-   "entity": "Passenger Rail Agency of South Africa",
-   "province": "Eastern Cape",
-   "category": "Services: Building",
-   "tender_type": "Request for Quotation",
-   "conditions": "BID RESPONSE DOCUMENTS MUST BE DEPOSITED IN THE BID BOX SITUATED AT (STREET ADDRESS) AND MUST ALSO SIGN THE SUBMISSION REGISTER 8 STATION STREET, PRASA REGIONAL OFFICE EAST LONDON Electronic submissions will not be considered Bidders must sign the submission register at SCM offices - face brick building",
-   "delivery_location": "Strand Street -Port Elizabeth -Port Elizabeth -6001",
-   "published_at": "2026-12-07T00:00:00+02:00",
-   "closing_at": "2027-01-15T12:00:00+02:00",
-   "briefing_session": true,
-   "briefing_compulsory": true,
-   "briefing_at": "2026-12-15T10:00:00+02:00",
-   "briefing_venue": "Port Elizabeth Train station",
-   "contact_person": "Luleka Mtyala",
-   "contact_email": "Luleka.mtyala@prasa.com",
-   "contact_phone": "043-700-2169",
-   "e_submission": false,
-   "documents": [
-    {
-     "name": "RFQ for Minor Station Building Refurbishment at Port Elizabeth Station Prasa in the Eastern Cape Region _.pdf",
-     "url": "https://www.etenders.gov.za/home/Download?blobName=e806fb8f-7650-40d4-b7b9-8f3725435f0d.pdf&downloadedFileName=RFQ%20for%20Minor%20Station%20Building%20Refurbishment%20at%20Port%20Elizabeth%20Station%20Prasa%20in%20the%20Eastern%20Cape%20Region%20_.pdf"
-    },
-    {
-     "name": "Annexure A_BOQ.pdf",
-     "url": "https://www.etenders.gov.za/home/Download?blobName=1334f879-13ff-4000-8116-a6464a04b0bf.pdf&downloadedFileName=Annexure%20A_BOQ.pdf"
-    }
-   ],
-   "url": "https://www.etenders.gov.za/Home/opportunities?id=1",
-   "cidb_required": [],
-   "score": 55,
-   "band": "Possible",
-   "services_matched": [
-    "building maintenance / repairs"
-   ],
-   "reasons": [
-    "Related work: building maintenance / repairs",
-    "Category: Services: Building",
-    "No CIDB grading mentioned in the advert",
-    "Request for Quotation (+5)",
-    "Compulsory briefing on 15 Dec 10:00"
-   ],
-   "flags": [
-    "briefing_compulsory"
-   ],
-   "excluded": false,
-   "first_seen_at": "2026-12-07T17:57:09+02:00",
-   "notified_at": null
-  },
-  {
    "uid": "etenders:180703",
    "source": "etenders_portal",
    "source_id": "180703",
@@ -680,90 +574,6 @@
    ],
    "excluded": false,
    "first_seen_at": "2026-12-14T23:23:42+02:00",
-   "notified_at": null
-  },
-  {
-   "uid": "etenders:181446",
-   "source": "etenders_portal",
-   "source_id": "181446",
-   "tender_no": "E3959GXMPKUS",
-   "title": "Pollution control dam and ash dump drainage system repairs and unblocking at Kusile Power Station for a period of four (4) months",
-   "entity": "ESKOM",
-   "province": "Mpumalanga",
-   "category": "Activities auxiliary to financial service and insurance activities.",
-   "tender_type": "Request for Bid(Open-Tender)",
-   "conditions": null,
-   "delivery_location": "Kusile Power Station-Witbank-Kusile Power Station-",
-   "published_at": "2026-12-07T00:00:00+02:00",
-   "closing_at": "2026-12-17T10:00:00+02:00",
-   "briefing_session": true,
-   "briefing_compulsory": false,
-   "briefing_at": "2026-12-07T09:00:00+02:00",
-   "briefing_venue": "MS TEAMS",
-   "contact_person": "Charmaine Silaule",
-   "contact_email": "silaulc@eskom.co.za",
-   "contact_phone": "017-779-7057",
-   "e_submission": true,
-   "documents": [
-    {
-     "name": "Unpriced BOQ for Drain Unblocking 05.11.2026.pdf",
-     "url": "https://www.etenders.gov.za/home/Download?blobName=0830a559-e6e3-4fdf-8f62-2740d1297082.pdf&downloadedFileName=Unpriced%20BOQ%20for%20Drain%20Unblocking%2005.11.2026.pdf"
-    },
-    {
-     "name": "Eskom Standard Conditions of Tender - January 2023.pdf",
-     "url": "https://www.etenders.gov.za/home/Download?blobName=b535582a-81bc-4731-8ad4-2e6ae531c4de.pdf&downloadedFileName=Eskom%20Standard%20Conditions%20of%20Tender%20-%20January%202023.pdf"
-    },
-    {
-     "name": "SOW.pdf",
-     "url": "https://www.etenders.gov.za/home/Download?blobName=c43d099d-8bfe-47cd-b53d-6d2b6fbee34b.pdf&downloadedFileName=SOW.pdf"
-    },
-    {
-     "name": "Unpriced BOQ for Drain Unblocking 05.11.2026.xlsx",
-     "url": "https://www.etenders.gov.za/home/Download?blobName=ad7dc24e-6124-4174-82b2-813a55142664.xlsx&downloadedFileName=Unpriced%20BOQ%20for%20Drain%20Unblocking%2005.11.2026.xlsx"
-    },
-    {
-     "name": "TES.pdf",
-     "url": "https://www.etenders.gov.za/home/Download?blobName=48020a6b-6250-4a14-938d-8a2286600943.pdf&downloadedFileName=TES.pdf"
-    },
-    {
-     "name": "KUS-20240413 Kusile Power Station OHS Dirty Dam Sluice Gate Repairs.pdf",
-     "url": "https://www.etenders.gov.za/home/Download?blobName=542b3600-b7d5-4caa-93bb-8fd5f9bd5e7e.pdf&downloadedFileName=KUS-20240413%20Kusile%20Power%20Station%20OHS%20Dirty%20Dam%20Sluice%20Gate%20Repairs.pdf"
-    },
-    {
-     "name": "E-tendering Help Manual for supplier - 27 January 2025.pdf",
-     "url": "https://www.etenders.gov.za/home/Download?blobName=b9ca310d-b990-4223-a216-b24adfddf8bb.pdf&downloadedFileName=E-tendering%20Help%20Manual%20for%20supplier%20-%2027%20January%202025.pdf"
-    },
-    {
-     "name": "invitation to tender POLLUTION CONTROL DAM AND ASH DUMP DRAINAGE SYSTEM REPAIRS.pdf",
-     "url": "https://www.etenders.gov.za/home/Download?blobName=379b96ce-cd0d-4254-ab36-cedcd629fbd8.pdf&downloadedFileName=invitation%20to%20tender%20POLLUTION%20CONTROL%20DAM%20AND%20ASH%20DUMP%20DRAINAGE%20SYSTEM%20REPAIRS.pdf"
-    },
-    {
-     "name": "E-Tenderers E-Tendering Training Acknowledgement Form.pdf",
-     "url": "https://www.etenders.gov.za/home/Download?blobName=68bc15f0-6a96-42f7-a0ee-db353c73b81b.pdf&downloadedFileName=E-Tenderers%20E-Tendering%20Training%20Acknowledgement%20Form.pdf"
-    },
-    {
-     "name": "240-105658000 Supplier QM Spec Rev 3-QM 58.pdf",
-     "url": "https://www.etenders.gov.za/home/Download?blobName=284f12a3-9d37-4b06-8485-ebfadce5fd93.pdf&downloadedFileName=240-105658000%20Supplier%20QM%20Spec%20Rev%203-QM%2058.pdf"
-    },
-    {
-     "name": "Non-Disclosure Agreement (NDA) Vendors.pdf",
-     "url": "https://www.etenders.gov.za/home/Download?blobName=f7b0bb36-56c8-4169-a889-ee2cbe3c9754.pdf&downloadedFileName=Non-Disclosure%20Agreement%20%28NDA%29%20Vendors.pdf"
-    }
-   ],
-   "url": "https://www.etenders.gov.za/Home/opportunities?id=1",
-   "cidb_required": [],
-   "score": 40,
-   "band": "Low",
-   "services_matched": [
-    "polluted / ash dams (related)"
-   ],
-   "reasons": [
-    "Related work: polluted / ash dams (related)",
-    "No CIDB grading mentioned in the advert"
-   ],
-   "flags": [],
-   "excluded": false,
-   "first_seen_at": "2026-12-07T17:57:09+02:00",
    "notified_at": null
   },
   {
@@ -1052,6 +862,93 @@
    "notified_at": null
   },
   {
+   "uid": "etenders:181446",
+   "source": "etenders_portal",
+   "source_id": "181446",
+   "tender_no": "E3959GXMPKUS",
+   "title": "Pollution control dam and ash dump drainage system repairs and unblocking at Kusile Power Station for a period of four (4) months",
+   "entity": "ESKOM",
+   "province": "Mpumalanga",
+   "category": "Activities auxiliary to financial service and insurance activities.",
+   "tender_type": "Request for Bid(Open-Tender)",
+   "conditions": null,
+   "delivery_location": "Kusile Power Station-Witbank-Kusile Power Station-",
+   "published_at": "2026-12-07T00:00:00+02:00",
+   "closing_at": "2026-12-17T10:00:00+02:00",
+   "briefing_session": true,
+   "briefing_compulsory": false,
+   "briefing_at": "2026-12-07T09:00:00+02:00",
+   "briefing_venue": "MS TEAMS",
+   "contact_person": "Charmaine Silaule",
+   "contact_email": "silaulc@eskom.co.za",
+   "contact_phone": "017-779-7057",
+   "e_submission": true,
+   "documents": [
+    {
+     "name": "Unpriced BOQ for Drain Unblocking 05.11.2026.pdf",
+     "url": "https://www.etenders.gov.za/home/Download?blobName=0830a559-e6e3-4fdf-8f62-2740d1297082.pdf&downloadedFileName=Unpriced%20BOQ%20for%20Drain%20Unblocking%2005.11.2026.pdf"
+    },
+    {
+     "name": "Eskom Standard Conditions of Tender - January 2023.pdf",
+     "url": "https://www.etenders.gov.za/home/Download?blobName=b535582a-81bc-4731-8ad4-2e6ae531c4de.pdf&downloadedFileName=Eskom%20Standard%20Conditions%20of%20Tender%20-%20January%202023.pdf"
+    },
+    {
+     "name": "SOW.pdf",
+     "url": "https://www.etenders.gov.za/home/Download?blobName=c43d099d-8bfe-47cd-b53d-6d2b6fbee34b.pdf&downloadedFileName=SOW.pdf"
+    },
+    {
+     "name": "Unpriced BOQ for Drain Unblocking 05.11.2026.xlsx",
+     "url": "https://www.etenders.gov.za/home/Download?blobName=ad7dc24e-6124-4174-82b2-813a55142664.xlsx&downloadedFileName=Unpriced%20BOQ%20for%20Drain%20Unblocking%2005.11.2026.xlsx"
+    },
+    {
+     "name": "TES.pdf",
+     "url": "https://www.etenders.gov.za/home/Download?blobName=48020a6b-6250-4a14-938d-8a2286600943.pdf&downloadedFileName=TES.pdf"
+    },
+    {
+     "name": "KUS-20240413 Kusile Power Station OHS Dirty Dam Sluice Gate Repairs.pdf",
+     "url": "https://www.etenders.gov.za/home/Download?blobName=542b3600-b7d5-4caa-93bb-8fd5f9bd5e7e.pdf&downloadedFileName=KUS-20240413%20Kusile%20Power%20Station%20OHS%20Dirty%20Dam%20Sluice%20Gate%20Repairs.pdf"
+    },
+    {
+     "name": "E-tendering Help Manual for supplier - 27 January 2025.pdf",
+     "url": "https://www.etenders.gov.za/home/Download?blobName=b9ca310d-b990-4223-a216-b24adfddf8bb.pdf&downloadedFileName=E-tendering%20Help%20Manual%20for%20supplier%20-%2027%20January%202025.pdf"
+    },
+    {
+     "name": "invitation to tender POLLUTION CONTROL DAM AND ASH DUMP DRAINAGE SYSTEM REPAIRS.pdf",
+     "url": "https://www.etenders.gov.za/home/Download?blobName=379b96ce-cd0d-4254-ab36-cedcd629fbd8.pdf&downloadedFileName=invitation%20to%20tender%20POLLUTION%20CONTROL%20DAM%20AND%20ASH%20DUMP%20DRAINAGE%20SYSTEM%20REPAIRS.pdf"
+    },
+    {
+     "name": "E-Tenderers E-Tendering Training Acknowledgement Form.pdf",
+     "url": "https://www.etenders.gov.za/home/Download?blobName=68bc15f0-6a96-42f7-a0ee-db353c73b81b.pdf&downloadedFileName=E-Tenderers%20E-Tendering%20Training%20Acknowledgement%20Form.pdf"
+    },
+    {
+     "name": "240-105658000 Supplier QM Spec Rev 3-QM 58.pdf",
+     "url": "https://www.etenders.gov.za/home/Download?blobName=284f12a3-9d37-4b06-8485-ebfadce5fd93.pdf&downloadedFileName=240-105658000%20Supplier%20QM%20Spec%20Rev%203-QM%2058.pdf"
+    },
+    {
+     "name": "Non-Disclosure Agreement (NDA) Vendors.pdf",
+     "url": "https://www.etenders.gov.za/home/Download?blobName=f7b0bb36-56c8-4169-a889-ee2cbe3c9754.pdf&downloadedFileName=Non-Disclosure%20Agreement%20%28NDA%29%20Vendors.pdf"
+    }
+   ],
+   "url": "https://www.etenders.gov.za/Home/opportunities?id=1",
+   "cidb_required": [],
+   "score": 30,
+   "band": "Low",
+   "services_matched": [
+    "polluted / ash dams (related)"
+   ],
+   "reasons": [
+    "Related work: polluted / ash dams (related)",
+    "No CIDB grading mentioned in the advert",
+    "Closes 17 Dec 10:00"
+   ],
+   "flags": [
+    "closing_soon"
+   ],
+   "excluded": false,
+   "first_seen_at": "2026-12-07T17:57:09+02:00",
+   "notified_at": null
+  },
+  {
    "uid": "etenders:181737",
    "source": "etenders_portal",
    "source_id": "181737",
@@ -1145,104 +1042,6 @@
    ],
    "excluded": false,
    "first_seen_at": "2026-12-08T17:46:28+02:00",
-   "notified_at": null
-  },
-  {
-   "uid": "etenders:179678",
-   "source": "etenders_portal",
-   "source_id": "179678",
-   "tender_no": "E3870GXLPMED",
-   "title": "INSTALLATION OF POLLUTION CONTROL DAMS (PCD’S) PUMPS ON ALL DAMS AT MEDUPI POWER STATION",
-   "entity": "ESKOM",
-   "province": "National",
-   "category": "Civil engineering",
-   "tender_type": "Request for Bid(Open-Tender)",
-   "conditions": null,
-   "delivery_location": "Stores Building 1st floor Medupi Power Station Steenbokpan Road Lephalale 0555--Stores Building 1st floor Medupi Power Station Steenbokpan Road Lephalale 0555-",
-   "published_at": "2026-11-24T00:00:00+02:00",
-   "closing_at": "2026-12-15T10:00:00+02:00",
-   "briefing_session": true,
-   "briefing_compulsory": false,
-   "briefing_at": "2026-12-01T10:00:00+02:00",
-   "briefing_venue": "https://teams.microsoft.com/meet/3442002593290472?p=QjgNtAbmQhP3bu9fvX",
-   "contact_person": "Jabulile seopela",
-   "contact_email": "seopeljj@eskom.co.za",
-   "contact_phone": "014-762-6763",
-   "e_submission": false,
-   "documents": [
-    {
-     "name": "240-109253302 _ Quality Control Plan or Inspection Test Plan (QCP or ITP) rev 2.docx",
-     "url": "https://www.etenders.gov.za/home/Download?blobName=916e4a7d-6ebd-42e9-b886-10038136dc34.docx&downloadedFileName=240-109253302%20_%20Quality%20Control%20Plan%20or%20Inspection%20Test%20Plan%20%28QCP%20or%20ITP%29%20rev%202.docx"
-    },
-    {
-     "name": "NEC Document_PCD Revised.pdf",
-     "url": "https://www.etenders.gov.za/home/Download?blobName=92888bc7-eb43-4279-9512-2406f0fafdc0.pdf&downloadedFileName=NEC%20Document_PCD%20Revised.pdf"
-    },
-    {
-     "name": "Project Specific Baseline Risk Assessment.xlsx",
-     "url": "https://www.etenders.gov.za/home/Download?blobName=94ff942d-a444-4bcd-9323-268d1e529c7b.xlsx&downloadedFileName=Project%20Specific%20Baseline%20Risk%20Assessment.xlsx"
-    },
-    {
-     "name": "241-2022602 Medupi Power Station EC 26027224 Install pumps in all PCDs scope of work Rev 3_signed (002).pdf",
-     "url": "https://www.etenders.gov.za/home/Download?blobName=947c8b13-6495-4dcc-8348-3ec735943cb7.pdf&downloadedFileName=241-2022602%20Medupi%20Power%20Station%20EC%2026027224%20Install%20pumps%20in%20all%20PCDs%20scope%20of%20work%20Rev%203_signed%20%28002%29.pdf"
-    },
-    {
-     "name": "Supplier Evaluation Pack for 01 March 2026 to 28 February 2027.pdf",
-     "url": "https://www.etenders.gov.za/home/Download?blobName=77ae80a4-3650-47d4-8331-428b451e800e.pdf&downloadedFileName=Supplier%20Evaluation%20Pack%20for%2001%20March%202026%20to%2028%20February%202027.pdf"
-    },
-    {
-     "name": "240-68099512 (Rev 9) Form A Installation of  Pollution control  Dams.pdf",
-     "url": "https://www.etenders.gov.za/home/Download?blobName=c420acca-118d-4d31-9bd7-45bf8cf1178e.pdf&downloadedFileName=240-68099512%20%28Rev%209%29%20Form%20A%20Installation%20of%20%20Pollution%20control%20%20Dams.pdf"
-    },
-    {
-     "name": "241-2022882 Medupi Power Station Tender Technical Evaluation Strategy for Installation of PCD pumps on all dams EC 26027224 REV 2.pdf",
-     "url": "https://www.etenders.gov.za/home/Download?blobName=d294c42c-d343-4e3d-a0ba-4ef1e041ca20.pdf&downloadedFileName=241-2022882%20Medupi%20Power%20Station%20Tender%20Technical%20Evaluation%20Strategy%20for%20Installation%20of%20PCD%20pumps%20on%20all%20dams%20EC%2026027224%20REV%202.pdf"
-    },
-    {
-     "name": "240-77471651 Annexure C1 OHS Tender Evaluation (High risk).docx",
-     "url": "https://www.etenders.gov.za/home/Download?blobName=982ca4aa-06db-4908-baeb-560e525a4aac.docx&downloadedFileName=240-77471651%20Annexure%20C1%20OHS%20Tender%20Evaluation%20%28High%20risk%29.docx"
-    },
-    {
-     "name": "240-12248652 (Rev 7)_List of Tender Returnables PCDs.pdf",
-     "url": "https://www.etenders.gov.za/home/Download?blobName=f3892fff-59ef-443c-8087-8cc4c2be771d.pdf&downloadedFileName=240-12248652%20%28Rev%207%29_List%20of%20Tender%20Returnables%20PCDs.pdf"
-    },
-    {
-     "name": "Supplier Development Localisation  Industrialisation (SDLI) Strategy Installation of Pollution Control Dams (PCDs) Pumps for Bidders.pdf",
-     "url": "https://www.etenders.gov.za/home/Download?blobName=8e4482be-fe1d-4f7d-b936-a8fa57951d2c.pdf&downloadedFileName=Supplier%20Development%20Localisation%20%20Industrialisation%20%28SDLI%29%20Strategy%20Installation%20of%20Pollution%20Control%20Dams%20%28PCDs%29%20Pumps%20for%20Bidders.pdf"
-    },
-    {
-     "name": "INVITATION TO TENDER FOR ISTALLATION ON PCDs ON ALL DAMS.pdf",
-     "url": "https://www.etenders.gov.za/home/Download?blobName=37a4f046-3ee4-4c0d-b30a-b7e16835bf47.pdf&downloadedFileName=INVITATION%20TO%20TENDER%20FOR%20ISTALLATION%20ON%20PCDs%20ON%20ALL%20DAMS.pdf"
-    },
-    {
-     "name": "240-109253698 CQP Template 2021.docx",
-     "url": "https://www.etenders.gov.za/home/Download?blobName=cd74b227-2669-4139-808b-bb009b9f9159.docx&downloadedFileName=240-109253698%20CQP%20Template%202021.docx"
-    },
-    {
-     "name": "Annexure B - Acknowledgement Form for Eskom SHE Rules and other Requirements.docx",
-     "url": "https://www.etenders.gov.za/home/Download?blobName=9f8347ac-e4e3-463f-8a9e-d5f287967649.docx&downloadedFileName=Annexure%20B%20-%20Acknowledgement%20Form%20for%20Eskom%20SHE%20Rules%20and%20other%20Requirements.docx"
-    }
-   ],
-   "url": "https://www.etenders.gov.za/Home/opportunities?id=1",
-   "cidb_required": [],
-   "score": 23,
-   "band": "Low",
-   "services_matched": [
-    "polluted / ash dams (related)"
-   ],
-   "reasons": [
-    "Related work: polluted / ash dams (related)",
-    "Mainly another trade (electrical / plumbing / mechanical...)",
-    "Category: Civil engineering",
-    "National tender (site may be anywhere)",
-    "No CIDB grading mentioned in the advert",
-    "Closes 15 Dec 10:00"
-   ],
-   "flags": [
-    "closing_soon"
-   ],
-   "excluded": false,
-   "first_seen_at": "2026-11-25T09:56:53+02:00",
    "notified_at": null
   },
   {
@@ -1619,6 +1418,59 @@
    "notified_at": null
   },
   {
+   "uid": "etenders:181494",
+   "source": "etenders_portal",
+   "source_id": "181494",
+   "tender_no": "TDN-ID-013228",
+   "title": "A2 Building Office Area Roof and Gutter Repairs (Phase 1)",
+   "entity": "DENEL (Pty) Ltd",
+   "province": "Gauteng",
+   "category": "Construction of buildings",
+   "tender_type": "Request for Proposal",
+   "conditions": "Wear full PPE",
+   "delivery_location": "Atlas Road-Bonaero Park-Kempton Park-1619",
+   "published_at": "2026-12-07T00:00:00+02:00",
+   "closing_at": "2027-01-20T11:00:00+02:00",
+   "briefing_session": true,
+   "briefing_compulsory": true,
+   "briefing_at": "2026-12-15T09:00:00+02:00",
+   "briefing_venue": "Denel Aerospace - Kempton Park Campus, Atlas Road",
+   "contact_person": "Shadrack Khanyile",
+   "contact_email": "shadrack.khanyile@denel.co.za",
+   "contact_phone": "011-927-2947",
+   "e_submission": false,
+   "documents": [
+    {
+     "name": "RFP-A2 Roof  Gutter Repairs Phase 1 -TDN-ID-013228 - .pdf",
+     "url": "https://www.etenders.gov.za/home/Download?blobName=52d99ad8-8136-412d-80a2-2f153e197014.pdf&downloadedFileName=RFP-A2%20Roof%20%20Gutter%20Repairs%20Phase%201%20-TDN-ID-013228%20-%20.pdf"
+    },
+    {
+     "name": "A2 Building office  Area_Roof_and_Gutter_Repair_Specification Phase 1.pdf",
+     "url": "https://www.etenders.gov.za/home/Download?blobName=daeb2535-a3f7-4218-8faf-b4b4ba8d400b.pdf&downloadedFileName=A2%20Building%20office%20%20Area_Roof_and_Gutter_Repair_Specification%20Phase%201.pdf"
+    }
+   ],
+   "url": "https://www.etenders.gov.za/Home/opportunities?id=1",
+   "cidb_required": [],
+   "score": 20,
+   "band": "Low",
+   "services_matched": [
+    "roof repair / maintenance"
+   ],
+   "reasons": [
+    "Related work: roof repair / maintenance",
+    "Category: Construction of buildings",
+    "Preferred province: Gauteng",
+    "No CIDB grading mentioned in the advert",
+    "Compulsory briefing was on 15 Dec 09:00: missed"
+   ],
+   "flags": [
+    "briefing_missed"
+   ],
+   "excluded": false,
+   "first_seen_at": "2026-12-07T17:57:09+02:00",
+   "notified_at": null
+  },
+  {
    "uid": "etenders:171557",
    "source": "etenders_portal",
    "source_id": "171557",
@@ -1878,6 +1730,59 @@
    "flags": [],
    "excluded": false,
    "first_seen_at": "2026-12-02T00:58:22+02:00",
+   "notified_at": null
+  },
+  {
+   "uid": "etenders:181475",
+   "source": "etenders_portal",
+   "source_id": "181475",
+   "tender_no": "ECR/F/01/12/2026",
+   "title": "APPOINTMENT OF SERVICE PROVIDER FOR MINOR STATION BUILDING REFURBISHMENT AT PORT ELIZABETH STATION FOR A PERIOD OF 3 MONTHS AT PRASA IN THE EASTERN CAPE REGION",
+   "entity": "Passenger Rail Agency of South Africa",
+   "province": "Eastern Cape",
+   "category": "Services: Building",
+   "tender_type": "Request for Quotation",
+   "conditions": "BID RESPONSE DOCUMENTS MUST BE DEPOSITED IN THE BID BOX SITUATED AT (STREET ADDRESS) AND MUST ALSO SIGN THE SUBMISSION REGISTER 8 STATION STREET, PRASA REGIONAL OFFICE EAST LONDON Electronic submissions will not be considered Bidders must sign the submission register at SCM offices - face brick building",
+   "delivery_location": "Strand Street -Port Elizabeth -Port Elizabeth -6001",
+   "published_at": "2026-12-07T00:00:00+02:00",
+   "closing_at": "2027-01-15T12:00:00+02:00",
+   "briefing_session": true,
+   "briefing_compulsory": true,
+   "briefing_at": "2026-12-15T10:00:00+02:00",
+   "briefing_venue": "Port Elizabeth Train station",
+   "contact_person": "Luleka Mtyala",
+   "contact_email": "Luleka.mtyala@prasa.com",
+   "contact_phone": "043-700-2169",
+   "e_submission": false,
+   "documents": [
+    {
+     "name": "RFQ for Minor Station Building Refurbishment at Port Elizabeth Station Prasa in the Eastern Cape Region _.pdf",
+     "url": "https://www.etenders.gov.za/home/Download?blobName=e806fb8f-7650-40d4-b7b9-8f3725435f0d.pdf&downloadedFileName=RFQ%20for%20Minor%20Station%20Building%20Refurbishment%20at%20Port%20Elizabeth%20Station%20Prasa%20in%20the%20Eastern%20Cape%20Region%20_.pdf"
+    },
+    {
+     "name": "Annexure A_BOQ.pdf",
+     "url": "https://www.etenders.gov.za/home/Download?blobName=1334f879-13ff-4000-8116-a6464a04b0bf.pdf&downloadedFileName=Annexure%20A_BOQ.pdf"
+    }
+   ],
+   "url": "https://www.etenders.gov.za/Home/opportunities?id=1",
+   "cidb_required": [],
+   "score": 15,
+   "band": "Low",
+   "services_matched": [
+    "building maintenance / repairs"
+   ],
+   "reasons": [
+    "Related work: building maintenance / repairs",
+    "Category: Services: Building",
+    "No CIDB grading mentioned in the advert",
+    "Request for Quotation (+5)",
+    "Compulsory briefing was on 15 Dec 10:00: missed"
+   ],
+   "flags": [
+    "briefing_missed"
+   ],
+   "excluded": false,
+   "first_seen_at": "2026-12-07T17:57:09+02:00",
    "notified_at": null
   },
   {
@@ -2142,86 +2047,6 @@
    ],
    "excluded": false,
    "first_seen_at": "2026-11-30T17:57:25+02:00",
-   "notified_at": null
-  },
-  {
-   "uid": "etenders:178437",
-   "source": "etenders_portal",
-   "source_id": "178437",
-   "tender_no": "E3809DXMPOU",
-   "title": "The Provision of Core Technical Services (Mechanical Building Maintenance Services) on as and when required basis) in LimLanga cluster- Mpumalanga for a period of 60 Month",
-   "entity": "ESKOM",
-   "province": "Mpumalanga",
-   "category": "Other service activities",
-   "tender_type": "Request for Bid(Open-Tender)",
-   "conditions": null,
-   "delivery_location": "LimLanga cluster- Mpumalanga-Mpumalanga areas Limpopo areas-Mpumalanga areas Limpopo areas-0699",
-   "published_at": "2026-11-16T00:00:00+02:00",
-   "closing_at": "2026-12-15T10:00:00+02:00",
-   "briefing_session": true,
-   "briefing_compulsory": false,
-   "briefing_at": null,
-   "briefing_venue": "Venue: Online – Microsoft Team LinkJoin: https://teams.microsoft.com/meet/3210409538683484?p=vrLIzZX",
-   "contact_person": "Janine Kiet",
-   "contact_email": "kietjc@eskom.co.za",
-   "contact_phone": "083-463-2108",
-   "e_submission": false,
-   "documents": [
-    {
-     "name": "Mechanical  Maintenance   tender requirements_.pdf",
-     "url": "https://www.etenders.gov.za/home/Download?blobName=f8f0a1c0-06da-4f93-907a-293b1b0a8d74.pdf&downloadedFileName=Mechanical%20%20Maintenance%20%20%20tender%20requirements_.pdf"
-    },
-    {
-     "name": "Invitation to Tender (ITT)  .pdf",
-     "url": "https://www.etenders.gov.za/home/Download?blobName=809ef9de-7d4a-4ed0-bfa9-2db766053793.pdf&downloadedFileName=Invitation%20to%20Tender%20%28ITT%29%20%20.pdf"
-    },
-    {
-     "name": "SDL&I Strategy Setting Bidders 2026.pdf",
-     "url": "https://www.etenders.gov.za/home/Download?blobName=80c55bd8-a4fc-4a2d-946d-345b90111ff6.pdf&downloadedFileName=SDL%26I%20Strategy%20Setting%20Bidders%202026.pdf"
-    },
-    {
-     "name": "NEC Mechanical building maintenance services to Eskom Distribution Property Management facilities at MOU Lowveld Zone(1).docx 2026.pdf",
-     "url": "https://www.etenders.gov.za/home/Download?blobName=3abf2dd3-00d7-48d9-ae9c-6b2e6e1f4db8.pdf&downloadedFileName=NEC%20Mechanical%20building%20maintenance%20services%20to%20Eskom%20Distribution%20Property%20Management%20facilities%20at%20MOU%20Lowveld%20Zone%281%29.docx%202026.pdf"
-    },
-    {
-     "name": "technical evaluation .pdf 2026.pdf",
-     "url": "https://www.etenders.gov.za/home/Download?blobName=316820cc-abfc-425b-a7e4-7bd662c835ee.pdf&downloadedFileName=technical%20evaluation%20.pdf%202026.pdf"
-    },
-    {
-     "name": "240-77471499 Annexure B Eskom Acknowledgement Form for OHS Legal and Other Requirements - Rev 4.pdf",
-     "url": "https://www.etenders.gov.za/home/Download?blobName=4421b7ba-9c7b-455a-b752-a6684e6194b2.pdf&downloadedFileName=240-77471499%20Annexure%20B%20Eskom%20Acknowledgement%20Form%20for%20OHS%20Legal%20and%20Other%20Requirements%20-%20Rev%204.pdf"
-    },
-    {
-     "name": "QUALITY 2026.zip",
-     "url": "https://www.etenders.gov.za/home/Download?blobName=6ff7bab7-183b-49f3-89b1-e755cb388989.zip&downloadedFileName=QUALITY%202026.zip"
-    },
-    {
-     "name": "Mechanical Building Maitenance Environmental Tender Requirements Aug 2026.pdf",
-     "url": "https://www.etenders.gov.za/home/Download?blobName=ed391173-e0b7-4d8c-90e8-e87bc48f846e.pdf&downloadedFileName=Mechanical%20Building%20Maitenance%20Environmental%20Tender%20Requirements%20Aug%202026.pdf"
-    },
-    {
-     "name": "NEC-Mechanical building maintenance services to Eskom Distribution Property Management facilities at MOU Highveld Zone(1).docx 2026.pdf",
-     "url": "https://www.etenders.gov.za/home/Download?blobName=90f67d3c-ea6d-4942-b958-edd3d86d509a.pdf&downloadedFileName=NEC-Mechanical%20building%20maintenance%20services%20to%20Eskom%20Distribution%20Property%20Management%20facilities%20at%20MOU%20Highveld%20Zone%281%29.docx%202026.pdf"
-    }
-   ],
-   "url": "https://www.etenders.gov.za/Home/opportunities?id=1",
-   "cidb_required": [],
-   "score": 5,
-   "band": "Low",
-   "services_matched": [
-    "building maintenance / repairs"
-   ],
-   "reasons": [
-    "Related work: building maintenance / repairs",
-    "Mainly another trade (electrical / plumbing / mechanical...)",
-    "No CIDB grading mentioned in the advert",
-    "Closes 15 Dec 10:00"
-   ],
-   "flags": [
-    "closing_soon"
-   ],
-   "excluded": false,
-   "first_seen_at": "2026-11-25T09:56:53+02:00",
    "notified_at": null
   },
   {
