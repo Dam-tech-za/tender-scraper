@@ -1,12 +1,12 @@
 {
  "meta": {
-  "generated_at": "2026-12-15T10:28:06+02:00",
-  "open_tenders_scanned": 1591,
+  "generated_at": "2026-12-16T02:37:47+02:00",
+  "open_tenders_scanned": 1679,
   "sources": {
    "etenders_portal": {
     "ok": true,
-    "count": 1592,
-    "seconds": 5.5
+    "count": 1680,
+    "seconds": 6.3
    }
   },
   "company": "Damtech",
@@ -68,6 +68,51 @@
    "notified_at": null
   },
   {
+   "uid": "etenders:182551",
+   "source": "etenders_portal",
+   "source_id": "182551",
+   "tender_no": "E3998GXLPMAT",
+   "title": "Matimba Power Station High-Density Polyethylene Lined Dams Repairs.",
+   "entity": "ESKOM",
+   "province": "Limpopo",
+   "category": "Civil engineering",
+   "tender_type": "Request for Bid(Open-Tender)",
+   "conditions": null,
+   "delivery_location": "Matimba Power Station-Lephalale-Lephalale-0556",
+   "published_at": "2026-12-15T00:00:00+02:00",
+   "closing_at": "2027-02-03T10:00:00+02:00",
+   "briefing_session": false,
+   "briefing_compulsory": false,
+   "briefing_at": null,
+   "briefing_venue": null,
+   "contact_person": "Sharlotte  Masopoga",
+   "contact_email": "masopos@eskom.co.za",
+   "contact_phone": "014-763-8271",
+   "e_submission": false,
+   "documents": [
+    {
+     "name": "Replacement of the Hydrogen Generating Plant at Matimba Power Station..pdf",
+     "url": "https://www.etenders.gov.za/home/Download?blobName=24a9acb5-b1f0-43e5-8b4d-0de9f491b98f.pdf&downloadedFileName=Replacement%20of%20the%20Hydrogen%20Generating%20Plant%20at%20Matimba%20Power%20Station..pdf"
+    }
+   ],
+   "url": "https://www.etenders.gov.za/Home/opportunities?id=1",
+   "cidb_required": [],
+   "score": 75,
+   "band": "Hot",
+   "services_matched": [
+    "dam / pond repair or construction"
+   ],
+   "reasons": [
+    "Core service: dam / pond repair or construction",
+    "Category: Civil engineering",
+    "No CIDB grading mentioned in the advert"
+   ],
+   "flags": [],
+   "excluded": false,
+   "first_seen_at": "2026-12-16T02:37:47+02:00",
+   "notified_at": null
+  },
+  {
    "uid": "etenders:181899",
    "source": "etenders_portal",
    "source_id": "181899",
@@ -123,6 +168,168 @@
    "notified_at": null
   },
   {
+   "uid": "etenders:182521",
+   "source": "etenders_portal",
+   "source_id": "182521",
+   "tender_no": "E3977NTCSARE",
+   "title": "PROVISION OF SUPERVISION, LABOUR, EQUIPMENT AND MATERIAL REQUIRED FOR GENERAL BUILDING MAINTENANCE SERVICES FOR TRANSMISSION COMMERCIAL TELECOMS AND DEPOTS BUILDING IN THE WESTERN CAPE, ON AN AS AND WHEN REQUIRED BASIS FOR A PERIOD OF 60 MONTHS.",
+   "entity": "Eskom National Transmission Company of South Africa",
+   "province": "Western Cape",
+   "category": "Services: Building",
+   "tender_type": "Request for Bid(Open-Tender)",
+   "conditions": null,
+   "delivery_location": "National transmission of south africa-Germiston-Gauteng-1401",
+   "published_at": "2026-12-15T00:00:00+02:00",
+   "closing_at": "2027-01-25T10:00:00+02:00",
+   "briefing_session": true,
+   "briefing_compulsory": false,
+   "briefing_at": "2027-01-08T14:00:00+02:00",
+   "briefing_venue": "https://teams.microsoft.com/meet/325043553351062?p=RPkWze31WEkNfbejif",
+   "contact_person": "Ofhani Masakona",
+   "contact_email": "tshikoo@ntcsa.co.za",
+   "contact_phone": "013-297-9690",
+   "e_submission": false,
+   "documents": [
+    {
+     "name": "Gen Maintenance_240-180100129_ Enviromental Requirements Proforma.docx",
+     "url": "https://www.etenders.gov.za/home/Download?blobName=fd1f50b4-31f2-447e-b4dc-004a912a6b1e.docx&downloadedFileName=Gen%20Maintenance_240-180100129_%20Enviromental%20Requirements%20Proforma.docx"
+    },
+    {
+     "name": "240-77471499 Annexure B Eskom Acknowledgement Form for OHS Legal and Other Requirements - Rev 4.pdf",
+     "url": "https://www.etenders.gov.za/home/Download?blobName=b5dc9be1-d578-4f18-b674-07f22936f82a.pdf&downloadedFileName=240-77471499%20Annexure%20B%20Eskom%20Acknowledgement%20Form%20for%20OHS%20Legal%20and%20Other%20Requirements%20-%20Rev%204.pdf"
+    },
+    {
+     "name": "NEC3 Term Service Contract.doc",
+     "url": "https://www.etenders.gov.za/home/Download?blobName=de359232-57d7-49a3-b129-088b53e5ee8a.doc&downloadedFileName=NEC3%20Term%20Service%20Contract.doc"
+    },
+    {
+     "name": "240-105658000 SUPPLIER QUALITY MANAGEMENT SPEC REV4 FINAL 2026.pdf",
+     "url": "https://www.etenders.gov.za/home/Download?blobName=2aa18ed6-5608-4d8f-a66d-1d90aa4910c1.pdf&downloadedFileName=240-105658000%20SUPPLIER%20QUALITY%20MANAGEMENT%20SPEC%20REV4%20FINAL%202026.pdf"
+    },
+    {
+     "name": "Gen Maintenance_240-154832228 Tx Environmental Managemement Tender Returnable Doc.xls",
+     "url": "https://www.etenders.gov.za/home/Download?blobName=af72201e-e2b1-47b6-a2f6-1fe007cf3e7c.xls&downloadedFileName=Gen%20Maintenance_240-154832228%20Tx%20Environmental%20Managemement%20Tender%20Returnable%20Doc.xls"
+    },
+    {
+     "name": "Safety,_Health,_Environment_and_Quality_(SHEQ)_Policy.pdf",
+     "url": "https://www.etenders.gov.za/home/Download?blobName=433ce73e-89d7-455f-a85f-246b548b7221.pdf&downloadedFileName=Safety%2C_Health%2C_Environment_and_Quality_%28SHEQ%29_Policy.pdf"
+    },
+    {
+     "name": "240-68099512 Form A Rev 10 _General Building Maintenance.pdf",
+     "url": "https://www.etenders.gov.za/home/Download?blobName=1bad483b-dc4e-4c0c-97b9-2b177c67aa15.pdf&downloadedFileName=240-68099512%20Form%20A%20Rev%2010%20_General%20Building%20Maintenance.pdf"
+    },
+    {
+     "name": "Quality_General Building Maintenance Services._List of Tender Returnables_Cat 3_ Rev 7.pdf",
+     "url": "https://www.etenders.gov.za/home/Download?blobName=84d29677-e2b6-443c-aca9-3672bb1e8417.pdf&downloadedFileName=Quality_General%20Building%20Maintenance%20Services._List%20of%20Tender%20Returnables_Cat%203_%20Rev%207.pdf"
+    },
+    {
+     "name": "Signed Specifications.pdf",
+     "url": "https://www.etenders.gov.za/home/Download?blobName=a15b299a-70e8-46df-abd4-3a5d6abff23b.pdf&downloadedFileName=Signed%20Specifications.pdf"
+    },
+    {
+     "name": "32-95 rev 9.pdf",
+     "url": "https://www.etenders.gov.za/home/Download?blobName=cc41ca52-9772-4dc8-aab5-46a163ad6c26.pdf&downloadedFileName=32-95%20rev%209.pdf"
+    },
+    {
+     "name": "Supplier PAYE Questionnaire.pdf",
+     "url": "https://www.etenders.gov.za/home/Download?blobName=af231e0f-edf7-48eb-bb58-511a50cb3e73.pdf&downloadedFileName=Supplier%20PAYE%20Questionnaire.pdf"
+    },
+    {
+     "name": "Final SHEQ specification for Provision of Western Cape General Building Maintenance Services Rev 1.pdf",
+     "url": "https://www.etenders.gov.za/home/Download?blobName=181eb188-fe26-4f54-a031-5644c84d132d.pdf&downloadedFileName=Final%20SHEQ%20specification%20for%20Provision%20of%20Western%20Cape%20General%20Building%20Maintenance%20Services%20Rev%201.pdf"
+    },
+    {
+     "name": "240-109253698 CQP Template 2021 (4).docx",
+     "url": "https://www.etenders.gov.za/home/Download?blobName=e35c0b31-3a7f-47e3-8607-5a9a7410344c.docx&downloadedFileName=240-109253698%20CQP%20Template%202021%20%284%29.docx"
+    },
+    {
+     "name": "559-343110581_Post contract award SHEQ Requirement Western Cape General Building Maintenance Services.pdf",
+     "url": "https://www.etenders.gov.za/home/Download?blobName=9aae077c-e4be-4ce6-b8af-5e76c05c26b9.pdf&downloadedFileName=559-343110581_Post%20contract%20award%20SHEQ%20Requirement%20Western%20Cape%20General%20Building%20Maintenance%20Services.pdf"
+    },
+    {
+     "name": "240-68099512 Form A Rev 10 _General Building Maintenance (1).pdf",
+     "url": "https://www.etenders.gov.za/home/Download?blobName=30e98692-94ad-40f2-adc1-5efe9e838542.pdf&downloadedFileName=240-68099512%20Form%20A%20Rev%2010%20_General%20Building%20Maintenance%20%281%29.pdf"
+    },
+    {
+     "name": "240-109253302 _ Quality Control Plan or Inspection Test Plan (QCP or ITP) rev 2 (2).docx",
+     "url": "https://www.etenders.gov.za/home/Download?blobName=76def811-8236-4794-bd5c-60bd96818931.docx&downloadedFileName=240-109253302%20_%20Quality%20Control%20Plan%20or%20Inspection%20Test%20Plan%20%28QCP%20or%20ITP%29%20rev%202%20%282%29.docx"
+    },
+    {
+     "name": "NTCSA Non-Disclosure Agreement (NDA) Vendors.docx",
+     "url": "https://www.etenders.gov.za/home/Download?blobName=06c45752-a337-4890-905c-661e387c2cd2.docx&downloadedFileName=NTCSA%20Non-Disclosure%20Agreement%20%28NDA%29%20Vendors.docx"
+    },
+    {
+     "name": "Western Cape, General Building Maintenance and Services Project OHS Tender Evaluation.pdf",
+     "url": "https://www.etenders.gov.za/home/Download?blobName=be0ccfa3-2ed1-4d48-a11b-67ce8a712cea.pdf&downloadedFileName=Western%20Cape%2C%20General%20Building%20Maintenance%20and%20Services%20Project%20OHS%20Tender%20Evaluation.pdf"
+    },
+    {
+     "name": "240-105658000 SUPPLIER QUALITY MANAGEMENT SPEC REV4 FINAL 2026 (3).pdf",
+     "url": "https://www.etenders.gov.za/home/Download?blobName=712846f8-e25b-4065-8b62-8dedcbd7ccdb.pdf&downloadedFileName=240-105658000%20SUPPLIER%20QUALITY%20MANAGEMENT%20SPEC%20REV4%20FINAL%202026%20%283%29.pdf"
+    },
+    {
+     "name": "Safety_Health_Environment_and_Quality_(SHEQ)_Policy Rev 5.pdf",
+     "url": "https://www.etenders.gov.za/home/Download?blobName=ff69a44e-320e-4d5c-bd5a-8fdb061c3f8e.pdf&downloadedFileName=Safety_Health_Environment_and_Quality_%28SHEQ%29_Policy%20Rev%205.pdf"
+    },
+    {
+     "name": "AM OHS Contractor Baseline risk assessment 27 July 2026 (2).xlsx",
+     "url": "https://www.etenders.gov.za/home/Download?blobName=0206609b-6648-4e57-b086-97e69e25bda9.xlsx&downloadedFileName=AM%20OHS%20Contractor%20Baseline%20risk%20assessment%2027%20July%202026%20%282%29.xlsx"
+    },
+    {
+     "name": "Contract and Contractor OHS Management.pdf",
+     "url": "https://www.etenders.gov.za/home/Download?blobName=ebead4b2-7d40-4ce5-9798-a0bd84235f95.pdf&downloadedFileName=Contract%20and%20Contractor%20OHS%20Management.pdf"
+    },
+    {
+     "name": "Technical Evaluation Scoring Form_Building Maintenance Contract_30112026.pdf",
+     "url": "https://www.etenders.gov.za/home/Download?blobName=d6a9b138-6b1b-43bd-a1d7-a329aa94d72c.pdf&downloadedFileName=Technical%20Evaluation%20Scoring%20Form_Building%20Maintenance%20Contract_30112026.pdf"
+    },
+    {
+     "name": "240-109253698 CQP Template 2021.docx",
+     "url": "https://www.etenders.gov.za/home/Download?blobName=8f3555c5-5926-441a-a2ee-a8c58b0d8cbc.docx&downloadedFileName=240-109253698%20CQP%20Template%202021.docx"
+    },
+    {
+     "name": "20261214_NTCSA Invitation_to_Tender_(ITT)_ General Maintenance- with new update Western Cape.pdf",
+     "url": "https://www.etenders.gov.za/home/Download?blobName=942bd33a-d6fc-4385-9a73-c0531ca0ead5.pdf&downloadedFileName=20261214_NTCSA%20Invitation_to_Tender_%28ITT%29_%20General%20Maintenance-%20with%20new%20update%20Western%20Cape.pdf"
+    },
+    {
+     "name": "Supplier PAYE Questionnaire.pdf",
+     "url": "https://www.etenders.gov.za/home/Download?blobName=2b33e689-9a8d-4b2f-81de-c2ad5faa1799.pdf&downloadedFileName=Supplier%20PAYE%20Questionnaire.pdf"
+    },
+    {
+     "name": "240-109253302 _ Quality Control Plan or Inspection Test Plan (QCP or ITP) rev 2.docx",
+     "url": "https://www.etenders.gov.za/home/Download?blobName=5183b613-559f-4d1c-9566-c3da18129b51.docx&downloadedFileName=240-109253302%20_%20Quality%20Control%20Plan%20or%20Inspection%20Test%20Plan%20%28QCP%20or%20ITP%29%20rev%202.docx"
+    },
+    {
+     "name": "Environmental Requirements for Contractors and or Suppliers.pdf",
+     "url": "https://www.etenders.gov.za/home/Download?blobName=e570f54f-adcb-46db-9d41-caafc878b5c8.pdf&downloadedFileName=Environmental%20Requirements%20for%20Contractors%20and%20or%20Suppliers.pdf"
+    },
+    {
+     "name": "Western Cape_Building Maintenance  Pricelist.xlsx",
+     "url": "https://www.etenders.gov.za/home/Download?blobName=bf338be4-368d-447e-ad71-d89a4ed2f94f.xlsx&downloadedFileName=Western%20Cape_Building%20Maintenance%20%20Pricelist.xlsx"
+    },
+    {
+     "name": "Final General Maintenance.docx",
+     "url": "https://www.etenders.gov.za/home/Download?blobName=341c6cb9-0519-46fe-8cda-ed56c1be8194.docx&downloadedFileName=Final%20General%20Maintenance.docx"
+    }
+   ],
+   "url": "https://www.etenders.gov.za/Home/opportunities?id=1",
+   "cidb_required": [],
+   "score": 65,
+   "band": "Strong",
+   "services_matched": [
+    "building maintenance / repairs"
+   ],
+   "reasons": [
+    "Related work: building maintenance / repairs",
+    "Category: Services: Building",
+    "Preferred province: Western Cape",
+    "No CIDB grading mentioned in the advert"
+   ],
+   "flags": [],
+   "excluded": false,
+   "first_seen_at": "2026-12-16T02:37:47+02:00",
+   "notified_at": null
+  },
+  {
    "uid": "etenders:179190",
    "source": "etenders_portal",
    "source_id": "179190",
@@ -173,6 +380,101 @@
    ],
    "excluded": false,
    "first_seen_at": "2026-11-25T09:56:53+02:00",
+   "notified_at": null
+  },
+  {
+   "uid": "etenders:182316",
+   "source": "etenders_portal",
+   "source_id": "182316",
+   "tender_no": "IZIKO-GBM-09/2026",
+   "title": "TENDER TO APPOINT A CONTRACTOR FOR GENERAL BUILDING MAINTENANCE FOR A PERIOD OF 3 YEARS.",
+   "entity": "Iziko Museums of Cape Town",
+   "province": "Western Cape",
+   "category": "Services: Building",
+   "tender_type": "Request for Bid(Open-Tender)",
+   "conditions": "Bids together with all accompanying documentation to be submitted into the tender box at Iziko South African Museum, 25 Queen Victoria Street Cape Town 8001 Bidders to submit an original document plus two (2) copies of the original document of which one must be in soft copy format (USB Memory Stick)",
+   "delivery_location": "25 Queen Victoria Street-CAPE TOWN-CAPE TOWN-8000",
+   "published_at": "2026-12-15T00:00:00+02:00",
+   "closing_at": "2027-02-23T11:00:00+02:00",
+   "briefing_session": false,
+   "briefing_compulsory": false,
+   "briefing_at": null,
+   "briefing_venue": null,
+   "contact_person": "Morgan Andrews",
+   "contact_email": "mandrews@iziko.org.za",
+   "contact_phone": "079-333-4171",
+   "e_submission": false,
+   "documents": [
+    {
+     "name": "Genera Building Maintenance Tender.pdf",
+     "url": "https://www.etenders.gov.za/home/Download?blobName=f050b9a4-800e-47c5-93b7-b9b1ccfed6f2.pdf&downloadedFileName=Genera%20Building%20Maintenance%20Tender.pdf"
+    }
+   ],
+   "url": "https://www.etenders.gov.za/Home/opportunities?id=1",
+   "cidb_required": [],
+   "score": 65,
+   "band": "Strong",
+   "services_matched": [
+    "building maintenance / repairs"
+   ],
+   "reasons": [
+    "Related work: building maintenance / repairs",
+    "Category: Services: Building",
+    "Preferred province: Western Cape",
+    "No CIDB grading mentioned in the advert"
+   ],
+   "flags": [],
+   "excluded": false,
+   "first_seen_at": "2026-12-16T02:37:47+02:00",
+   "notified_at": null
+  },
+  {
+   "uid": "etenders:182516",
+   "source": "etenders_portal",
+   "source_id": "182516",
+   "tender_no": "REQ0000002540",
+   "title": "Appointment of the Service Provider for repair and maintenance of the CCTV System at Public Protector South Africa: Head Office",
+   "entity": "Public Protector South Africa",
+   "province": "Gauteng",
+   "category": "Security and investigation activities",
+   "tender_type": "Request for Quotation",
+   "conditions": null,
+   "delivery_location": "175 Lunnon Street-Pretoria-Hillcrest-0083",
+   "published_at": "2026-12-15T00:00:00+02:00",
+   "closing_at": "2027-01-18T11:00:00+02:00",
+   "briefing_session": true,
+   "briefing_compulsory": true,
+   "briefing_at": "2027-01-11T11:00:00+02:00",
+   "briefing_venue": "Public Protector South Africa, 175 Lunnon Road, Hillcrest Office Park, Pretoria",
+   "contact_person": "Kgomotso Kgopotse",
+   "contact_email": "kgomotsok@pprotect.org",
+   "contact_phone": "012-366-7008",
+   "e_submission": false,
+   "documents": [
+    {
+     "name": "Specification  Repair  Maintenance of CCTV System for PPSA.pdf",
+     "url": "https://www.etenders.gov.za/home/Download?blobName=db6f49c7-4042-439a-a20f-2193d0f839f4.pdf&downloadedFileName=Specification%20%20Repair%20%20Maintenance%20of%20CCTV%20System%20for%20PPSA.pdf"
+    }
+   ],
+   "url": "https://www.etenders.gov.za/Home/opportunities?id=1",
+   "cidb_required": [],
+   "score": 60,
+   "band": "Strong",
+   "services_matched": [
+    "building maintenance / repairs"
+   ],
+   "reasons": [
+    "Related work: building maintenance / repairs",
+    "Preferred province: Gauteng",
+    "No CIDB grading mentioned in the advert",
+    "Request for Quotation (+5)",
+    "Compulsory briefing on 11 Jan 11:00"
+   ],
+   "flags": [
+    "briefing_compulsory"
+   ],
+   "excluded": false,
+   "first_seen_at": "2026-12-16T02:37:47+02:00",
    "notified_at": null
   },
   {
@@ -321,51 +623,6 @@
    "notified_at": null
   },
   {
-   "uid": "etenders:180607",
-   "source": "etenders_portal",
-   "source_id": "180607",
-   "tender_no": "ORTIA8300/2026/RFP",
-   "title": "REQUEST FOR PROPOSALS FOR THE PROVISION OF PROVISION OF SUPPLY, DELIVERY AND OFFLOADING OF GENERAL BUILDING MAINTENANCE SPARES AND MATERIALS AS AND WHEN NEEDED/REQUIRED",
-   "entity": "Airports Company of South Africa",
-   "province": "Gauteng",
-   "category": "Other service activities",
-   "tender_type": "Request for Proposal",
-   "conditions": null,
-   "delivery_location": "1 Jones Road-Kempton Park-Gauteng-1632",
-   "published_at": "2026-11-30T00:00:00+02:00",
-   "closing_at": "2027-01-13T11:00:00+02:00",
-   "briefing_session": true,
-   "briefing_compulsory": false,
-   "briefing_at": "2026-12-09T10:00:00+02:00",
-   "briefing_venue": "https://teams.microsoft.com/meet/3162384692576711?p=KXJiNqO07J7TWrvw11",
-   "contact_person": "Portia Motsieloa",
-   "contact_email": "Portia.Motsieloa@airports.co.za",
-   "contact_phone": "011-723-1400",
-   "e_submission": false,
-   "documents": [
-    {
-     "name": "RFP - Supply Delivery and Offloading of Spares and Materials (Final).pdf",
-     "url": "https://www.etenders.gov.za/home/Download?blobName=52bfd8b7-e0c3-47c2-b975-0b6b38d10829.pdf&downloadedFileName=RFP%20-%20Supply%20Delivery%20and%20Offloading%20of%20Spares%20and%20Materials%20%28Final%29.pdf"
-    }
-   ],
-   "url": "https://www.etenders.gov.za/Home/opportunities?id=1",
-   "cidb_required": [],
-   "score": 55,
-   "band": "Possible",
-   "services_matched": [
-    "building maintenance / repairs"
-   ],
-   "reasons": [
-    "Related work: building maintenance / repairs",
-    "Preferred province: Gauteng",
-    "No CIDB grading mentioned in the advert"
-   ],
-   "flags": [],
-   "excluded": false,
-   "first_seen_at": "2026-12-01T01:59:52+02:00",
-   "notified_at": null
-  },
-  {
    "uid": "etenders:180703",
    "source": "etenders_portal",
    "source_id": "180703",
@@ -409,6 +666,860 @@
    "flags": [],
    "excluded": false,
    "first_seen_at": "2026-12-02T00:58:22+02:00",
+   "notified_at": null
+  },
+  {
+   "uid": "etenders:180607",
+   "source": "etenders_portal",
+   "source_id": "180607",
+   "tender_no": "ORTIA8300/2026/RFP",
+   "title": "REQUEST FOR PROPOSALS FOR THE PROVISION OF PROVISION OF SUPPLY, DELIVERY AND OFFLOADING OF GENERAL BUILDING MAINTENANCE SPARES AND MATERIALS AS AND WHEN NEEDED/REQUIRED",
+   "entity": "Airports Company of South Africa",
+   "province": "Gauteng",
+   "category": "Other service activities",
+   "tender_type": "Request for Proposal",
+   "conditions": null,
+   "delivery_location": "1 Jones Road-Kempton Park-Gauteng-1632",
+   "published_at": "2026-11-30T00:00:00+02:00",
+   "closing_at": "2027-01-29T11:00:00+02:00",
+   "briefing_session": true,
+   "briefing_compulsory": false,
+   "briefing_at": "2026-12-09T10:00:00+02:00",
+   "briefing_venue": "https://teams.microsoft.com/meet/3162384692576711?p=KXJiNqO07J7TWrvw11",
+   "contact_person": "Portia Motsieloa",
+   "contact_email": "Portia.Motsieloa@airports.co.za",
+   "contact_phone": "011-723-1400",
+   "e_submission": false,
+   "documents": [
+    {
+     "name": "RFP - Supply Delivery and Offloading of Spares and Materials (Final).pdf",
+     "url": "https://www.etenders.gov.za/home/Download?blobName=52bfd8b7-e0c3-47c2-b975-0b6b38d10829.pdf&downloadedFileName=RFP%20-%20Supply%20Delivery%20and%20Offloading%20of%20Spares%20and%20Materials%20%28Final%29.pdf"
+    },
+    {
+     "name": "RFP - Supply Delivery and Offloading of Spares and Materials (Revised).pdf",
+     "url": "https://www.etenders.gov.za/home/Download?blobName=d43ed2f5-b323-4f23-9f00-19d3ec53a4d1.pdf&downloadedFileName=RFP%20-%20Supply%20Delivery%20and%20Offloading%20of%20Spares%20and%20Materials%20%28Revised%29.pdf"
+    },
+    {
+     "name": "ORTIA8300 2026 RFP - Addendum 1 Supply,Delivery and Offloading of Spares.pdf",
+     "url": "https://www.etenders.gov.za/home/Download?blobName=12532cb5-8183-4c67-b2f8-b1ea70e7d02b.pdf&downloadedFileName=ORTIA8300%202026%20RFP%20-%20Addendum%201%20Supply%2CDelivery%20and%20Offloading%20of%20Spares.pdf"
+    },
+    {
+     "name": "Notice of Extension - ORTIA8300 2026 RFP.pdf",
+     "url": "https://www.etenders.gov.za/home/Download?blobName=731da8d1-4648-459d-a0eb-fd881e6e489a.pdf&downloadedFileName=Notice%20of%20Extension%20-%20ORTIA8300%202026%20RFP.pdf"
+    }
+   ],
+   "url": "https://www.etenders.gov.za/Home/opportunities?id=1",
+   "cidb_required": [],
+   "score": 55,
+   "band": "Possible",
+   "services_matched": [
+    "building maintenance / repairs"
+   ],
+   "reasons": [
+    "Related work: building maintenance / repairs",
+    "Preferred province: Gauteng",
+    "No CIDB grading mentioned in the advert"
+   ],
+   "flags": [],
+   "excluded": false,
+   "first_seen_at": "2026-12-01T01:59:52+02:00",
+   "notified_at": null
+  },
+  {
+   "uid": "etenders:182485",
+   "source": "etenders_portal",
+   "source_id": "182485",
+   "tender_no": "E4024NTCSARE",
+   "title": "PROVISION OF SUPERVISION, LABOUR, EQUIPMENT AND MATERIAL REQUIRED FOR GENERAL BUILDING MAINTENANCE SERVICES FOR TRANSMISSION COMMERCIAL TELECOMS AND DEPOTS BUILDING IN THE FREE STATE, ON AN AS AND WHEN REQUIRED BASIS FOR A PERIOD OF 60 MONTHS.",
+   "entity": "Eskom National Transmission Company of South Africa",
+   "province": "Northern Cape",
+   "category": "Services: Building",
+   "tender_type": "Request for Bid(Open-Tender)",
+   "conditions": null,
+   "delivery_location": "National transmission of south africa-Germiston-Gauteng-1401",
+   "published_at": "2026-12-15T00:00:00+02:00",
+   "closing_at": "2027-01-25T10:00:00+02:00",
+   "briefing_session": true,
+   "briefing_compulsory": false,
+   "briefing_at": "2027-01-11T11:00:00+02:00",
+   "briefing_venue": "https://teams.microsoft.com/meet/3238254104168335?p=1uywMHiXWt8z8BL8pK",
+   "contact_person": "Ofhani Masakona",
+   "contact_email": "tshikoo@ntcsa.co.za",
+   "contact_phone": "013-297-9690",
+   "e_submission": false,
+   "documents": [
+    {
+     "name": "Gen Maintenance_240-154832228 Tx Environmental Managemement Tender Returnable Doc.xls",
+     "url": "https://www.etenders.gov.za/home/Download?blobName=fac4001d-24fa-490d-b15b-0e9e7e51584e.xls&downloadedFileName=Gen%20Maintenance_240-154832228%20Tx%20Environmental%20Managemement%20Tender%20Returnable%20Doc.xls"
+    },
+    {
+     "name": "240-68099512 Form A Rev 10 _General Building Maintenance.pdf",
+     "url": "https://www.etenders.gov.za/home/Download?blobName=61161e28-a611-4f80-b8cd-3a9c60fa47bc.pdf&downloadedFileName=240-68099512%20Form%20A%20Rev%2010%20_General%20Building%20Maintenance.pdf"
+    },
+    {
+     "name": "559-343110581_Post contract award SHEQ Requirement Western Cape General Building Maintenance Services.pdf",
+     "url": "https://www.etenders.gov.za/home/Download?blobName=dbd76559-3f5b-4f2e-a16e-4408bd76c512.pdf&downloadedFileName=559-343110581_Post%20contract%20award%20SHEQ%20Requirement%20Western%20Cape%20General%20Building%20Maintenance%20Services.pdf"
+    },
+    {
+     "name": "Safety_Health_Environment_and_Quality_(SHEQ)_Policy Rev 5.pdf",
+     "url": "https://www.etenders.gov.za/home/Download?blobName=bbacdc0f-e4a4-4d4a-9bce-464ab6221cfb.pdf&downloadedFileName=Safety_Health_Environment_and_Quality_%28SHEQ%29_Policy%20Rev%205.pdf"
+    },
+    {
+     "name": "240-109253302 _ Quality Control Plan or Inspection Test Plan (QCP or ITP) rev 2.docx",
+     "url": "https://www.etenders.gov.za/home/Download?blobName=16963087-0e3e-4d67-a61d-4a8b88745789.docx&downloadedFileName=240-109253302%20_%20Quality%20Control%20Plan%20or%20Inspection%20Test%20Plan%20%28QCP%20or%20ITP%29%20rev%202.docx"
+    },
+    {
+     "name": "240-109253698 CQP Template 2021.docx",
+     "url": "https://www.etenders.gov.za/home/Download?blobName=529604d0-6201-4a27-8f96-4d94184d2548.docx&downloadedFileName=240-109253698%20CQP%20Template%202021.docx"
+    },
+    {
+     "name": "20261215_NTCSA Invitation_to_Tender_(ITT)_ General Maintenance- with new update Free State rev.pdf",
+     "url": "https://www.etenders.gov.za/home/Download?blobName=2e00b3ae-a2be-48bc-84f4-4e4ad5993843.pdf&downloadedFileName=20261215_NTCSA%20Invitation_to_Tender_%28ITT%29_%20General%20Maintenance-%20with%20new%20update%20Free%20State%20rev.pdf"
+    },
+    {
+     "name": "Free State_Building Maintenance  Pricelist.xlsx",
+     "url": "https://www.etenders.gov.za/home/Download?blobName=bf7dce7e-5755-4cb7-90a9-513f1f8b0a27.xlsx&downloadedFileName=Free%20State_Building%20Maintenance%20%20Pricelist.xlsx"
+    },
+    {
+     "name": "AM OHS Contractor Baseline risk assessment 27 July 2026 (2).xlsx",
+     "url": "https://www.etenders.gov.za/home/Download?blobName=d535dcf1-577e-4c93-97d3-63d98f5abca6.xlsx&downloadedFileName=AM%20OHS%20Contractor%20Baseline%20risk%20assessment%2027%20July%202026%20%282%29.xlsx"
+    },
+    {
+     "name": "Quality_General Building Maintenance Services._List of Tender Returnables_Cat 3_ Rev 7.pdf",
+     "url": "https://www.etenders.gov.za/home/Download?blobName=eeec1463-8b59-4871-bfed-6c795b1f7bc3.pdf&downloadedFileName=Quality_General%20Building%20Maintenance%20Services._List%20of%20Tender%20Returnables_Cat%203_%20Rev%207.pdf"
+    },
+    {
+     "name": "NTCSA Non-Disclosure Agreement (NDA) Vendors.docx",
+     "url": "https://www.etenders.gov.za/home/Download?blobName=1db7c52c-ab7b-4713-8e28-77f6396d434e.docx&downloadedFileName=NTCSA%20Non-Disclosure%20Agreement%20%28NDA%29%20Vendors.docx"
+    },
+    {
+     "name": "240-105658000 SUPPLIER QUALITY MANAGEMENT SPEC REV4 FINAL 2026 (3).pdf",
+     "url": "https://www.etenders.gov.za/home/Download?blobName=5b5a60dd-8aff-4d90-bc97-803908b18dd1.pdf&downloadedFileName=240-105658000%20SUPPLIER%20QUALITY%20MANAGEMENT%20SPEC%20REV4%20FINAL%202026%20%283%29.pdf"
+    },
+    {
+     "name": "Final General Maintenance.docx",
+     "url": "https://www.etenders.gov.za/home/Download?blobName=3f101e8f-4afc-4e86-88fc-8051353430a0.docx&downloadedFileName=Final%20General%20Maintenance.docx"
+    },
+    {
+     "name": "Safety,_Health,_Environment_and_Quality_(SHEQ)_Policy.pdf",
+     "url": "https://www.etenders.gov.za/home/Download?blobName=ed2afc94-6d81-4225-9ed2-8272d230950b.pdf&downloadedFileName=Safety%2C_Health%2C_Environment_and_Quality_%28SHEQ%29_Policy.pdf"
+    },
+    {
+     "name": "240-109253698 CQP Template 2021 (4).docx",
+     "url": "https://www.etenders.gov.za/home/Download?blobName=ce148d94-9116-466f-81d6-8973f5ab03c4.docx&downloadedFileName=240-109253698%20CQP%20Template%202021%20%284%29.docx"
+    },
+    {
+     "name": "32-95 rev 9.pdf",
+     "url": "https://www.etenders.gov.za/home/Download?blobName=e288042d-8c67-4975-b69c-8b8aa71a58b5.pdf&downloadedFileName=32-95%20rev%209.pdf"
+    },
+    {
+     "name": "240-105658000 SUPPLIER QUALITY MANAGEMENT SPEC REV4 FINAL 2026.pdf",
+     "url": "https://www.etenders.gov.za/home/Download?blobName=b7ce673e-5585-4a38-8de7-946e70ca2420.pdf&downloadedFileName=240-105658000%20SUPPLIER%20QUALITY%20MANAGEMENT%20SPEC%20REV4%20FINAL%202026.pdf"
+    },
+    {
+     "name": "240-68099512 Form A Rev 10 _General Building Maintenance (1).pdf",
+     "url": "https://www.etenders.gov.za/home/Download?blobName=11e52468-0081-4cad-925e-9c28f3673e9d.pdf&downloadedFileName=240-68099512%20Form%20A%20Rev%2010%20_General%20Building%20Maintenance%20%281%29.pdf"
+    },
+    {
+     "name": "Environmental Requirements for Contractors and or Suppliers.pdf",
+     "url": "https://www.etenders.gov.za/home/Download?blobName=d0199e35-5e61-49b9-9527-a28f1990a966.pdf&downloadedFileName=Environmental%20Requirements%20for%20Contractors%20and%20or%20Suppliers.pdf"
+    },
+    {
+     "name": "Contract and Contractor OHS Management.pdf",
+     "url": "https://www.etenders.gov.za/home/Download?blobName=176528f3-b885-4a7f-b512-a5029791efcf.pdf&downloadedFileName=Contract%20and%20Contractor%20OHS%20Management.pdf"
+    },
+    {
+     "name": "240-77471499 Annexure B Eskom Acknowledgement Form for OHS Legal and Other Requirements - Rev 4.pdf",
+     "url": "https://www.etenders.gov.za/home/Download?blobName=52c0f47e-53e7-4e26-8923-a5db04dd40b3.pdf&downloadedFileName=240-77471499%20Annexure%20B%20Eskom%20Acknowledgement%20Form%20for%20OHS%20Legal%20and%20Other%20Requirements%20-%20Rev%204.pdf"
+    },
+    {
+     "name": "Gen Maintenance_240-180100129_ Enviromental Requirements Proforma.docx",
+     "url": "https://www.etenders.gov.za/home/Download?blobName=fb02d282-fbbe-4d5c-bec9-b21e03347628.docx&downloadedFileName=Gen%20Maintenance_240-180100129_%20Enviromental%20Requirements%20Proforma.docx"
+    },
+    {
+     "name": "Western Cape, General Building Maintenance and Services Project OHS Tender Evaluation.pdf",
+     "url": "https://www.etenders.gov.za/home/Download?blobName=2230ad8c-4a44-4ab2-85ec-c6036439ffb1.pdf&downloadedFileName=Western%20Cape%2C%20General%20Building%20Maintenance%20and%20Services%20Project%20OHS%20Tender%20Evaluation.pdf"
+    },
+    {
+     "name": "NEC3 Term Service Contract.doc",
+     "url": "https://www.etenders.gov.za/home/Download?blobName=cb1acd62-f55f-4f2e-9c82-db483e2ebb6c.doc&downloadedFileName=NEC3%20Term%20Service%20Contract.doc"
+    },
+    {
+     "name": "Technical Evaluation Scoring Form_Building Maintenance Contract_30112026.pdf",
+     "url": "https://www.etenders.gov.za/home/Download?blobName=c013a204-e491-4258-955e-dea355f61fe1.pdf&downloadedFileName=Technical%20Evaluation%20Scoring%20Form_Building%20Maintenance%20Contract_30112026.pdf"
+    },
+    {
+     "name": "Final SHEQ specification for Provision of Western Cape General Building Maintenance Services Rev 1.pdf",
+     "url": "https://www.etenders.gov.za/home/Download?blobName=c9d88db5-0526-4422-a271-df4bde0ce8cc.pdf&downloadedFileName=Final%20SHEQ%20specification%20for%20Provision%20of%20Western%20Cape%20General%20Building%20Maintenance%20Services%20Rev%201.pdf"
+    },
+    {
+     "name": "240-109253302 _ Quality Control Plan or Inspection Test Plan (QCP or ITP) rev 2 (2).docx",
+     "url": "https://www.etenders.gov.za/home/Download?blobName=423db3aa-f612-4b4f-b448-eef6b4f4eab0.docx&downloadedFileName=240-109253302%20_%20Quality%20Control%20Plan%20or%20Inspection%20Test%20Plan%20%28QCP%20or%20ITP%29%20rev%202%20%282%29.docx"
+    }
+   ],
+   "url": "https://www.etenders.gov.za/Home/opportunities?id=1",
+   "cidb_required": [],
+   "score": 50,
+   "band": "Possible",
+   "services_matched": [
+    "building maintenance / repairs"
+   ],
+   "reasons": [
+    "Related work: building maintenance / repairs",
+    "Category: Services: Building",
+    "No CIDB grading mentioned in the advert"
+   ],
+   "flags": [],
+   "excluded": false,
+   "first_seen_at": "2026-12-16T02:37:47+02:00",
+   "notified_at": null
+  },
+  {
+   "uid": "etenders:182517",
+   "source": "etenders_portal",
+   "source_id": "182517",
+   "tender_no": "E3976NTCSARE",
+   "title": "PROVISION OF SUPERVISION, LABOUR, EQUIPMENT AND MATERIAL REQUIRED FOR GENERAL BUILDING MAINTENANCE SERVICES FOR TRANSMISSION COMMERCIAL TELECOMS AND DEPOTS BUILDING IN THE EASTERN CAPE, ON AN AS AND WHEN REQUIRED BASIS FOR A PERIOD OF 60 MONTHS.",
+   "entity": "Eskom National Transmission Company of South Africa",
+   "province": "Eastern Cape",
+   "category": "Services: Building",
+   "tender_type": "Request for Bid(Open-Tender)",
+   "conditions": null,
+   "delivery_location": "National transmission of south africa-Germiston-Gauteng-1401",
+   "published_at": "2026-12-15T00:00:00+02:00",
+   "closing_at": "2027-01-25T10:00:00+02:00",
+   "briefing_session": true,
+   "briefing_compulsory": false,
+   "briefing_at": "2027-01-08T09:00:00+02:00",
+   "briefing_venue": "https://teams.microsoft.com/meet/34210280648931?p=RfPM7GsWcy5yW83Ln6",
+   "contact_person": "Ofhani Masakona",
+   "contact_email": "tshikoo@ntcsa.co.za",
+   "contact_phone": "013-297-9690",
+   "e_submission": false,
+   "documents": [
+    {
+     "name": "Environmental Requirements for Contractors and or Suppliers.pdf",
+     "url": "https://www.etenders.gov.za/home/Download?blobName=3774ad7e-c714-4f51-908d-03ff0e2da207.pdf&downloadedFileName=Environmental%20Requirements%20for%20Contractors%20and%20or%20Suppliers.pdf"
+    },
+    {
+     "name": "240-109253698 CQP Template 2021.docx",
+     "url": "https://www.etenders.gov.za/home/Download?blobName=5ad38e28-d8f4-4a39-994b-1601f22ea0f2.docx&downloadedFileName=240-109253698%20CQP%20Template%202021.docx"
+    },
+    {
+     "name": "240-109253302 _ Quality Control Plan or Inspection Test Plan (QCP or ITP) rev 2.docx",
+     "url": "https://www.etenders.gov.za/home/Download?blobName=4b0d0369-e75b-44cb-840d-30ccd5b280da.docx&downloadedFileName=240-109253302%20_%20Quality%20Control%20Plan%20or%20Inspection%20Test%20Plan%20%28QCP%20or%20ITP%29%20rev%202.docx"
+    },
+    {
+     "name": "240-105658000 SUPPLIER QUALITY MANAGEMENT SPEC REV4 FINAL 2026 (3).pdf",
+     "url": "https://www.etenders.gov.za/home/Download?blobName=60f741d6-c83f-4061-ace5-3269def813cf.pdf&downloadedFileName=240-105658000%20SUPPLIER%20QUALITY%20MANAGEMENT%20SPEC%20REV4%20FINAL%202026%20%283%29.pdf"
+    },
+    {
+     "name": "NTCSA_E-Tenderers E-Tendering Training Acknowledgement Form.docx",
+     "url": "https://www.etenders.gov.za/home/Download?blobName=d9a6d771-fa5e-4ff7-8de8-52f56991ef43.docx&downloadedFileName=NTCSA_E-Tenderers%20E-Tendering%20Training%20Acknowledgement%20Form.docx"
+    },
+    {
+     "name": "NTCSA_E-tendering Help Manual for supplier.docx",
+     "url": "https://www.etenders.gov.za/home/Download?blobName=6b5df914-cf5d-45a9-bc3d-5c5c04d66cde.docx&downloadedFileName=NTCSA_E-tendering%20Help%20Manual%20for%20supplier.docx"
+    },
+    {
+     "name": "Quality_General Building Maintenance Services._List of Tender Returnables_Cat 3_ Rev 7.pdf",
+     "url": "https://www.etenders.gov.za/home/Download?blobName=5f33e1ea-5b07-43b4-8ce0-5c5e5e59d4c4.pdf&downloadedFileName=Quality_General%20Building%20Maintenance%20Services._List%20of%20Tender%20Returnables_Cat%203_%20Rev%207.pdf"
+    },
+    {
+     "name": "Safety,_Health,_Environment_and_Quality_(SHEQ)_Policy.pdf",
+     "url": "https://www.etenders.gov.za/home/Download?blobName=be5a0259-3284-4178-b1e7-5e31464c8e90.pdf&downloadedFileName=Safety%2C_Health%2C_Environment_and_Quality_%28SHEQ%29_Policy.pdf"
+    },
+    {
+     "name": "Final General Maintenance.docx",
+     "url": "https://www.etenders.gov.za/home/Download?blobName=a92f2469-83c7-473c-bde6-670ec6365683.docx&downloadedFileName=Final%20General%20Maintenance.docx"
+    },
+    {
+     "name": "240-68099512 Form A Rev 10 _General Building Maintenance.pdf",
+     "url": "https://www.etenders.gov.za/home/Download?blobName=68ecc424-8ef7-4091-96eb-6de4f560bb15.pdf&downloadedFileName=240-68099512%20Form%20A%20Rev%2010%20_General%20Building%20Maintenance.pdf"
+    },
+    {
+     "name": "240-68099512 Form A Rev 10 _General Building Maintenance (1).pdf",
+     "url": "https://www.etenders.gov.za/home/Download?blobName=2c8b54b9-9694-476a-be3a-767dcb8caca4.pdf&downloadedFileName=240-68099512%20Form%20A%20Rev%2010%20_General%20Building%20Maintenance%20%281%29.pdf"
+    },
+    {
+     "name": "Supplier PAYE Questionnaire.pdf",
+     "url": "https://www.etenders.gov.za/home/Download?blobName=87fdff67-1166-49fd-9e6d-885776915765.pdf&downloadedFileName=Supplier%20PAYE%20Questionnaire.pdf"
+    },
+    {
+     "name": "Eastern Cape_Building Maintenance  Pricelist.xlsx",
+     "url": "https://www.etenders.gov.za/home/Download?blobName=0aa5f42a-3e9f-48bd-8876-91ea7de371c3.xlsx&downloadedFileName=Eastern%20Cape_Building%20Maintenance%20%20Pricelist.xlsx"
+    },
+    {
+     "name": "NEC3 Term Service Contract.doc",
+     "url": "https://www.etenders.gov.za/home/Download?blobName=7e3940df-0c0b-4d7b-b240-9f1583570821.doc&downloadedFileName=NEC3%20Term%20Service%20Contract.doc"
+    },
+    {
+     "name": "240-109253302 _ Quality Control Plan or Inspection Test Plan (QCP or ITP) rev 2 (2).docx",
+     "url": "https://www.etenders.gov.za/home/Download?blobName=788165a7-399c-458c-a2e7-a7ff9311a6db.docx&downloadedFileName=240-109253302%20_%20Quality%20Control%20Plan%20or%20Inspection%20Test%20Plan%20%28QCP%20or%20ITP%29%20rev%202%20%282%29.docx"
+    },
+    {
+     "name": "240-109253698 CQP Template 2021 (4).docx",
+     "url": "https://www.etenders.gov.za/home/Download?blobName=8f6da7ee-e06d-4183-92c3-b41598eb94ca.docx&downloadedFileName=240-109253698%20CQP%20Template%202021%20%284%29.docx"
+    },
+    {
+     "name": "20261215_NTCSA Invitation_to_Tender_(ITT)_ General Maintenance- with new update  Cape.pdf",
+     "url": "https://www.etenders.gov.za/home/Download?blobName=35389551-b4a3-4249-8b58-bb40c932a05d.pdf&downloadedFileName=20261215_NTCSA%20Invitation_to_Tender_%28ITT%29_%20General%20Maintenance-%20with%20new%20update%20%20Cape.pdf"
+    },
+    {
+     "name": "Supplier PAYE Questionnaire.pdf",
+     "url": "https://www.etenders.gov.za/home/Download?blobName=261cd320-5f8e-485c-baf1-c66ccca85508.pdf&downloadedFileName=Supplier%20PAYE%20Questionnaire.pdf"
+    },
+    {
+     "name": "Technical Evaluation Scoring Form_Building Maintenance Contract_30112026.pdf",
+     "url": "https://www.etenders.gov.za/home/Download?blobName=3cd5e7df-7af9-489c-ab08-c7066d61994e.pdf&downloadedFileName=Technical%20Evaluation%20Scoring%20Form_Building%20Maintenance%20Contract_30112026.pdf"
+    },
+    {
+     "name": "240-105658000 SUPPLIER QUALITY MANAGEMENT SPEC REV4 FINAL 2026.pdf",
+     "url": "https://www.etenders.gov.za/home/Download?blobName=c88d6a73-6b61-4ffb-93bd-c8a18fcdd899.pdf&downloadedFileName=240-105658000%20SUPPLIER%20QUALITY%20MANAGEMENT%20SPEC%20REV4%20FINAL%202026.pdf"
+    },
+    {
+     "name": "NTCSA Non-Disclosure Agreement (NDA) Vendors.docx",
+     "url": "https://www.etenders.gov.za/home/Download?blobName=d3240e16-e473-4fb3-8f5e-d5bd972e35eb.docx&downloadedFileName=NTCSA%20Non-Disclosure%20Agreement%20%28NDA%29%20Vendors.docx"
+    },
+    {
+     "name": "Gen Maintenance_240-154832228 Tx Environmental Managemement Tender Returnable Doc.xls",
+     "url": "https://www.etenders.gov.za/home/Download?blobName=ae9fd851-1138-47b0-8e91-ed674f30e2b0.xls&downloadedFileName=Gen%20Maintenance_240-154832228%20Tx%20Environmental%20Managemement%20Tender%20Returnable%20Doc.xls"
+    },
+    {
+     "name": "Gen Maintenance_240-180100129_ Enviromental Requirements Proforma.docx",
+     "url": "https://www.etenders.gov.za/home/Download?blobName=d812167e-9a98-488c-9a61-f2e58de4618e.docx&downloadedFileName=Gen%20Maintenance_240-180100129_%20Enviromental%20Requirements%20Proforma.docx"
+    },
+    {
+     "name": "RE__20261214_NTCSA_Invitation_to_Tender_(ITT)__General_Maintenance-_with_new_update_North_West.zip",
+     "url": "https://www.etenders.gov.za/home/Download?blobName=f8d782e5-0b41-44a2-b7ff-f58cd5c246e4.zip&downloadedFileName=RE__20261214_NTCSA_Invitation_to_Tender_%28ITT%29__General_Maintenance-_with_new_update_North_West.zip"
+    }
+   ],
+   "url": "https://www.etenders.gov.za/Home/opportunities?id=1",
+   "cidb_required": [],
+   "score": 50,
+   "band": "Possible",
+   "services_matched": [
+    "building maintenance / repairs"
+   ],
+   "reasons": [
+    "Related work: building maintenance / repairs",
+    "Category: Services: Building",
+    "No CIDB grading mentioned in the advert"
+   ],
+   "flags": [],
+   "excluded": false,
+   "first_seen_at": "2026-12-16T02:37:47+02:00",
+   "notified_at": null
+  },
+  {
+   "uid": "etenders:182478",
+   "source": "etenders_portal",
+   "source_id": "182478",
+   "tender_no": "E4023NTCSARE",
+   "title": "PROVISION OF SUPERVISION, LABOUR, EQUIPMENT AND MATERIAL REQUIRED FOR GENERAL BUILDING MAINTENANCE SERVICES FOR TRANSMISSION COMMERCIAL TELECOMS AND DEPOTS BUILDING IN THE NORTHERN CAPE, ON AN AS AND WHEN REQUIRED BASIS FOR A PERIOD OF 60 MONTHS",
+   "entity": "Eskom National Transmission Company of South Africa",
+   "province": "Northern Cape",
+   "category": "Services: Building",
+   "tender_type": "Request for Bid(Open-Tender)",
+   "conditions": null,
+   "delivery_location": "National transmission of south africa-Germiston-Gauteng-1401",
+   "published_at": "2026-12-15T00:00:00+02:00",
+   "closing_at": "2027-01-28T10:00:00+02:00",
+   "briefing_session": true,
+   "briefing_compulsory": false,
+   "briefing_at": "2027-01-11T09:00:00+02:00",
+   "briefing_venue": "Microsoft Teams meeting Join: https://teams.microsoft.com/meet/3662513252910071?p=g6IYw2QueprOKrvbB",
+   "contact_person": "Ofhani Masakona",
+   "contact_email": "tshikoo@ntcsa.co.za",
+   "contact_phone": "013-297-9690",
+   "e_submission": false,
+   "documents": [
+    {
+     "name": "240-77471499 Annexure B Eskom Acknowledgement Form for OHS Legal and Other Requirements - Rev 4.pdf",
+     "url": "https://www.etenders.gov.za/home/Download?blobName=dd98c455-c469-49b9-ba98-144e8c09dc01.pdf&downloadedFileName=240-77471499%20Annexure%20B%20Eskom%20Acknowledgement%20Form%20for%20OHS%20Legal%20and%20Other%20Requirements%20-%20Rev%204.pdf"
+    },
+    {
+     "name": "Safety_Health_Environment_and_Quality_(SHEQ)_Policy Rev 5.pdf",
+     "url": "https://www.etenders.gov.za/home/Download?blobName=2087cd79-d91a-4ad2-bf07-1c92236b4e52.pdf&downloadedFileName=Safety_Health_Environment_and_Quality_%28SHEQ%29_Policy%20Rev%205.pdf"
+    },
+    {
+     "name": "Technical Evaluation Scoring Form_Building Maintenance Contract_30112026.pdf",
+     "url": "https://www.etenders.gov.za/home/Download?blobName=06e69ac2-5669-45a5-8665-2470c6abd41e.pdf&downloadedFileName=Technical%20Evaluation%20Scoring%20Form_Building%20Maintenance%20Contract_30112026.pdf"
+    },
+    {
+     "name": "240-109253302 _ Quality Control Plan or Inspection Test Plan (QCP or ITP) rev 2.docx",
+     "url": "https://www.etenders.gov.za/home/Download?blobName=c284ed30-bb6a-4d5b-a014-2712937d848b.docx&downloadedFileName=240-109253302%20_%20Quality%20Control%20Plan%20or%20Inspection%20Test%20Plan%20%28QCP%20or%20ITP%29%20rev%202.docx"
+    },
+    {
+     "name": "240-109253302 _ Quality Control Plan or Inspection Test Plan (QCP or ITP) rev 2 (2).docx",
+     "url": "https://www.etenders.gov.za/home/Download?blobName=7d8e433d-b838-41f2-ab9f-279e6e68bfa4.docx&downloadedFileName=240-109253302%20_%20Quality%20Control%20Plan%20or%20Inspection%20Test%20Plan%20%28QCP%20or%20ITP%29%20rev%202%20%282%29.docx"
+    },
+    {
+     "name": "20261215_NTCSA Invitation_to_Tender_(ITT)_ General Maintenance- with new update Northern Cape.pdf",
+     "url": "https://www.etenders.gov.za/home/Download?blobName=5d886b80-a366-4637-aef4-2b0236454e9e.pdf&downloadedFileName=20261215_NTCSA%20Invitation_to_Tender_%28ITT%29_%20General%20Maintenance-%20with%20new%20update%20Northern%20Cape.pdf"
+    },
+    {
+     "name": "240-105658000 SUPPLIER QUALITY MANAGEMENT SPEC REV4 FINAL 2026.pdf",
+     "url": "https://www.etenders.gov.za/home/Download?blobName=3c7f23b0-8705-4570-9414-2d1857208b5a.pdf&downloadedFileName=240-105658000%20SUPPLIER%20QUALITY%20MANAGEMENT%20SPEC%20REV4%20FINAL%202026.pdf"
+    },
+    {
+     "name": "Safety_Health_Environment_and_Quality_(SHEQ)_Policy Rev 5.pdf",
+     "url": "https://www.etenders.gov.za/home/Download?blobName=4f5449c6-564c-424f-948c-470ec35f6e1f.pdf&downloadedFileName=Safety_Health_Environment_and_Quality_%28SHEQ%29_Policy%20Rev%205.pdf"
+    },
+    {
+     "name": "Final SHEQ specification for Provision of Western Cape General Building Maintenance Services Rev 1.pdf",
+     "url": "https://www.etenders.gov.za/home/Download?blobName=90fdf685-abef-4616-aafc-48124152ca33.pdf&downloadedFileName=Final%20SHEQ%20specification%20for%20Provision%20of%20Western%20Cape%20General%20Building%20Maintenance%20Services%20Rev%201.pdf"
+    },
+    {
+     "name": "240-109253698 CQP Template 2021.docx",
+     "url": "https://www.etenders.gov.za/home/Download?blobName=92f7f816-b2b8-4999-a144-4a6ec2402ccf.docx&downloadedFileName=240-109253698%20CQP%20Template%202021.docx"
+    },
+    {
+     "name": "240-109253698 CQP Template 2021 (4).docx",
+     "url": "https://www.etenders.gov.za/home/Download?blobName=d41d09b9-fb65-4803-96a5-4b48e8cc46ec.docx&downloadedFileName=240-109253698%20CQP%20Template%202021%20%284%29.docx"
+    },
+    {
+     "name": "240-105658000 SUPPLIER QUALITY MANAGEMENT SPEC REV4 FINAL 2026.pdf",
+     "url": "https://www.etenders.gov.za/home/Download?blobName=83a5a429-06f7-4901-bf51-4b5937ec6622.pdf&downloadedFileName=240-105658000%20SUPPLIER%20QUALITY%20MANAGEMENT%20SPEC%20REV4%20FINAL%202026.pdf"
+    },
+    {
+     "name": "Contract and Contractor OHS Management.pdf",
+     "url": "https://www.etenders.gov.za/home/Download?blobName=afbc0240-7254-414d-ae1b-4f79c440bc56.pdf&downloadedFileName=Contract%20and%20Contractor%20OHS%20Management.pdf"
+    },
+    {
+     "name": "Signed Specifications.pdf",
+     "url": "https://www.etenders.gov.za/home/Download?blobName=fdb6b9c4-3c9c-4897-a8e9-5492a446fb0d.pdf&downloadedFileName=Signed%20Specifications.pdf"
+    },
+    {
+     "name": "Contract and Contractor OHS Management.pdf",
+     "url": "https://www.etenders.gov.za/home/Download?blobName=5649fb85-9cf1-4c3f-bf62-5aad0a5cc34d.pdf&downloadedFileName=Contract%20and%20Contractor%20OHS%20Management.pdf"
+    },
+    {
+     "name": "240-105658000 SUPPLIER QUALITY MANAGEMENT SPEC REV4 FINAL 2026 (3).pdf",
+     "url": "https://www.etenders.gov.za/home/Download?blobName=47654aeb-05e9-431c-9611-5fc1774e6cd4.pdf&downloadedFileName=240-105658000%20SUPPLIER%20QUALITY%20MANAGEMENT%20SPEC%20REV4%20FINAL%202026%20%283%29.pdf"
+    },
+    {
+     "name": "Final SHEQ specification for Provision of Western Cape General Building Maintenance Services Rev 1.pdf",
+     "url": "https://www.etenders.gov.za/home/Download?blobName=71e1987f-58e4-4b22-be87-63cab38d6b20.pdf&downloadedFileName=Final%20SHEQ%20specification%20for%20Provision%20of%20Western%20Cape%20General%20Building%20Maintenance%20Services%20Rev%201.pdf"
+    },
+    {
+     "name": "32-95 rev 9.pdf",
+     "url": "https://www.etenders.gov.za/home/Download?blobName=0d78624b-d07c-4350-8d26-64ae7ddc1daf.pdf&downloadedFileName=32-95%20rev%209.pdf"
+    },
+    {
+     "name": "240-109253302 _ Quality Control Plan or Inspection Test Plan (QCP or ITP) rev 2.docx",
+     "url": "https://www.etenders.gov.za/home/Download?blobName=8721c758-42c0-4938-86fa-6ee0afb1f8b6.docx&downloadedFileName=240-109253302%20_%20Quality%20Control%20Plan%20or%20Inspection%20Test%20Plan%20%28QCP%20or%20ITP%29%20rev%202.docx"
+    },
+    {
+     "name": "Western Cape, General Building Maintenance and Services Project OHS Tender Evaluation.pdf",
+     "url": "https://www.etenders.gov.za/home/Download?blobName=f664be32-eb97-4cec-95b1-80c029692e1e.pdf&downloadedFileName=Western%20Cape%2C%20General%20Building%20Maintenance%20and%20Services%20Project%20OHS%20Tender%20Evaluation.pdf"
+    },
+    {
+     "name": "Final General Maintenance.docx",
+     "url": "https://www.etenders.gov.za/home/Download?blobName=dc76eb80-4cc9-4323-a510-82ad97259543.docx&downloadedFileName=Final%20General%20Maintenance.docx"
+    },
+    {
+     "name": "240-109253302 _ Quality Control Plan or Inspection Test Plan (QCP or ITP) rev 2 (2).docx",
+     "url": "https://www.etenders.gov.za/home/Download?blobName=95a9821e-6aa4-4a4e-8f1b-8eb58d3beeb8.docx&downloadedFileName=240-109253302%20_%20Quality%20Control%20Plan%20or%20Inspection%20Test%20Plan%20%28QCP%20or%20ITP%29%20rev%202%20%282%29.docx"
+    },
+    {
+     "name": "559-343110581_Post contract award SHEQ Requirement Western Cape General Building Maintenance Services.pdf",
+     "url": "https://www.etenders.gov.za/home/Download?blobName=4c10e8c3-59fb-42c1-b004-9706bf0e4262.pdf&downloadedFileName=559-343110581_Post%20contract%20award%20SHEQ%20Requirement%20Western%20Cape%20General%20Building%20Maintenance%20Services.pdf"
+    },
+    {
+     "name": "240-68099512 Form A Rev 10 _General Building Maintenance.pdf",
+     "url": "https://www.etenders.gov.za/home/Download?blobName=a9ec14aa-fcf7-4eb0-ae0e-973b24a7b521.pdf&downloadedFileName=240-68099512%20Form%20A%20Rev%2010%20_General%20Building%20Maintenance.pdf"
+    },
+    {
+     "name": "AM OHS Contractor Baseline risk assessment 27 July 2026 (2).xlsx",
+     "url": "https://www.etenders.gov.za/home/Download?blobName=e47e93c5-92d7-4e4f-a1c1-a5fd48037b0d.xlsx&downloadedFileName=AM%20OHS%20Contractor%20Baseline%20risk%20assessment%2027%20July%202026%20%282%29.xlsx"
+    },
+    {
+     "name": "240-68099512 Form A Rev 10 _General Building Maintenance.pdf",
+     "url": "https://www.etenders.gov.za/home/Download?blobName=4862c75c-e314-4aa1-9526-b171b77f7fe0.pdf&downloadedFileName=240-68099512%20Form%20A%20Rev%2010%20_General%20Building%20Maintenance.pdf"
+    },
+    {
+     "name": "240-77471499 Annexure B Eskom Acknowledgement Form for OHS Legal and Other Requirements - Rev 4.pdf",
+     "url": "https://www.etenders.gov.za/home/Download?blobName=d88cb0df-64cb-41c8-9ce8-b8b5ed0bee94.pdf&downloadedFileName=240-77471499%20Annexure%20B%20Eskom%20Acknowledgement%20Form%20for%20OHS%20Legal%20and%20Other%20Requirements%20-%20Rev%204.pdf"
+    },
+    {
+     "name": "240-109253698 CQP Template 2021.docx",
+     "url": "https://www.etenders.gov.za/home/Download?blobName=643dbffd-0717-4c35-8b0e-bd460d9630f1.docx&downloadedFileName=240-109253698%20CQP%20Template%202021.docx"
+    },
+    {
+     "name": "240-109253698 CQP Template 2021 (4).docx",
+     "url": "https://www.etenders.gov.za/home/Download?blobName=3f3fb752-3461-4341-b2a4-bdd08625bf94.docx&downloadedFileName=240-109253698%20CQP%20Template%202021%20%284%29.docx"
+    },
+    {
+     "name": "32-95 rev 9.pdf",
+     "url": "https://www.etenders.gov.za/home/Download?blobName=9a79d5a3-4232-4672-97a3-c0516bcb70eb.pdf&downloadedFileName=32-95%20rev%209.pdf"
+    },
+    {
+     "name": "Western Cape, General Building Maintenance and Services Project OHS Tender Evaluation.pdf",
+     "url": "https://www.etenders.gov.za/home/Download?blobName=ca62538f-e4d2-4297-8758-c31eb4ec7719.pdf&downloadedFileName=Western%20Cape%2C%20General%20Building%20Maintenance%20and%20Services%20Project%20OHS%20Tender%20Evaluation.pdf"
+    },
+    {
+     "name": "NTCSA Non-Disclosure Agreement (NDA) Vendors.docx",
+     "url": "https://www.etenders.gov.za/home/Download?blobName=4e1067c6-8492-4284-8a71-c872aa340bbe.docx&downloadedFileName=NTCSA%20Non-Disclosure%20Agreement%20%28NDA%29%20Vendors.docx"
+    },
+    {
+     "name": "Supplier PAYE Questionnaire.pdf",
+     "url": "https://www.etenders.gov.za/home/Download?blobName=cdf5fd2e-aabc-4da0-8827-ca7289971cee.pdf&downloadedFileName=Supplier%20PAYE%20Questionnaire.pdf"
+    },
+    {
+     "name": "240-105658000 SUPPLIER QUALITY MANAGEMENT SPEC REV4 FINAL 2026 (3).pdf",
+     "url": "https://www.etenders.gov.za/home/Download?blobName=eed6a77a-801e-445f-ae41-deaab94e3c33.pdf&downloadedFileName=240-105658000%20SUPPLIER%20QUALITY%20MANAGEMENT%20SPEC%20REV4%20FINAL%202026%20%283%29.pdf"
+    },
+    {
+     "name": "240-68099512 Form A Rev 10 _General Building Maintenance (1).pdf",
+     "url": "https://www.etenders.gov.za/home/Download?blobName=5a0465a7-af5a-44ed-8b00-e061b3033ef4.pdf&downloadedFileName=240-68099512%20Form%20A%20Rev%2010%20_General%20Building%20Maintenance%20%281%29.pdf"
+    },
+    {
+     "name": "559-343110581_Post contract award SHEQ Requirement Western Cape General Building Maintenance Services.pdf",
+     "url": "https://www.etenders.gov.za/home/Download?blobName=7dede90e-b196-49d2-9425-e9e1844307ad.pdf&downloadedFileName=559-343110581_Post%20contract%20award%20SHEQ%20Requirement%20Western%20Cape%20General%20Building%20Maintenance%20Services.pdf"
+    },
+    {
+     "name": "NEC3 Term Service Contract.doc",
+     "url": "https://www.etenders.gov.za/home/Download?blobName=310f41cc-219a-404b-b437-ed38c464f2ba.doc&downloadedFileName=NEC3%20Term%20Service%20Contract.doc"
+    },
+    {
+     "name": "Northern Cape_Building Maintenance  Pricelist .xlsx",
+     "url": "https://www.etenders.gov.za/home/Download?blobName=4a20eb57-0adc-4c12-86b4-ee554d58d432.xlsx&downloadedFileName=Northern%20Cape_Building%20Maintenance%20%20Pricelist%20.xlsx"
+    },
+    {
+     "name": "Technical Evaluation Scoring Form_Building Maintenance Contract_30112026.pdf",
+     "url": "https://www.etenders.gov.za/home/Download?blobName=e0ee520a-ac62-4c98-846e-f1951d767f14.pdf&downloadedFileName=Technical%20Evaluation%20Scoring%20Form_Building%20Maintenance%20Contract_30112026.pdf"
+    },
+    {
+     "name": "240-68099512 Form A Rev 10 _General Building Maintenance (1).pdf",
+     "url": "https://www.etenders.gov.za/home/Download?blobName=2ea7dbdc-b9c6-4532-af97-f7bef83bf586.pdf&downloadedFileName=240-68099512%20Form%20A%20Rev%2010%20_General%20Building%20Maintenance%20%281%29.pdf"
+    },
+    {
+     "name": "AM OHS Contractor Baseline risk assessment 27 July 2026 (2).xlsx",
+     "url": "https://www.etenders.gov.za/home/Download?blobName=d5a569e9-9442-40a2-8786-fd4b2aa2b75b.xlsx&downloadedFileName=AM%20OHS%20Contractor%20Baseline%20risk%20assessment%2027%20July%202026%20%282%29.xlsx"
+    }
+   ],
+   "url": "https://www.etenders.gov.za/Home/opportunities?id=1",
+   "cidb_required": [],
+   "score": 50,
+   "band": "Possible",
+   "services_matched": [
+    "building maintenance / repairs"
+   ],
+   "reasons": [
+    "Related work: building maintenance / repairs",
+    "Category: Services: Building",
+    "No CIDB grading mentioned in the advert"
+   ],
+   "flags": [],
+   "excluded": false,
+   "first_seen_at": "2026-12-16T02:37:47+02:00",
+   "notified_at": null
+  },
+  {
+   "uid": "etenders:182524",
+   "source": "etenders_portal",
+   "source_id": "182524",
+   "tender_no": "E4012NTCSARE",
+   "title": "PROVISION OF SUPERVISION, LABOUR, EQUIPMENT AND MATERIAL REQUIRED FOR GENERAL BUILDING MAINTENANCE SERVICES FOR TRANSMISSION COMMERCIAL TELECOMS AND DEPOTS BUILDING IN THE NORTH WEST, ON AN AS AND WHEN REQUIRED BASIS FOR A PERIOD OF 60 MONTHS.",
+   "entity": "Eskom National Transmission Company of South Africa",
+   "province": "North West",
+   "category": "Services: Building",
+   "tender_type": "Request for Bid(Open-Tender)",
+   "conditions": null,
+   "delivery_location": "National transmission of south africa-Germiston-Gauteng-1401",
+   "published_at": "2026-12-15T00:00:00+02:00",
+   "closing_at": "2027-01-28T10:00:00+02:00",
+   "briefing_session": true,
+   "briefing_compulsory": false,
+   "briefing_at": "2027-01-11T14:00:00+02:00",
+   "briefing_venue": "https://teams.microsoft.com/meet/344029758620966?p=a9zegIZ3BU1q8IbvRo",
+   "contact_person": "Ofhani Masakona",
+   "contact_email": "tshikoo@ntcsa.co.za",
+   "contact_phone": "013-297-9690",
+   "e_submission": false,
+   "documents": [
+    {
+     "name": "Final General Maintenance.docx",
+     "url": "https://www.etenders.gov.za/home/Download?blobName=31533da9-5d49-40b2-bec7-0b7cb3c558c9.docx&downloadedFileName=Final%20General%20Maintenance.docx"
+    },
+    {
+     "name": "AM OHS Contractor Baseline risk assessment 27 July 2026 (2).xlsx",
+     "url": "https://www.etenders.gov.za/home/Download?blobName=44848dfc-ff52-4aef-8f7e-187a8fc4b970.xlsx&downloadedFileName=AM%20OHS%20Contractor%20Baseline%20risk%20assessment%2027%20July%202026%20%282%29.xlsx"
+    },
+    {
+     "name": "Gen Maintenance_240-154832228 Tx Environmental Managemement Tender Returnable Doc.xls",
+     "url": "https://www.etenders.gov.za/home/Download?blobName=c7d841a8-2788-447c-a8d0-2485ed874926.xls&downloadedFileName=Gen%20Maintenance_240-154832228%20Tx%20Environmental%20Managemement%20Tender%20Returnable%20Doc.xls"
+    },
+    {
+     "name": "240-68099512 Form A Rev 10 _General Building Maintenance.pdf",
+     "url": "https://www.etenders.gov.za/home/Download?blobName=fbe33ec3-483b-40c4-b678-382908d1787d.pdf&downloadedFileName=240-68099512%20Form%20A%20Rev%2010%20_General%20Building%20Maintenance.pdf"
+    },
+    {
+     "name": "Final SHEQ specification for Provision of Western Cape General Building Maintenance Services Rev 1.pdf",
+     "url": "https://www.etenders.gov.za/home/Download?blobName=16aeae9f-db50-4e0d-850c-3d6e83f8c88e.pdf&downloadedFileName=Final%20SHEQ%20specification%20for%20Provision%20of%20Western%20Cape%20General%20Building%20Maintenance%20Services%20Rev%201.pdf"
+    },
+    {
+     "name": "240-105658000 SUPPLIER QUALITY MANAGEMENT SPEC REV4 FINAL 2026 (3).pdf",
+     "url": "https://www.etenders.gov.za/home/Download?blobName=0656360f-857c-4961-960c-3da11567217c.pdf&downloadedFileName=240-105658000%20SUPPLIER%20QUALITY%20MANAGEMENT%20SPEC%20REV4%20FINAL%202026%20%283%29.pdf"
+    },
+    {
+     "name": "240-68099512 Form A Rev 10 _General Building Maintenance (1).pdf",
+     "url": "https://www.etenders.gov.za/home/Download?blobName=61afa4f9-e314-4cf8-b86c-44ef3be6b261.pdf&downloadedFileName=240-68099512%20Form%20A%20Rev%2010%20_General%20Building%20Maintenance%20%281%29.pdf"
+    },
+    {
+     "name": "240-109253698 CQP Template 2021.docx",
+     "url": "https://www.etenders.gov.za/home/Download?blobName=2a7d88bd-4c7f-4c83-81ae-4bac0cc00d2d.docx&downloadedFileName=240-109253698%20CQP%20Template%202021.docx"
+    },
+    {
+     "name": "20261214_NTCSA Invitation_to_Tender_(ITT)_ General Maintenance- with new update North West.pdf",
+     "url": "https://www.etenders.gov.za/home/Download?blobName=ec6d0ecf-772b-41f8-9492-505b585df760.pdf&downloadedFileName=20261214_NTCSA%20Invitation_to_Tender_%28ITT%29_%20General%20Maintenance-%20with%20new%20update%20North%20West.pdf"
+    },
+    {
+     "name": "32-95 rev 9.pdf",
+     "url": "https://www.etenders.gov.za/home/Download?blobName=52292ce5-5460-4546-b6e3-5331d99ea7c1.pdf&downloadedFileName=32-95%20rev%209.pdf"
+    },
+    {
+     "name": "Supplier PAYE Questionnaire.pdf",
+     "url": "https://www.etenders.gov.za/home/Download?blobName=736f29bb-f95e-4968-8f95-558fea51f83d.pdf&downloadedFileName=Supplier%20PAYE%20Questionnaire.pdf"
+    },
+    {
+     "name": "240-109253698 CQP Template 2021 (4).docx",
+     "url": "https://www.etenders.gov.za/home/Download?blobName=efd7d5ae-84fa-4e95-9387-5945a8085a9f.docx&downloadedFileName=240-109253698%20CQP%20Template%202021%20%284%29.docx"
+    },
+    {
+     "name": "Gen Maintenance_240-180100129_ Enviromental Requirements Proforma.docx",
+     "url": "https://www.etenders.gov.za/home/Download?blobName=46ae30ba-8465-466a-8433-6f40a4d3eeba.docx&downloadedFileName=Gen%20Maintenance_240-180100129_%20Enviromental%20Requirements%20Proforma.docx"
+    },
+    {
+     "name": "Technical Evaluation Scoring Form_Building Maintenance Contract_30112026.pdf",
+     "url": "https://www.etenders.gov.za/home/Download?blobName=52ed183e-fe9e-4ade-b216-7f68045924a4.pdf&downloadedFileName=Technical%20Evaluation%20Scoring%20Form_Building%20Maintenance%20Contract_30112026.pdf"
+    },
+    {
+     "name": "NTCSA Non-Disclosure Agreement (NDA) Vendors.docx",
+     "url": "https://www.etenders.gov.za/home/Download?blobName=a8e4f31c-8ba5-44e1-810f-8cd97607e94b.docx&downloadedFileName=NTCSA%20Non-Disclosure%20Agreement%20%28NDA%29%20Vendors.docx"
+    },
+    {
+     "name": "Safety_Health_Environment_and_Quality_(SHEQ)_Policy Rev 5.pdf",
+     "url": "https://www.etenders.gov.za/home/Download?blobName=f72f41c4-fc6b-4d27-9564-9177d4976072.pdf&downloadedFileName=Safety_Health_Environment_and_Quality_%28SHEQ%29_Policy%20Rev%205.pdf"
+    },
+    {
+     "name": "Western Cape, General Building Maintenance and Services Project OHS Tender Evaluation.pdf",
+     "url": "https://www.etenders.gov.za/home/Download?blobName=26758285-f456-4803-b9da-925d6318c3ce.pdf&downloadedFileName=Western%20Cape%2C%20General%20Building%20Maintenance%20and%20Services%20Project%20OHS%20Tender%20Evaluation.pdf"
+    },
+    {
+     "name": "Safety,_Health,_Environment_and_Quality_(SHEQ)_Policy.pdf",
+     "url": "https://www.etenders.gov.za/home/Download?blobName=95a7c67a-92cc-4390-9ced-9942951d74cc.pdf&downloadedFileName=Safety%2C_Health%2C_Environment_and_Quality_%28SHEQ%29_Policy.pdf"
+    },
+    {
+     "name": "Contract and Contractor OHS Management.pdf",
+     "url": "https://www.etenders.gov.za/home/Download?blobName=e977977e-87c1-4d9f-877e-9b0896ef74ac.pdf&downloadedFileName=Contract%20and%20Contractor%20OHS%20Management.pdf"
+    },
+    {
+     "name": "Final General Maintenance.docx",
+     "url": "https://www.etenders.gov.za/home/Download?blobName=e71109b3-8d83-4e63-aa23-a05e8ac28991.docx&downloadedFileName=Final%20General%20Maintenance.docx"
+    },
+    {
+     "name": "240-77471499 Annexure B Eskom Acknowledgement Form for OHS Legal and Other Requirements - Rev 4.pdf",
+     "url": "https://www.etenders.gov.za/home/Download?blobName=942d6908-0bc9-454e-8ae4-aa13417a343d.pdf&downloadedFileName=240-77471499%20Annexure%20B%20Eskom%20Acknowledgement%20Form%20for%20OHS%20Legal%20and%20Other%20Requirements%20-%20Rev%204.pdf"
+    },
+    {
+     "name": "NEC3 Term Service Contract.doc",
+     "url": "https://www.etenders.gov.za/home/Download?blobName=24ec0c10-fd3c-49c1-b882-abae2789fca8.doc&downloadedFileName=NEC3%20Term%20Service%20Contract.doc"
+    },
+    {
+     "name": "240-109253302 _ Quality Control Plan or Inspection Test Plan (QCP or ITP) rev 2.docx",
+     "url": "https://www.etenders.gov.za/home/Download?blobName=c8711352-3c6b-4ab7-9d29-afb9553274bf.docx&downloadedFileName=240-109253302%20_%20Quality%20Control%20Plan%20or%20Inspection%20Test%20Plan%20%28QCP%20or%20ITP%29%20rev%202.docx"
+    },
+    {
+     "name": "North West_Building Maintenance  Pricelist.xlsx",
+     "url": "https://www.etenders.gov.za/home/Download?blobName=cd35568e-cdda-4415-b94f-c5649e83c64d.xlsx&downloadedFileName=North%20West_Building%20Maintenance%20%20Pricelist.xlsx"
+    },
+    {
+     "name": "Signed Specifications.pdf",
+     "url": "https://www.etenders.gov.za/home/Download?blobName=edacb158-d805-4c2b-b491-c6b18c991119.pdf&downloadedFileName=Signed%20Specifications.pdf"
+    },
+    {
+     "name": "240-105658000 SUPPLIER QUALITY MANAGEMENT SPEC REV4 FINAL 2026.pdf",
+     "url": "https://www.etenders.gov.za/home/Download?blobName=c0969c10-4dad-4c4a-9852-dd6900bdbb4e.pdf&downloadedFileName=240-105658000%20SUPPLIER%20QUALITY%20MANAGEMENT%20SPEC%20REV4%20FINAL%202026.pdf"
+    },
+    {
+     "name": "240-109253302 _ Quality Control Plan or Inspection Test Plan (QCP or ITP) rev 2 (2).docx",
+     "url": "https://www.etenders.gov.za/home/Download?blobName=9b00a26b-1d41-4e4f-8e23-e1cb414631d9.docx&downloadedFileName=240-109253302%20_%20Quality%20Control%20Plan%20or%20Inspection%20Test%20Plan%20%28QCP%20or%20ITP%29%20rev%202%20%282%29.docx"
+    },
+    {
+     "name": "Environmental Requirements for Contractors and or Suppliers.pdf",
+     "url": "https://www.etenders.gov.za/home/Download?blobName=550a2492-1518-46c5-b5b9-e50bd02294d5.pdf&downloadedFileName=Environmental%20Requirements%20for%20Contractors%20and%20or%20Suppliers.pdf"
+    },
+    {
+     "name": "NEC3 Term Service Contract.doc",
+     "url": "https://www.etenders.gov.za/home/Download?blobName=1c3cb961-4afd-4243-8da5-e6b393dbc4ee.doc&downloadedFileName=NEC3%20Term%20Service%20Contract.doc"
+    },
+    {
+     "name": "NTCSA Non-Disclosure Agreement (NDA) Vendors.docx",
+     "url": "https://www.etenders.gov.za/home/Download?blobName=c2531175-b838-4ce5-99d4-e71aee1deeea.docx&downloadedFileName=NTCSA%20Non-Disclosure%20Agreement%20%28NDA%29%20Vendors.docx"
+    },
+    {
+     "name": "20261214_NTCSA Invitation_to_Tender_(ITT)_ General Maintenance- with new update North West.pdf",
+     "url": "https://www.etenders.gov.za/home/Download?blobName=5ebdba31-7d19-48bf-8371-fe8d592f6817.pdf&downloadedFileName=20261214_NTCSA%20Invitation_to_Tender_%28ITT%29_%20General%20Maintenance-%20with%20new%20update%20North%20West.pdf"
+    },
+    {
+     "name": "559-343110581_Post contract award SHEQ Requirement Western Cape General Building Maintenance Services.pdf",
+     "url": "https://www.etenders.gov.za/home/Download?blobName=c630f941-093a-4982-a1f8-fef0ebcd2482.pdf&downloadedFileName=559-343110581_Post%20contract%20award%20SHEQ%20Requirement%20Western%20Cape%20General%20Building%20Maintenance%20Services.pdf"
+    }
+   ],
+   "url": "https://www.etenders.gov.za/Home/opportunities?id=1",
+   "cidb_required": [],
+   "score": 50,
+   "band": "Possible",
+   "services_matched": [
+    "building maintenance / repairs"
+   ],
+   "reasons": [
+    "Related work: building maintenance / repairs",
+    "Category: Services: Building",
+    "No CIDB grading mentioned in the advert"
+   ],
+   "flags": [],
+   "excluded": false,
+   "first_seen_at": "2026-12-16T02:37:47+02:00",
+   "notified_at": null
+  },
+  {
+   "uid": "etenders:182419",
+   "source": "etenders_portal",
+   "source_id": "182419",
+   "tender_no": "E2862GCDGXDUVR",
+   "title": "INSTALLATION OF ELEVATED DRAINS AT THE ASH DAM FOR A CONTRACT PERIOD OF TWELVE (12) MONTHS",
+   "entity": "ESKOM",
+   "province": "Mpumalanga",
+   "category": "Services: Civil",
+   "tender_type": "Request for Bid(Open-Tender)",
+   "conditions": null,
+   "delivery_location": "Old Bethal Road-Emalahleni-Witbank-1035",
+   "published_at": "2026-12-15T00:00:00+02:00",
+   "closing_at": "2027-02-02T10:00:00+02:00",
+   "briefing_session": true,
+   "briefing_compulsory": false,
+   "briefing_at": "2027-01-13T10:00:00+02:00",
+   "briefing_venue": "Microsoft Teams",
+   "contact_person": "Tshepiso Mahlake",
+   "contact_email": "mahlaktv@eskom.co.za",
+   "contact_phone": "013-690-0508",
+   "e_submission": false,
+   "documents": [
+    {
+     "name": "0.57-64409 Sht 03(rev1).pdf",
+     "url": "https://www.etenders.gov.za/home/Download?blobName=18f84559-c0c9-4070-90a3-02eda90a4e1d.pdf&downloadedFileName=0.57-64409%20Sht%2003%28rev1%29.pdf"
+    },
+    {
+     "name": "Annexure B (Safety) (1) (1) Rev 3 - Elevated Drains.pdf",
+     "url": "https://www.etenders.gov.za/home/Download?blobName=1edc1ff3-2bd3-4bce-9cf5-1e24d5ae47ae.pdf&downloadedFileName=Annexure%20B%20%28Safety%29%20%281%29%20%281%29%20Rev%203%20-%20Elevated%20Drains.pdf"
+    },
+    {
+     "name": "0.57-64409 Sht 02.pdf",
+     "url": "https://www.etenders.gov.za/home/Download?blobName=f32cc75b-e972-4e98-839b-29b0ea7ef516.pdf&downloadedFileName=0.57-64409%20Sht%2002.pdf"
+    },
+    {
+     "name": "Tender Technical Evaluation Strategy for Installation of elevated drains__.pdf",
+     "url": "https://www.etenders.gov.za/home/Download?blobName=1625a193-99cf-4ce0-8513-3bbd5af18b07.pdf&downloadedFileName=Tender%20Technical%20Evaluation%20Strategy%20for%20Installation%20of%20elevated%20drains__.pdf"
+    },
+    {
+     "name": "0.57-64408.pdf",
+     "url": "https://www.etenders.gov.za/home/Download?blobName=28391520-197d-4ffb-ba23-511049b901a7.pdf&downloadedFileName=0.57-64408.pdf"
+    },
+    {
+     "name": "SHE COSTING AS PER SCOPE-Installation of Elevated Drains at at Duvha Power Station_.xlsx",
+     "url": "https://www.etenders.gov.za/home/Download?blobName=e3654412-9c73-4954-aeeb-636eb1125387.xlsx&downloadedFileName=SHE%20COSTING%20AS%20PER%20SCOPE-Installation%20of%20Elevated%20Drains%20at%20at%20Duvha%20Power%20Station_.xlsx"
+    },
+    {
+     "name": "Scope of work for the installation of elevated drains at the ash dam_signed (002).pdf",
+     "url": "https://www.etenders.gov.za/home/Download?blobName=83cdedd2-3aee-4ba6-b49a-6db77259b888.pdf&downloadedFileName=Scope%20of%20work%20for%20the%20installation%20of%20elevated%20drains%20at%20the%20ash%20dam_signed%20%28002%29.pdf"
+    },
+    {
+     "name": "NEC ECSC3 for Elevated Drain.pdf",
+     "url": "https://www.etenders.gov.za/home/Download?blobName=8abab440-2bce-483d-9913-9b66b54cf747.pdf&downloadedFileName=NEC%20ECSC3%20for%20Elevated%20Drain.pdf"
+    },
+    {
+     "name": "SDLI Strategy Duvha Installation of Elevated Drains ...pdf",
+     "url": "https://www.etenders.gov.za/home/Download?blobName=90eb4578-80a3-465f-9aa1-c71a909968e3.pdf&downloadedFileName=SDLI%20Strategy%20Duvha%20Installation%20of%20Elevated%20Drains%20...pdf"
+    },
+    {
+     "name": "0.57-64409 Sht 01.pdf",
+     "url": "https://www.etenders.gov.za/home/Download?blobName=60f8f8ea-b80b-40f0-b15a-c7e6c828eec2.pdf&downloadedFileName=0.57-64409%20Sht%2001.pdf"
+    },
+    {
+     "name": "0.57-64409 Sht 07.pdf",
+     "url": "https://www.etenders.gov.za/home/Download?blobName=53db929c-80d9-44ea-be8c-ced12639cb1b.pdf&downloadedFileName=0.57-64409%20Sht%2007.pdf"
+    },
+    {
+     "name": "Invitation to Tender (ITT) for the Installation of Elevated Drains at the Ash Dam for Duvha Power Station - E2862GCDGXDUVR.pdf",
+     "url": "https://www.etenders.gov.za/home/Download?blobName=ab8a6d60-5987-4a09-9f3d-e80f54b87f33.pdf&downloadedFileName=Invitation%20to%20Tender%20%28ITT%29%20for%20the%20Installation%20of%20Elevated%20Drains%20at%20the%20Ash%20Dam%20for%20Duvha%20Power%20Station%20-%20E2862GCDGXDUVR.pdf"
+    }
+   ],
+   "url": "https://www.etenders.gov.za/Home/opportunities?id=1",
+   "cidb_required": [],
+   "score": 50,
+   "band": "Possible",
+   "services_matched": [
+    "polluted / ash dams (related)"
+   ],
+   "reasons": [
+    "Related work: polluted / ash dams (related)",
+    "Category: Services: Civil",
+    "No CIDB grading mentioned in the advert"
+   ],
+   "flags": [],
+   "excluded": false,
+   "first_seen_at": "2026-12-16T02:37:47+02:00",
+   "notified_at": null
+  },
+  {
+   "uid": "etenders:182332",
+   "source": "etenders_portal",
+   "source_id": "182332",
+   "tender_no": "THLM/SCM21/2025- 2026/WS05",
+   "title": "Appointment of a Panel of Contractors for Rehabilitation, Refurbishment and Maintenance of Water and Sanitation Infrastructure as and when Required for a Period of 36 Months – Civil Works (Re-Advert)",
+   "entity": "Thembisile Hani Local Municipality",
+   "province": "Mpumalanga",
+   "category": "Construction",
+   "tender_type": "Request for Bid(Open-Tender)",
+   "conditions": null,
+   "delivery_location": "Stand No. 24--Kwaggafontein-0458",
+   "published_at": "2026-12-15T00:00:00+02:00",
+   "closing_at": "2027-02-04T12:00:00+02:00",
+   "briefing_session": true,
+   "briefing_compulsory": true,
+   "briefing_at": "2027-01-14T10:00:00+02:00",
+   "briefing_venue": "Municipal Shelter",
+   "contact_person": "Ms. Sbongile Mtsweni",
+   "contact_email": "MtsweniS@thembisilehanilm.gov.za",
+   "contact_phone": "013-986-9107",
+   "e_submission": false,
+   "documents": [
+    {
+     "name": "Advert - 14 Dec 2026.pdf",
+     "url": "https://www.etenders.gov.za/home/Download?blobName=e61f457c-5b77-4df7-94b6-aa5dc1b937dd.pdf&downloadedFileName=Advert%20-%2014%20Dec%202026.pdf"
+    }
+   ],
+   "url": "https://www.etenders.gov.za/Home/opportunities?id=1",
+   "cidb_required": [],
+   "score": 50,
+   "band": "Possible",
+   "services_matched": [
+    "civil works"
+   ],
+   "reasons": [
+    "Related work: civil works",
+    "Category: Construction",
+    "No CIDB grading mentioned in the advert",
+    "Compulsory briefing on 14 Jan 10:00"
+   ],
+   "flags": [
+    "briefing_compulsory"
+   ],
+   "excluded": false,
+   "first_seen_at": "2026-12-16T02:37:47+02:00",
    "notified_at": null
   },
   {
@@ -574,50 +1685,6 @@
    ],
    "excluded": false,
    "first_seen_at": "2026-12-14T23:23:42+02:00",
-   "notified_at": null
-  },
-  {
-   "uid": "etenders:178333",
-   "source": "etenders_portal",
-   "source_id": "178333",
-   "tender_no": "BS13/10/2026",
-   "title": "RE - ADVERT: APPOINTMENT OF ONE ADDITIONAL SERVICE PROVIDER ON THE PANEL FOR THE REPAIR AND MAINTENANCE OF FIBRE NETWORK FOR A PERIOD OF THIRTY SIX (36) MONTHS AS AND WHEN REQUIRED",
-   "entity": "Steve Tshwete Local Municipality",
-   "province": "Mpumalanga",
-   "category": "Information and communication",
-   "tender_type": "Request for Bid(Open-Tender)",
-   "conditions": null,
-   "delivery_location": "CONER WALTER SISULU AND WANDERERS AVENUE-MIDDELBURG-MIDDELBURG-1050",
-   "published_at": "2026-11-16T00:00:00+02:00",
-   "closing_at": "2026-12-17T12:00:00+02:00",
-   "briefing_session": true,
-   "briefing_compulsory": false,
-   "briefing_at": "2026-12-01T10:00:00+02:00",
-   "briefing_venue": "Library Auditorium, Gerald Sekoto Library, Civic Center, Cnr Walter Sisulu & Wanderers, Middelburg",
-   "contact_person": "THABO TSHEKO",
-   "contact_email": "thabot@stlm.gov.za",
-   "contact_phone": "013-249-7367",
-   "e_submission": false,
-   "documents": [
-    {
-     "name": "advert 3 (1).pdf",
-     "url": "https://www.etenders.gov.za/home/Download?blobName=603711b6-e7a9-4f80-a0a9-eca5cde10f1f.pdf&downloadedFileName=advert%203%20%281%29.pdf"
-    }
-   ],
-   "url": "https://www.etenders.gov.za/Home/opportunities?id=1",
-   "cidb_required": [],
-   "score": 40,
-   "band": "Low",
-   "services_matched": [
-    "building maintenance / repairs"
-   ],
-   "reasons": [
-    "Related work: building maintenance / repairs",
-    "No CIDB grading mentioned in the advert"
-   ],
-   "flags": [],
-   "excluded": false,
-   "first_seen_at": "2026-11-25T09:56:53+02:00",
    "notified_at": null
   },
   {
@@ -809,6 +1876,53 @@
    "notified_at": null
   },
   {
+   "uid": "etenders:182279",
+   "source": "etenders_portal",
+   "source_id": "182279",
+   "tender_no": "E4008GXMPGRO",
+   "title": "Ash Dam CPTu. SCPTu and Geo-Technical Investigation",
+   "entity": "ESKOM",
+   "province": "Mpumalanga",
+   "category": "Architectural and engineering activities; technical testing and analysis",
+   "tender_type": "Request for Bid(Open-Tender)",
+   "conditions": null,
+   "delivery_location": "Grootvlei Power Station-Grootvlei-Grootvlei-2024",
+   "published_at": "2026-12-15T00:00:00+02:00",
+   "closing_at": "2027-03-30T11:00:00+02:00",
+   "briefing_session": true,
+   "briefing_compulsory": true,
+   "briefing_at": "2027-01-21T10:30:00+02:00",
+   "briefing_venue": "https://teams.microsoft.com/meet/3257998751370617?p=mkjyCmS9ceVStQKmeU",
+   "contact_person": "Nsukuzonke Buthelezi",
+   "contact_email": "ButhelN3@eskom.co.za",
+   "contact_phone": "017-779-8708",
+   "e_submission": false,
+   "documents": [
+    {
+     "name": "ITT Ash .pdf",
+     "url": "https://www.etenders.gov.za/home/Download?blobName=2d8c55cc-a665-4e5a-9096-c1c6ecaa7a3f.pdf&downloadedFileName=ITT%20Ash%20.pdf"
+    }
+   ],
+   "url": "https://www.etenders.gov.za/Home/opportunities?id=1",
+   "cidb_required": [],
+   "score": 40,
+   "band": "Low",
+   "services_matched": [
+    "polluted / ash dams (related)"
+   ],
+   "reasons": [
+    "Related work: polluted / ash dams (related)",
+    "No CIDB grading mentioned in the advert",
+    "Compulsory briefing on 21 Jan 10:30"
+   ],
+   "flags": [
+    "briefing_compulsory"
+   ],
+   "excluded": false,
+   "first_seen_at": "2026-12-16T02:37:47+02:00",
+   "notified_at": null
+  },
+  {
    "uid": "etenders:182125",
    "source": "etenders_portal",
    "source_id": "182125",
@@ -949,6 +2063,53 @@
    "notified_at": null
   },
   {
+   "uid": "etenders:178333",
+   "source": "etenders_portal",
+   "source_id": "178333",
+   "tender_no": "BS13/10/2026",
+   "title": "RE - ADVERT: APPOINTMENT OF ONE ADDITIONAL SERVICE PROVIDER ON THE PANEL FOR THE REPAIR AND MAINTENANCE OF FIBRE NETWORK FOR A PERIOD OF THIRTY SIX (36) MONTHS AS AND WHEN REQUIRED",
+   "entity": "Steve Tshwete Local Municipality",
+   "province": "Mpumalanga",
+   "category": "Information and communication",
+   "tender_type": "Request for Bid(Open-Tender)",
+   "conditions": null,
+   "delivery_location": "CONER WALTER SISULU AND WANDERERS AVENUE-MIDDELBURG-MIDDELBURG-1050",
+   "published_at": "2026-11-16T00:00:00+02:00",
+   "closing_at": "2026-12-17T12:00:00+02:00",
+   "briefing_session": true,
+   "briefing_compulsory": false,
+   "briefing_at": "2026-12-01T10:00:00+02:00",
+   "briefing_venue": "Library Auditorium, Gerald Sekoto Library, Civic Center, Cnr Walter Sisulu & Wanderers, Middelburg",
+   "contact_person": "THABO TSHEKO",
+   "contact_email": "thabot@stlm.gov.za",
+   "contact_phone": "013-249-7367",
+   "e_submission": false,
+   "documents": [
+    {
+     "name": "advert 3 (1).pdf",
+     "url": "https://www.etenders.gov.za/home/Download?blobName=603711b6-e7a9-4f80-a0a9-eca5cde10f1f.pdf&downloadedFileName=advert%203%20%281%29.pdf"
+    }
+   ],
+   "url": "https://www.etenders.gov.za/Home/opportunities?id=1",
+   "cidb_required": [],
+   "score": 30,
+   "band": "Low",
+   "services_matched": [
+    "building maintenance / repairs"
+   ],
+   "reasons": [
+    "Related work: building maintenance / repairs",
+    "No CIDB grading mentioned in the advert",
+    "Closes 17 Dec 12:00"
+   ],
+   "flags": [
+    "closing_soon"
+   ],
+   "excluded": false,
+   "first_seen_at": "2026-11-25T09:56:53+02:00",
+   "notified_at": null
+  },
+  {
    "uid": "etenders:181737",
    "source": "etenders_portal",
    "source_id": "181737",
@@ -992,56 +2153,6 @@
    "flags": [],
    "excluded": false,
    "first_seen_at": "2026-12-09T20:13:35+02:00",
-   "notified_at": null
-  },
-  {
-   "uid": "etenders:181668",
-   "source": "etenders_portal",
-   "source_id": "181668",
-   "tender_no": "RFQJW00106SM2026",
-   "title": "CLEANING AND DISINFECTION OF STATIONARY WATER STORAGE TANKS",
-   "entity": "Johannesburg Water",
-   "province": "Gauteng",
-   "category": "Other personal service activities",
-   "tender_type": "Request for Quotation",
-   "conditions": null,
-   "delivery_location": "65 Ntemi Piliso-Newtown -Johannesburg-2000",
-   "published_at": "2026-12-08T00:00:00+02:00",
-   "closing_at": "2026-12-15T16:00:00+02:00",
-   "briefing_session": false,
-   "briefing_compulsory": false,
-   "briefing_at": null,
-   "briefing_venue": null,
-   "contact_person": "Simphiwe Mdlalose",
-   "contact_email": "simphiwe.mdlalose@jwater.co.za",
-   "contact_phone": "011-688-1825",
-   "e_submission": true,
-   "documents": [
-    {
-     "name": "RFQJW00106SM2026-CLEANING AND DISINFECTION OF STATIONARY WATER STORAGE TANKS.pdf",
-     "url": "https://www.etenders.gov.za/home/Download?blobName=8e5e2986-196e-4e06-ba7c-eefdeeea9ae7.pdf&downloadedFileName=RFQJW00106SM2026-CLEANING%20AND%20DISINFECTION%20OF%20STATIONARY%20WATER%20STORAGE%20TANKS.pdf"
-    }
-   ],
-   "url": "https://www.etenders.gov.za/Home/opportunities?id=1",
-   "cidb_required": [],
-   "score": 25,
-   "band": "Low",
-   "services_matched": [
-    "water storage tanks"
-   ],
-   "reasons": [
-    "Related work: water storage tanks",
-    "Mainly another trade (electrical / plumbing / mechanical...)",
-    "Preferred province: Gauteng",
-    "No CIDB grading mentioned in the advert",
-    "Request for Quotation (+5)",
-    "Closes 15 Dec 16:00"
-   ],
-   "flags": [
-    "closing_soon"
-   ],
-   "excluded": false,
-   "first_seen_at": "2026-12-08T17:46:28+02:00",
    "notified_at": null
   },
   {
@@ -1142,63 +2253,6 @@
    ],
    "excluded": false,
    "first_seen_at": "2026-12-14T23:23:42+02:00",
-   "notified_at": null
-  },
-  {
-   "uid": "etenders:180809",
-   "source": "etenders_portal",
-   "source_id": "180809",
-   "tender_no": "T70-12-26",
-   "title": "APPOINTMENT OF A SPECIALIST WATERPROOFING CONTRACTOR FOR FLAT CONCRETE ROOF REPAIRS AND THE INSTALLATION OF STYRENE-BUTADIENE-STYRENE (SBS) TORCH-ON WATERPROOFING MEMBRANE SYSTEMS AT IDC HEAD OFFICE",
-   "entity": "Industrial Development Corporation of South Africa Limited",
-   "province": "Gauteng",
-   "category": "Services: Building",
-   "tender_type": "Request for Proposal",
-   "conditions": null,
-   "delivery_location": "19 Fredman Drive -Sandton-Johannesburg-2196",
-   "published_at": "2026-12-01T00:00:00+02:00",
-   "closing_at": "2026-12-15T11:00:00+02:00",
-   "briefing_session": true,
-   "briefing_compulsory": true,
-   "briefing_at": "2026-12-08T10:30:00+02:00",
-   "briefing_venue": "IDC Head office,19 Fredman Drive, Sandown, Sandton",
-   "contact_person": "Hlongwane Hleketa",
-   "contact_email": "hleketah@idc.co.za",
-   "contact_phone": "011-269-3032",
-   "e_submission": false,
-   "documents": [
-    {
-     "name": "T70-12-26 Roof Waterproofing.pdf",
-     "url": "https://www.etenders.gov.za/home/Download?blobName=08e1eca4-75c0-46d9-bf3f-11f79870cd57.pdf&downloadedFileName=T70-12-26%20Roof%20Waterproofing.pdf"
-    },
-    {
-     "name": "Annex 9 - BOQ_Waterproofing_Roof_Repairs v3.xlsx",
-     "url": "https://www.etenders.gov.za/home/Download?blobName=c9ef9bc3-699c-4388-96f0-8a70827c5b51.xlsx&downloadedFileName=Annex%209%20-%20BOQ_Waterproofing_Roof_Repairs%20v3.xlsx"
-    }
-   ],
-   "url": "https://www.etenders.gov.za/Home/opportunities?id=1",
-   "cidb_required": [],
-   "score": 20,
-   "band": "Low",
-   "services_matched": [
-    "waterproofing",
-    "torch-on / bitumen membrane",
-    "roof repair / maintenance"
-   ],
-   "reasons": [
-    "Core service: waterproofing, torch-on / bitumen membrane",
-    "Category: Services: Building",
-    "Preferred province: Gauteng",
-    "No CIDB grading mentioned in the advert",
-    "Compulsory briefing was on 08 Dec 10:30: missed",
-    "Closes 15 Dec 11:00"
-   ],
-   "flags": [
-    "briefing_missed",
-    "closing_soon"
-   ],
-   "excluded": false,
-   "first_seen_at": "2026-12-02T00:58:22+02:00",
    "notified_at": null
   },
   {
@@ -1633,6 +2687,52 @@
    "notified_at": null
   },
   {
+   "uid": "etenders:182440",
+   "source": "etenders_portal",
+   "source_id": "182440",
+   "tender_no": "SARAO/SEEN/VS83/PRF-4801/2026-27",
+   "title": "APPOINTMENT OF COMPETENT ELECTRICAL CONTRACTOR FOR REPAIRS AND MAINTENANCE OF VOLTAGE REGULATORS IN THE NORTHERN CAPE FOR A PERIOD OF TWO YEARS",
+   "entity": "National Research Foundation",
+   "province": "Northern Cape",
+   "category": "Services: Electrical",
+   "tender_type": "Request for Quotation",
+   "conditions": "Submissions received after the deadline will not be accepted.",
+   "delivery_location": "SARAO MEERKAT SITE-LOSBERG-CARNAVON-8925",
+   "published_at": "2026-12-15T00:00:00+02:00",
+   "closing_at": "2027-01-22T11:00:00+02:00",
+   "briefing_session": false,
+   "briefing_compulsory": false,
+   "briefing_at": null,
+   "briefing_venue": null,
+   "contact_person": "Vutivi Sithole",
+   "contact_email": "vsithole@sarao.ac.za",
+   "contact_phone": "011-268-3405",
+   "e_submission": false,
+   "documents": [
+    {
+     "name": "BID DOCUMENTS SARAO VS83 PRF-4801 2026-27 - VOLTAGE REGULATOR MAINTENANCE.zip",
+     "url": "https://www.etenders.gov.za/home/Download?blobName=7dffb9be-f4f9-4d34-a25b-5308530e3c86.zip&downloadedFileName=BID%20DOCUMENTS%20SARAO%20VS83%20PRF-4801%202026-27%20-%20VOLTAGE%20REGULATOR%20MAINTENANCE.zip"
+    }
+   ],
+   "url": "https://www.etenders.gov.za/Home/opportunities?id=1",
+   "cidb_required": [],
+   "score": 20,
+   "band": "Low",
+   "services_matched": [
+    "building maintenance / repairs"
+   ],
+   "reasons": [
+    "Related work: building maintenance / repairs",
+    "Mainly another trade (electrical / plumbing / mechanical...)",
+    "No CIDB grading mentioned in the advert",
+    "Request for Quotation (+5)"
+   ],
+   "flags": [],
+   "excluded": false,
+   "first_seen_at": "2026-12-16T02:37:47+02:00",
+   "notified_at": null
+  },
+  {
    "uid": "etenders:180765",
    "source": "etenders_portal",
    "source_id": "180765",
@@ -2050,107 +3150,6 @@
    "notified_at": null
   },
   {
-   "uid": "etenders:178140",
-   "source": "etenders_portal",
-   "source_id": "178140",
-   "tender_no": "OVM-19/2026/27",
-   "title": "Installation, Repair and Maintenance of Irrigation Systems in the Overstrand Municipal Area for a Three-Year Contract Period",
-   "entity": "Overstrand Municipality",
-   "province": "Western Cape",
-   "category": "Other service activities",
-   "tender_type": "Request for Bid(Open-Tender)",
-   "conditions": null,
-   "delivery_location": "1 Magnolia Avenue-Hermanus-Hermanus-7200",
-   "published_at": "2026-11-13T00:00:00+02:00",
-   "closing_at": "2026-12-15T12:00:00+02:00",
-   "briefing_session": true,
-   "briefing_compulsory": true,
-   "briefing_at": "2026-11-24T11:00:00+02:00",
-   "briefing_venue": "MS Teams, the link will be provided to bidders who obtained the tender document",
-   "contact_person": "Liezel S du Preez",
-   "contact_email": "ldupreez@overstrand.gov.za",
-   "contact_phone": "028-313-8000",
-   "e_submission": false,
-   "documents": [
-    {
-     "name": "OVM-19.2026.27 ADVERT.pdf",
-     "url": "https://www.etenders.gov.za/home/Download?blobName=d749d3b9-9f9e-4e29-9ec7-fb46fa72c52b.pdf&downloadedFileName=OVM-19.2026.27%20ADVERT.pdf"
-    }
-   ],
-   "url": "https://www.etenders.gov.za/Home/opportunities?id=1",
-   "cidb_required": [],
-   "score": 5,
-   "band": "Low",
-   "services_matched": [
-    "building maintenance / repairs"
-   ],
-   "reasons": [
-    "Related work: building maintenance / repairs",
-    "Preferred province: Western Cape",
-    "No CIDB grading mentioned in the advert",
-    "Compulsory briefing was on 24 Nov 11:00: missed",
-    "Closes 15 Dec 12:00"
-   ],
-   "flags": [
-    "briefing_missed",
-    "closing_soon"
-   ],
-   "excluded": false,
-   "first_seen_at": "2026-11-25T09:56:53+02:00",
-   "notified_at": null
-  },
-  {
-   "uid": "etenders:180727",
-   "source": "etenders_portal",
-   "source_id": "180727",
-   "tender_no": "RFQ/FAC/BLUFFJTROSS/11/2026",
-   "title": "Provision of General and Building Maintenance Services for the PPECB-Durban Bluff and JT Ross Office",
-   "entity": "Perishable Products Export Control Board",
-   "province": "KwaZulu-Natal",
-   "category": "Services to buildings and landscape activities",
-   "tender_type": "Request for Quotation",
-   "conditions": null,
-   "delivery_location": "2 Old Mission Road-Bluff-Durban-1052",
-   "published_at": "2026-12-01T00:00:00+02:00",
-   "closing_at": "2026-12-15T16:00:00+02:00",
-   "briefing_session": true,
-   "briefing_compulsory": true,
-   "briefing_at": "2026-12-03T13:00:00+02:00",
-   "briefing_venue": "2 Old Mission Road/Bluff/Durban",
-   "contact_person": "Simphiwe Yende",
-   "contact_email": "SimphiweY@ppecb.com",
-   "contact_phone": "021-930-1134",
-   "e_submission": false,
-   "documents": [
-    {
-     "name": "RFQ Provision of General Building Maintanance service.pdf",
-     "url": "https://www.etenders.gov.za/home/Download?blobName=162a2f76-e531-4a3e-8696-eb2bfafae6a9.pdf&downloadedFileName=RFQ%20Provision%20of%20General%20Building%20Maintanance%20service.pdf"
-    }
-   ],
-   "url": "https://www.etenders.gov.za/Home/opportunities?id=1",
-   "cidb_required": [],
-   "score": 5,
-   "band": "Low",
-   "services_matched": [
-    "building maintenance / repairs"
-   ],
-   "reasons": [
-    "Related work: building maintenance / repairs",
-    "Category: Services to buildings and landscape activities",
-    "No CIDB grading mentioned in the advert",
-    "Request for Quotation (+5)",
-    "Compulsory briefing was on 03 Dec 13:00: missed",
-    "Closes 15 Dec 16:00"
-   ],
-   "flags": [
-    "briefing_missed",
-    "closing_soon"
-   ],
-   "excluded": false,
-   "first_seen_at": "2026-12-02T00:58:22+02:00",
-   "notified_at": null
-  },
-  {
    "uid": "etenders:182071",
    "source": "etenders_portal",
    "source_id": "182071",
@@ -2249,61 +3248,6 @@
    ],
    "excluded": false,
    "first_seen_at": "2026-11-25T09:56:53+02:00",
-   "notified_at": null
-  },
-  {
-   "uid": "etenders:179885",
-   "source": "etenders_portal",
-   "source_id": "179885",
-   "tender_no": "SSC WC 13 (2026/2027) DLRRD",
-   "title": "THE APPOINTMENT OF CONTRACTOR FOR TESTING, DRILLING AND EQUIPPING (ENHANCING) OF NEW BOREHOLES AND REPAIRING OF EXISTING BOREHOLES AND THE PROVISION OF WATER STORAGE TANKS AT THE LAINGSBURG AND MATJIESFONTEIN MUNICIPAL COMMONAGES IN THE LAINGSBURG LOCAL MUNICIPALITY, CENTRAL KAROO DISTRICT IN THE WESTERN CAPE PROVINCE.",
-   "entity": "Department of Agriculture, Land Reform & Rural Development",
-   "province": "Western Cape",
-   "category": "Civil engineering",
-   "tender_type": "Request for Bid(Open-Tender)",
-   "conditions": "Tender for Category 3CE or higher CIDB Registered Contractors for this bid.",
-   "delivery_location": "Grood Floor, Two Foreshore Place 2 Riebeek Street -Cape Town-Cape Town-8000",
-   "published_at": "2026-11-25T00:00:00+02:00",
-   "closing_at": "2026-12-15T11:00:00+02:00",
-   "briefing_session": true,
-   "briefing_compulsory": true,
-   "briefing_at": "2026-12-03T11:00:00+02:00",
-   "briefing_venue": "Laingsburg EE Centre, Meiring Street Laingsburg",
-   "contact_person": "Mpho Mudau",
-   "contact_email": "mpho.mudau@dlrrd.gov.za",
-   "contact_phone": "072-460-4190",
-   "e_submission": false,
-   "documents": [
-    {
-     "name": "SSC WC 13 (2026-2027) TENDER DOCUMENT- BOREHOLES AT MATJIESFONTEIN AND LAINGSBURG.pdf",
-     "url": "https://www.etenders.gov.za/home/Download?blobName=f04a6423-ea02-4e7a-b29d-7363864c3d23.pdf&downloadedFileName=SSC%20WC%2013%20%282026-2027%29%20TENDER%20DOCUMENT-%20BOREHOLES%20AT%20MATJIESFONTEIN%20AND%20LAINGSBURG.pdf"
-    }
-   ],
-   "url": "https://www.etenders.gov.za/Home/opportunities?id=1",
-   "cidb_required": [
-    "3CE"
-   ],
-   "score": 0,
-   "band": "Low",
-   "services_matched": [
-    "water storage tanks"
-   ],
-   "reasons": [
-    "Related work: water storage tanks",
-    "Mainly another trade (electrical / plumbing / mechanical...)",
-    "Category: Civil engineering",
-    "Preferred province: Western Cape",
-    "Needs CIDB 3CE: possible subcontract / JV lead",
-    "Compulsory briefing was on 03 Dec 11:00: missed",
-    "Closes 15 Dec 11:00"
-   ],
-   "flags": [
-    "cidb_required",
-    "briefing_missed",
-    "closing_soon"
-   ],
-   "excluded": false,
-   "first_seen_at": "2026-11-25T22:26:02+02:00",
    "notified_at": null
   },
   {
