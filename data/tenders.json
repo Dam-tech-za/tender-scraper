@@ -1,12 +1,12 @@
 {
  "meta": {
-  "generated_at": "2026-12-17T13:10:35+02:00",
-  "open_tenders_scanned": 1652,
+  "generated_at": "2026-12-17T19:09:51+02:00",
+  "open_tenders_scanned": 1680,
   "sources": {
    "etenders_portal": {
     "ok": true,
-    "count": 1652,
-    "seconds": 7.0
+    "count": 1680,
+    "seconds": 7.3
    }
   },
   "company": "Damtech",
@@ -1430,6 +1430,51 @@
    "notified_at": null
   },
   {
+   "uid": "etenders:182636",
+   "source": "etenders_portal",
+   "source_id": "182636",
+   "tender_no": "PSJLM-ENG-2026/27-15",
+   "title": "Panel of Contractors for Civil Engineering Works for a Period of 3 Years when the need arises",
+   "entity": "Port St Johns Local Municipality",
+   "province": "Eastern Cape",
+   "category": "Construction",
+   "tender_type": "Request for Bid(Open-Tender)",
+   "conditions": null,
+   "delivery_location": "ERF 257 Main Road-Port St Johns-PORT ST JOHNS -5120",
+   "published_at": "2026-12-11T00:00:00+02:00",
+   "closing_at": "2027-01-29T11:00:00+02:00",
+   "briefing_session": false,
+   "briefing_compulsory": false,
+   "briefing_at": null,
+   "briefing_venue": null,
+   "contact_person": "Zimasa",
+   "contact_email": "zjim@psjmunicipality.gov.za",
+   "contact_phone": "083-453-1584",
+   "e_submission": false,
+   "documents": [
+    {
+     "name": "TENDER DOCUMENT Panel of Contractors for Civil Engineering works 2026.27.pdf",
+     "url": "https://www.etenders.gov.za/home/Download?blobName=dbba21e4-0596-4740-af95-c35b36009085.pdf&downloadedFileName=TENDER%20DOCUMENT%20Panel%20of%20Contractors%20for%20Civil%20Engineering%20works%202026.27.pdf"
+    }
+   ],
+   "url": "https://www.etenders.gov.za/Home/opportunities?id=1",
+   "cidb_required": [],
+   "score": 50,
+   "band": "Possible",
+   "services_matched": [
+    "civil works"
+   ],
+   "reasons": [
+    "Related work: civil works",
+    "Category: Construction",
+    "No CIDB grading mentioned in the advert"
+   ],
+   "flags": [],
+   "excluded": false,
+   "first_seen_at": "2026-12-17T19:09:51+02:00",
+   "notified_at": null
+  },
+  {
    "uid": "etenders:182419",
    "source": "etenders_portal",
    "source_id": "182419",
@@ -1874,6 +1919,56 @@
    "flags": [],
    "excluded": false,
    "first_seen_at": "2026-12-03T15:13:55+02:00",
+   "notified_at": null
+  },
+  {
+   "uid": "etenders:182646",
+   "source": "etenders_portal",
+   "source_id": "182646",
+   "tender_no": "SSC WC Q05 (2026/2027) DLRRD",
+   "title": "APPOINTMENT OF A CONTRACTOR FOR THE TESTING, DRILLING AND EQUIPPING (ENHANCING) OF ONE NEW BOREHOLE AND THE PROVISION OF WATER STORAGE TANKS AT THE KLAARSTROOM MUNICIPAL COMMONAGE IN THE PRINCE ALBERT LOCAL MUNICIPALITY, CENTRAL KAROO DISTRICT IN THE WESTERN CAPE PROVINCE.",
+   "entity": "Department of Agriculture, Land Reform & Rural Development",
+   "province": "Western Cape",
+   "category": "Civil engineering",
+   "tender_type": "Request for Bid(Open-Tender)",
+   "conditions": null,
+   "delivery_location": "on site at the Klaarstroom municipal commonage with the following GPS co-ordinates 33°19'19.3\"S 22°3-on site at the Klaarstroom municipal commonage with the following GPS co-ordinates 33°19'19.3\"S 22°3-on site at the Klaarstroom municipal commonage with the following GPS co-ordinates 33°19'19.3\"S 22°3-8000",
+   "published_at": "2026-12-17T00:00:00+02:00",
+   "closing_at": "2027-02-02T11:00:00+02:00",
+   "briefing_session": true,
+   "briefing_compulsory": true,
+   "briefing_at": "2027-01-19T11:00:00+02:00",
+   "briefing_venue": "on site at the Klaarstroom municipal commonage with the following GPS co-ordinates 33°19'19.3\"S 22°3",
+   "contact_person": "Mzubanzi Mntumni",
+   "contact_email": "mzubanzi.mntumni@dlrrd.gov.za",
+   "contact_phone": "072-460-4190",
+   "e_submission": false,
+   "documents": [
+    {
+     "name": "SSC WC Q05 202627.pdf",
+     "url": "https://www.etenders.gov.za/home/Download?blobName=075ad5a7-cb93-412d-b7ce-d7a1db66c605.pdf&downloadedFileName=SSC%20WC%20Q05%20202627.pdf"
+    }
+   ],
+   "url": "https://www.etenders.gov.za/Home/opportunities?id=1",
+   "cidb_required": [],
+   "score": 40,
+   "band": "Low",
+   "services_matched": [
+    "water storage tanks"
+   ],
+   "reasons": [
+    "Related work: water storage tanks",
+    "Mainly another trade (electrical / plumbing / mechanical...)",
+    "Category: Civil engineering",
+    "Preferred province: Western Cape",
+    "No CIDB grading mentioned in the advert",
+    "Compulsory briefing on 19 Jan 11:00"
+   ],
+   "flags": [
+    "briefing_compulsory"
+   ],
+   "excluded": false,
+   "first_seen_at": "2026-12-17T19:09:51+02:00",
    "notified_at": null
   },
   {
