@@ -1,12 +1,12 @@
 {
  "meta": {
-  "generated_at": "2026-12-19T17:45:44+02:00",
-  "open_tenders_scanned": 1641,
+  "generated_at": "2026-12-20T18:01:35+02:00",
+  "open_tenders_scanned": 1647,
   "sources": {
    "etenders_portal": {
     "ok": true,
-    "count": 1641,
-    "seconds": 5.7
+    "count": 1647,
+    "seconds": 6.6
    }
   },
   "company": "Damtech",
@@ -208,6 +208,55 @@
    "flags": [],
    "excluded": false,
    "first_seen_at": "2026-12-09T20:13:35+02:00",
+   "notified_at": null
+  },
+  {
+   "uid": "etenders:182881",
+   "source": "etenders_portal",
+   "source_id": "182881",
+   "tender_no": "6/1/1/2027/34",
+   "title": "Appointment of a panel of contractors for general building maintenance services to Emfuleni Local Municipality for the period of thirty six(36) months on an as and when required basis.",
+   "entity": "Emfuleni Local Municipality",
+   "province": "Gauteng",
+   "category": "Construction of buildings",
+   "tender_type": "Request for Bid(Open-Tender)",
+   "conditions": "1. Valid tax clearance certificate issued by SARS 2. Proof indicating municipal account of the bidder or any its Directors is not in arrears more than 90 days ( latest statement to be submitted). if applicable lease agreement to be submitted, signed by the lessor and lessee. 3. Central Supplier Data Base report to be submitted. 4. Copy of Compensation for occupational injuries and diseases act to be submitted. 5. A signed joint venture/ Consortium agreement/s to be submitted. In case of joint venture/ Consortium all parties are required to submit above mentioned documents, 6. All MBD forms to be completed and signed. 7. Bidders to comply with all terms and conditions in the tender document.",
+   "delivery_location": "Cnr Klaas Havenga street & Frikkie Meyer Bouleverd Vnderbijlpark-vanderbijpark-vanderbijlpark-1911",
+   "published_at": "2026-12-19T00:00:00+02:00",
+   "closing_at": "2027-01-20T10:00:00+02:00",
+   "briefing_session": true,
+   "briefing_compulsory": true,
+   "briefing_at": "2027-01-12T10:00:00+02:00",
+   "briefing_venue": "Cnr Klaas Havenga street & Frikkie Meyer Bouleverd Vnderbijlpark",
+   "contact_person": "Mr Modise Tlebere",
+   "contact_email": "tleberem@emfuleni.gov.za",
+   "contact_phone": "074-638-4923",
+   "e_submission": false,
+   "documents": [
+    {
+     "name": "IMG-20261219-WA0050.jpg",
+     "url": "https://www.etenders.gov.za/home/Download?blobName=abd3c233-a083-4b4b-bfad-cff2648195bc.jpg&downloadedFileName=IMG-20261219-WA0050.jpg"
+    }
+   ],
+   "url": "https://www.etenders.gov.za/Home/opportunities?id=1",
+   "cidb_required": [],
+   "score": 65,
+   "band": "Strong",
+   "services_matched": [
+    "building maintenance / repairs"
+   ],
+   "reasons": [
+    "Related work: building maintenance / repairs",
+    "Category: Construction of buildings",
+    "Preferred province: Gauteng",
+    "No CIDB grading mentioned in the advert",
+    "Compulsory briefing on 12 Jan 10:00"
+   ],
+   "flags": [
+    "briefing_compulsory"
+   ],
+   "excluded": false,
+   "first_seen_at": "2026-12-20T18:01:35+02:00",
    "notified_at": null
   },
   {
