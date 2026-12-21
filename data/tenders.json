@@ -1,12 +1,12 @@
 {
  "meta": {
-  "generated_at": "2026-12-20T18:01:35+02:00",
-  "open_tenders_scanned": 1647,
+  "generated_at": "2026-12-21T14:10:08+02:00",
+  "open_tenders_scanned": 1642,
   "sources": {
    "etenders_portal": {
     "ok": true,
-    "count": 1647,
-    "seconds": 6.6
+    "count": 1642,
+    "seconds": 8.4
    }
   },
   "company": "Damtech",
@@ -1826,6 +1826,50 @@
    "notified_at": null
   },
   {
+   "uid": "etenders:182931",
+   "source": "etenders_portal",
+   "source_id": "182931",
+   "tender_no": "E2862GCDGXDUVCAN",
+   "title": "CANCELLATION - INSTALLATION OF ELEVATED DRAINS AT THE ASH DAM AT DUVHA POWER STATION FOR A PERIOD OF 12 MONTHS",
+   "entity": "ESKOM",
+   "province": "Mpumalanga",
+   "category": "Services: General",
+   "tender_type": "Request for Bid(Open-Tender)",
+   "conditions": null,
+   "delivery_location": "Old Bethal Road-Emalahleni-Witbank-1035",
+   "published_at": "2026-12-21T00:00:00+02:00",
+   "closing_at": "2026-12-28T10:00:00+02:00",
+   "briefing_session": false,
+   "briefing_compulsory": false,
+   "briefing_at": null,
+   "briefing_venue": null,
+   "contact_person": "Tshepiso Mahlake",
+   "contact_email": "mahlaktv@eskom.co.za",
+   "contact_phone": "013-690-0508",
+   "e_submission": false,
+   "documents": [
+    {
+     "name": "Tender Cancellation Letter - E2862GCDGXDUV.pdf",
+     "url": "https://www.etenders.gov.za/home/Download?blobName=10d6c8e9-5662-4a07-8340-2b470848e434.pdf&downloadedFileName=Tender%20Cancellation%20Letter%20-%20E2862GCDGXDUV.pdf"
+    }
+   ],
+   "url": "https://www.etenders.gov.za/Home/opportunities?id=1",
+   "cidb_required": [],
+   "score": 40,
+   "band": "Low",
+   "services_matched": [
+    "polluted / ash dams (related)"
+   ],
+   "reasons": [
+    "Related work: polluted / ash dams (related)",
+    "No CIDB grading mentioned in the advert"
+   ],
+   "flags": [],
+   "excluded": false,
+   "first_seen_at": "2026-12-21T14:10:08+02:00",
+   "notified_at": null
+  },
+  {
    "uid": "etenders:177335",
    "source": "etenders_portal",
    "source_id": "177335",
@@ -1995,12 +2039,12 @@
    "e_submission": false,
    "documents": [
     {
-     "name": "37211 - 1J  TENDER DOCUMENT.pdf",
-     "url": "https://www.etenders.gov.za/home/Download?blobName=362e772f-1013-44d0-aa01-938d92a738ae.pdf&downloadedFileName=37211%20-%201J%20%20TENDER%20DOCUMENT.pdf"
+     "name": "37.2 Agreement - 37211 -1J    .pdf",
+     "url": "https://www.etenders.gov.za/home/Download?blobName=6eec5b4f-2ff9-46bb-b2a1-08d2912009f8.pdf&downloadedFileName=37.2%20Agreement%20-%2037211%20-1J%20%20%20%20.pdf"
     },
     {
-     "name": "37.2 Agreement - 37211 - 1J .pdf",
-     "url": "https://www.etenders.gov.za/home/Download?blobName=f2d441a0-e539-4a80-a35d-b86d5b9ad004.pdf&downloadedFileName=37.2%20Agreement%20-%2037211%20-%201J%20.pdf"
+     "name": "37211 - 1J  TENDER DOCUMENT.pdf",
+     "url": "https://www.etenders.gov.za/home/Download?blobName=362e772f-1013-44d0-aa01-938d92a738ae.pdf&downloadedFileName=37211%20-%201J%20%20TENDER%20DOCUMENT.pdf"
     }
    ],
    "url": "https://www.etenders.gov.za/Home/opportunities?id=1",
