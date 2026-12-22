@@ -1,11 +1,11 @@
 {
  "meta": {
-  "generated_at": "2026-12-21T22:09:12+02:00",
-  "open_tenders_scanned": 1642,
+  "generated_at": "2026-12-22T13:56:27+02:00",
+  "open_tenders_scanned": 1635,
   "sources": {
    "etenders_portal": {
     "ok": true,
-    "count": 1642,
+    "count": 1635,
     "seconds": 5.6
    }
   },
