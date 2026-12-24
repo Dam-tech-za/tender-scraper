@@ -1,12 +1,12 @@
 {
  "meta": {
-  "generated_at": "2026-12-23T19:48:32+02:00",
-  "open_tenders_scanned": 1632,
+  "generated_at": "2026-12-24T13:49:21+02:00",
+  "open_tenders_scanned": 1635,
   "sources": {
    "etenders_portal": {
     "ok": true,
-    "count": 1632,
-    "seconds": 6.8
+    "count": 1635,
+    "seconds": 7.1
    }
   },
   "company": "Damtech",
@@ -1670,7 +1670,7 @@
    "province": "Gauteng",
    "category": "Other service activities",
    "tender_type": "Request for Bid(Open-Tender)",
-   "conditions": "CIDB LEVEL – CIDB 5ME or HIGHER ONLY - CRS Number and valid CIDB Report to be submitted at tender closing date and time",
+   "conditions": "CIDB LEVEL – CIDB 6ME or HIGHER ONLY - CRS Number and valid CIDB Report to be submitted at tender closing date and time",
    "delivery_location": "Lethabo Power Station Situated ± 18 km South of Vereeniging on the Viljoensdrift-Deneysville Road, F-Deneysville-Vereeniging-2271",
    "published_at": "2026-12-03T00:00:00+02:00",
    "closing_at": "2027-01-13T10:00:00+02:00",
@@ -1686,6 +1686,10 @@
     {
      "name": "Annexure C1 OHS Tender Evaluation (High risk).pdf",
      "url": "https://www.etenders.gov.za/home/Download?blobName=4a9826d2-a8b2-4259-8edb-103c8af26f60.pdf&downloadedFileName=Annexure%20C1%20OHS%20Tender%20Evaluation%20%28High%20risk%29.pdf"
+    },
+    {
+     "name": "NEC3 - Term Services Contract template ( Maintenance and repair of coal silo liners_ Revised .pdf",
+     "url": "https://www.etenders.gov.za/home/Download?blobName=2fd1bd2a-ad39-43c9-bd7a-296e9f28c7f6.pdf&downloadedFileName=NEC3%20-%20Term%20Services%20Contract%20template%20%28%20Maintenance%20and%20repair%20of%20coal%20silo%20liners_%20Revised%20.pdf"
     },
     {
      "name": "E-tendering Help Manual for supplier - 27 January 2025.pdf",
@@ -1708,16 +1712,16 @@
      "url": "https://www.etenders.gov.za/home/Download?blobName=e74a3fb7-cfd1-49ec-8977-6e482f6dd475.pdf&downloadedFileName=Annexure%20B%20Eskom%20Acknowledgement%20Form.pdf"
     },
     {
+     "name": "Addendum -E3931GXGPLET -.pdf",
+     "url": "https://www.etenders.gov.za/home/Download?blobName=be35bcb2-4808-440c-9b1e-7593f62643ec.pdf&downloadedFileName=Addendum%20-E3931GXGPLET%20-.pdf"
+    },
+    {
      "name": "E-Tenderers E-Tendering Training Acknowledgement Form - 27 January 2025.pdf",
      "url": "https://www.etenders.gov.za/home/Download?blobName=a2724889-8038-4c90-9f3c-8428a888f357.pdf&downloadedFileName=E-Tenderers%20E-Tendering%20Training%20Acknowledgement%20Form%20-%2027%20January%202025.pdf"
     },
     {
      "name": "Eskom_Supplier_Integrity_Pact_-_02_June_2023.pdf",
      "url": "https://www.etenders.gov.za/home/Download?blobName=e2b77d39-f18d-4bcb-bc50-a472a0c4c98d.pdf&downloadedFileName=Eskom_Supplier_Integrity_Pact_-_02_June_2023.pdf"
-    },
-    {
-     "name": "NEC3 - Term Services Contract template ( Maintenance and repair of coal silo liners_.pdf",
-     "url": "https://www.etenders.gov.za/home/Download?blobName=6f2ff383-8928-45e3-a9d7-a7c01a691fba.pdf&downloadedFileName=NEC3%20-%20Term%20Services%20Contract%20template%20%28%20Maintenance%20and%20repair%20of%20coal%20silo%20liners_.pdf"
     },
     {
      "name": "Invitation to Tender (ITT) E3931GXGPLET.pdf",
@@ -1754,7 +1758,7 @@
    ],
    "url": "https://www.etenders.gov.za/Home/opportunities?id=1",
    "cidb_required": [
-    "5ME"
+    "6ME"
    ],
    "score": 45,
    "band": "Possible",
@@ -1764,7 +1768,7 @@
    "reasons": [
     "Core service: liner",
     "Preferred province: Gauteng",
-    "Needs CIDB 5ME: possible subcontract / JV lead"
+    "Needs CIDB 6ME: possible subcontract / JV lead"
    ],
    "flags": [
     "cidb_required"
