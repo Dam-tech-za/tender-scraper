@@ -1,12 +1,12 @@
 {
  "meta": {
-  "generated_at": "2026-12-25T19:34:37+02:00",
+  "generated_at": "2026-12-26T18:48:59+02:00",
   "open_tenders_scanned": 1633,
   "sources": {
    "etenders_portal": {
     "ok": true,
     "count": 1633,
-    "seconds": 8.4
+    "seconds": 5.6
    }
   },
   "company": "Damtech",
@@ -664,51 +664,6 @@
     "Preferred province: Gauteng",
     "No CIDB grading mentioned in the advert",
     "Request for Quotation (+5)"
-   ],
-   "flags": [],
-   "excluded": false,
-   "first_seen_at": "2026-12-14T23:23:42+02:00",
-   "notified_at": null
-  },
-  {
-   "uid": "etenders:182000",
-   "source": "etenders_portal",
-   "source_id": "182000",
-   "tender_no": "E1096DXEALR-Letter to Extend Validity Period",
-   "title": "Letter to Extend Validity Period of Tender - E1096DXEALR- Provision for civil work on MV/LV underground cables within Eskom Distribution Gauteng Cluster for a period of 5 years on an “as and when” required basis",
-   "entity": "ESKOM",
-   "province": "Gauteng",
-   "category": "Services: General",
-   "tender_type": "Request for Bid(Open-Tender)",
-   "conditions": null,
-   "delivery_location": "12 Dale Street-Johannesburg-Midrand-",
-   "published_at": "2026-12-10T00:00:00+02:00",
-   "closing_at": "2026-12-28T16:00:00+02:00",
-   "briefing_session": false,
-   "briefing_compulsory": false,
-   "briefing_at": null,
-   "briefing_venue": null,
-   "contact_person": "TLOU PHILLIPINE MASHILO",
-   "contact_email": "mabitsph@eskom.co.za",
-   "contact_phone": "011-417-9162",
-   "e_submission": false,
-   "documents": [
-    {
-     "name": "Letter to Extend validity period of Tender E1096DXEALR.pdf",
-     "url": "https://www.etenders.gov.za/home/Download?blobName=b6d997bd-c48e-4b9f-b959-ed7e927424b0.pdf&downloadedFileName=Letter%20to%20Extend%20validity%20period%20of%20Tender%20E1096DXEALR.pdf"
-    }
-   ],
-   "url": "https://www.etenders.gov.za/Home/opportunities?id=1",
-   "cidb_required": [],
-   "score": 55,
-   "band": "Possible",
-   "services_matched": [
-    "civil works"
-   ],
-   "reasons": [
-    "Related work: civil works",
-    "Preferred province: Gauteng",
-    "No CIDB grading mentioned in the advert"
    ],
    "flags": [],
    "excluded": false,
@@ -1661,6 +1616,54 @@
    "notified_at": null
   },
   {
+   "uid": "etenders:182000",
+   "source": "etenders_portal",
+   "source_id": "182000",
+   "tender_no": "E1096DXEALR-Letter to Extend Validity Period",
+   "title": "Letter to Extend Validity Period of Tender - E1096DXEALR- Provision for civil work on MV/LV underground cables within Eskom Distribution Gauteng Cluster for a period of 5 years on an “as and when” required basis",
+   "entity": "ESKOM",
+   "province": "Gauteng",
+   "category": "Services: General",
+   "tender_type": "Request for Bid(Open-Tender)",
+   "conditions": null,
+   "delivery_location": "12 Dale Street-Johannesburg-Midrand-",
+   "published_at": "2026-12-10T00:00:00+02:00",
+   "closing_at": "2026-12-28T16:00:00+02:00",
+   "briefing_session": false,
+   "briefing_compulsory": false,
+   "briefing_at": null,
+   "briefing_venue": null,
+   "contact_person": "TLOU PHILLIPINE MASHILO",
+   "contact_email": "mabitsph@eskom.co.za",
+   "contact_phone": "011-417-9162",
+   "e_submission": false,
+   "documents": [
+    {
+     "name": "Letter to Extend validity period of Tender E1096DXEALR.pdf",
+     "url": "https://www.etenders.gov.za/home/Download?blobName=b6d997bd-c48e-4b9f-b959-ed7e927424b0.pdf&downloadedFileName=Letter%20to%20Extend%20validity%20period%20of%20Tender%20E1096DXEALR.pdf"
+    }
+   ],
+   "url": "https://www.etenders.gov.za/Home/opportunities?id=1",
+   "cidb_required": [],
+   "score": 45,
+   "band": "Possible",
+   "services_matched": [
+    "civil works"
+   ],
+   "reasons": [
+    "Related work: civil works",
+    "Preferred province: Gauteng",
+    "No CIDB grading mentioned in the advert",
+    "Closes 28 Dec 16:00"
+   ],
+   "flags": [
+    "closing_soon"
+   ],
+   "excluded": false,
+   "first_seen_at": "2026-12-14T23:23:42+02:00",
+   "notified_at": null
+  },
+  {
    "uid": "etenders:181219",
    "source": "etenders_portal",
    "source_id": "181219",
@@ -1827,50 +1830,6 @@
    ],
    "excluded": false,
    "first_seen_at": "2026-12-14T23:23:42+02:00",
-   "notified_at": null
-  },
-  {
-   "uid": "etenders:182931",
-   "source": "etenders_portal",
-   "source_id": "182931",
-   "tender_no": "E2862GCDGXDUVCAN",
-   "title": "CANCELLATION - INSTALLATION OF ELEVATED DRAINS AT THE ASH DAM AT DUVHA POWER STATION FOR A PERIOD OF 12 MONTHS",
-   "entity": "ESKOM",
-   "province": "Mpumalanga",
-   "category": "Services: General",
-   "tender_type": "Request for Bid(Open-Tender)",
-   "conditions": null,
-   "delivery_location": "Old Bethal Road-Emalahleni-Witbank-1035",
-   "published_at": "2026-12-21T00:00:00+02:00",
-   "closing_at": "2026-12-28T10:00:00+02:00",
-   "briefing_session": false,
-   "briefing_compulsory": false,
-   "briefing_at": null,
-   "briefing_venue": null,
-   "contact_person": "Tshepiso Mahlake",
-   "contact_email": "mahlaktv@eskom.co.za",
-   "contact_phone": "013-690-0508",
-   "e_submission": false,
-   "documents": [
-    {
-     "name": "Tender Cancellation Letter - E2862GCDGXDUV.pdf",
-     "url": "https://www.etenders.gov.za/home/Download?blobName=10d6c8e9-5662-4a07-8340-2b470848e434.pdf&downloadedFileName=Tender%20Cancellation%20Letter%20-%20E2862GCDGXDUV.pdf"
-    }
-   ],
-   "url": "https://www.etenders.gov.za/Home/opportunities?id=1",
-   "cidb_required": [],
-   "score": 40,
-   "band": "Low",
-   "services_matched": [
-    "polluted / ash dams (related)"
-   ],
-   "reasons": [
-    "Related work: polluted / ash dams (related)",
-    "No CIDB grading mentioned in the advert"
-   ],
-   "flags": [],
-   "excluded": false,
-   "first_seen_at": "2026-12-21T14:10:08+02:00",
    "notified_at": null
   },
   {
@@ -2213,6 +2172,53 @@
    ],
    "excluded": false,
    "first_seen_at": "2026-12-14T23:23:42+02:00",
+   "notified_at": null
+  },
+  {
+   "uid": "etenders:182931",
+   "source": "etenders_portal",
+   "source_id": "182931",
+   "tender_no": "E2862GCDGXDUVCAN",
+   "title": "CANCELLATION - INSTALLATION OF ELEVATED DRAINS AT THE ASH DAM AT DUVHA POWER STATION FOR A PERIOD OF 12 MONTHS",
+   "entity": "ESKOM",
+   "province": "Mpumalanga",
+   "category": "Services: General",
+   "tender_type": "Request for Bid(Open-Tender)",
+   "conditions": null,
+   "delivery_location": "Old Bethal Road-Emalahleni-Witbank-1035",
+   "published_at": "2026-12-21T00:00:00+02:00",
+   "closing_at": "2026-12-28T10:00:00+02:00",
+   "briefing_session": false,
+   "briefing_compulsory": false,
+   "briefing_at": null,
+   "briefing_venue": null,
+   "contact_person": "Tshepiso Mahlake",
+   "contact_email": "mahlaktv@eskom.co.za",
+   "contact_phone": "013-690-0508",
+   "e_submission": false,
+   "documents": [
+    {
+     "name": "Tender Cancellation Letter - E2862GCDGXDUV.pdf",
+     "url": "https://www.etenders.gov.za/home/Download?blobName=10d6c8e9-5662-4a07-8340-2b470848e434.pdf&downloadedFileName=Tender%20Cancellation%20Letter%20-%20E2862GCDGXDUV.pdf"
+    }
+   ],
+   "url": "https://www.etenders.gov.za/Home/opportunities?id=1",
+   "cidb_required": [],
+   "score": 30,
+   "band": "Low",
+   "services_matched": [
+    "polluted / ash dams (related)"
+   ],
+   "reasons": [
+    "Related work: polluted / ash dams (related)",
+    "No CIDB grading mentioned in the advert",
+    "Closes 28 Dec 10:00"
+   ],
+   "flags": [
+    "closing_soon"
+   ],
+   "excluded": false,
+   "first_seen_at": "2026-12-21T14:10:08+02:00",
    "notified_at": null
   },
   {
