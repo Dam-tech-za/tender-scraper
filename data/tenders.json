@@ -1,12 +1,12 @@
 {
  "meta": {
-  "generated_at": "2026-12-27T19:19:14+02:00",
-  "open_tenders_scanned": 1633,
+  "generated_at": "2026-12-28T15:34:20+02:00",
+  "open_tenders_scanned": 1624,
   "sources": {
    "etenders_portal": {
     "ok": true,
-    "count": 1633,
-    "seconds": 6.6
+    "count": 1624,
+    "seconds": 7.1
    }
   },
   "company": "Damtech",
@@ -2172,53 +2172,6 @@
    ],
    "excluded": false,
    "first_seen_at": "2026-12-14T23:23:42+02:00",
-   "notified_at": null
-  },
-  {
-   "uid": "etenders:182931",
-   "source": "etenders_portal",
-   "source_id": "182931",
-   "tender_no": "E2862GCDGXDUVCAN",
-   "title": "CANCELLATION - INSTALLATION OF ELEVATED DRAINS AT THE ASH DAM AT DUVHA POWER STATION FOR A PERIOD OF 12 MONTHS",
-   "entity": "ESKOM",
-   "province": "Mpumalanga",
-   "category": "Services: General",
-   "tender_type": "Request for Bid(Open-Tender)",
-   "conditions": null,
-   "delivery_location": "Old Bethal Road-Emalahleni-Witbank-1035",
-   "published_at": "2026-12-21T00:00:00+02:00",
-   "closing_at": "2026-12-28T10:00:00+02:00",
-   "briefing_session": false,
-   "briefing_compulsory": false,
-   "briefing_at": null,
-   "briefing_venue": null,
-   "contact_person": "Tshepiso Mahlake",
-   "contact_email": "mahlaktv@eskom.co.za",
-   "contact_phone": "013-690-0508",
-   "e_submission": false,
-   "documents": [
-    {
-     "name": "Tender Cancellation Letter - E2862GCDGXDUV.pdf",
-     "url": "https://www.etenders.gov.za/home/Download?blobName=10d6c8e9-5662-4a07-8340-2b470848e434.pdf&downloadedFileName=Tender%20Cancellation%20Letter%20-%20E2862GCDGXDUV.pdf"
-    }
-   ],
-   "url": "https://www.etenders.gov.za/Home/opportunities?id=1",
-   "cidb_required": [],
-   "score": 30,
-   "band": "Low",
-   "services_matched": [
-    "polluted / ash dams (related)"
-   ],
-   "reasons": [
-    "Related work: polluted / ash dams (related)",
-    "No CIDB grading mentioned in the advert",
-    "Closes 28 Dec 10:00"
-   ],
-   "flags": [
-    "closing_soon"
-   ],
-   "excluded": false,
-   "first_seen_at": "2026-12-21T14:10:08+02:00",
    "notified_at": null
   },
   {
